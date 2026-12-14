@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['fire', 'other', 'person', 'smoke']
+
+roboflow:
+  workspace: objectdetection-rjxi3
+  project: fire-ihghl
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/objectdetection-rjxi3/fire-ihghl/dataset/5

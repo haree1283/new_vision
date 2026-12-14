@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 25
+names: ['Ambulance', 'Animal', 'Autorickshaw', 'Bicycle', 'Bus', 'Car', 'Commercial Vehicle', 'Cone', 'Construction Vehicle', 'Marked Speed Bump', 'Motorcycle', 'Person', 'Pothole', 'Pushcart', 'Route Board', 'Speed limit 10', 'Speed limit 15', 'Speed limit 20', 'Stop', 'Temporary Traffic Barrier', 'Tractor', 'Traffic Light', 'Traffic Sign', 'Truck', 'Unmarked Speed Bump']
+
+roboflow:
+  workspace: golf-cart
+  project: golfv3
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/golf-cart/golfv3/dataset/1

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['burning-car', 'car-fire-smoke', 'flames']
+
+roboflow:
+  workspace: fire-sssor
+  project: firecops
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fire-sssor/firecops/dataset/5

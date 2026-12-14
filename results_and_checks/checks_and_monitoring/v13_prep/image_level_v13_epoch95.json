@@ -1,0 +1,92 @@
+{
+ "animal": {
+  "images": 585,
+  "found": 0.949,
+  "false_alarm_images": 101,
+  "false_rate": 0.0079
+ },
+ "flood": {
+  "images": 487,
+  "found": 0.934,
+  "false_alarm_images": 85,
+  "false_rate": 0.0066
+ },
+ "pothole": {
+  "images": 1395,
+  "found": 0.935,
+  "false_alarm_images": 54,
+  "false_rate": 0.0045
+ },
+ "clogged_drain": {
+  "images": 55,
+  "found": 0.927,
+  "false_alarm_images": 17,
+  "false_rate": 0.0013
+ },
+ "vehicle_in_flood": {
+  "images": 151,
+  "found": 0.94,
+  "false_alarm_images": 102,
+  "false_rate": 0.0077
+ },
+ "fallen_tree": {
+  "images": 408,
+  "found": 0.887,
+  "false_alarm_images": 16,
+  "false_rate": 0.0012
+ },
+ "fallen_pole": {
+  "images": 182,
+  "found": 0.874,
+  "false_alarm_images": 5,
+  "false_rate": 0.0004
+ },
+ "rock": {
+  "images": 63,
+  "found": 0.937,
+  "false_alarm_images": 21,
+  "false_rate": 0.0016
+ },
+ "road_debris": {
+  "images": 21,
+  "found": 0.905,
+  "false_alarm_images": 68,
+  "false_rate": 0.0051
+ },
+ "road_blocked": {
+  "images": 134,
+  "found": 0.59,
+  "false_alarm_images": 52,
+  "false_rate": 0.0039
+ },
+ "accident": {
+  "images": 1245,
+  "found": 0.93,
+  "false_alarm_images": 75,
+  "false_rate": 0.0061
+ },
+ "hood_open": {
+  "images": 35,
+  "found": 0.943,
+  "false_alarm_images": 12,
+  "false_rate": 0.0009
+ },
+ "vehicle_fire": {
+  "images": 369,
+  "found": 0.856,
+  "false_alarm_images": 87,
+  "false_rate": 0.0067
+ },
+ "smoke": {
+  "images": 63,
+  "found": 0.841,
+  "false_alarm_images": 189,
+  "false_rate": 0.0141
+ },
+ "road_construction": {
+  "images": 2016,
+  "found": 0.814,
+  "false_alarm_images": 164,
+  "false_rate": 0.0144
+ }
+}

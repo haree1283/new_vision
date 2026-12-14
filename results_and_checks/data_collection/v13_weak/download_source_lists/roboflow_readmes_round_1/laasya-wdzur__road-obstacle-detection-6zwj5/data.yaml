@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Pothole - v1 raw', 'barrier', 'fallen_tree', 'road_debris', 'traffic_cone']
+
+roboflow:
+  workspace: laasya-wdzur
+  project: road-obstacle-detection-6zwj5
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/laasya-wdzur/road-obstacle-detection-6zwj5/dataset/3

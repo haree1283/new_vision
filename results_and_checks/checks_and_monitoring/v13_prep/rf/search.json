@@ -1,0 +1,7225 @@
+{
+ "aabha/bap-obqut": {
+  "images": 1681,
+  "classes": [
+   "Ambulance",
+   "Barricade",
+   "Bike",
+   "Board",
+   "Building",
+   "Bullock-cart",
+   "Bus",
+   "Car",
+   "Cattle",
+   "Crane",
+   "Cycle",
+   "Dog",
+   "Electricity-Pole",
+   "Goat",
+   "Lamp-Post",
+   "Manhole",
+   "Person",
+   "Rikshaw",
+   "Road-Divider",
+   "Tempo"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "r6-cyj0r/r6trt": {
+  "images": 4139,
+  "classes": [
+   "player",
+   "Character",
+   "Friend_label",
+   "Head",
+   "barricade",
+   "enemy",
+   "friendly",
+   "objective",
+   "reinforcement",
+   "rotation"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "your-mom-ykedo/r6-vision-sjt0h": {
+  "images": 3558,
+  "classes": [
+   "Alibi_prism",
+   "Aruni_Gate",
+   "BARB",
+   "BOMB",
+   "Carrier",
+   "Case",
+   "Castle_barricade",
+   "Character",
+   "Compass",
+   "Defuse Timer",
+   "Drone_count",
+   "Endscreen",
+   "Friend_label",
+   "Frost_mat",
+   "HBC",
+   "Head",
+   "Person",
+   "Round_Timer",
+   "Scoreboard",
+   "Shield"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "trying-stuff/r6-vision-real": {
+  "images": 4565,
+  "classes": [
+   "barricade",
+   "enemy",
+   "enemy-friendly",
+   "friendly",
+   "objective",
+   "reinforcement",
+   "rotation"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "indian-road-dataset/indian-roads-detection": {
+  "images": 2618,
+  "classes": [
+   "person",
+   "Ambulance",
+   "Autorickshaw",
+   "Barricade",
+   "Bike",
+   "Board",
+   "Bridge",
+   "Building",
+   "Bus",
+   "Bus Stop",
+   "Bus stop",
+   "Camel",
+   "Car",
+   "Cart",
+   "Cattle",
+   "Crane",
+   "Cycle",
+   "Digital Display",
+   "Dog",
+   "Electricity Pole"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "scottsdale/sideguide": {
+  "images": 6400,
+  "classes": [
+   "bench",
+   "bicycle",
+   "bus",
+   "car",
+   "cat",
+   "chair",
+   "dog",
+   "motorcycle",
+   "person",
+   "pole",
+   "scooter",
+   "stop",
+   "table",
+   "truck",
+   "wheelchair",
+   "barricade",
+   "bollard",
+   "carrier",
+   "fire_hydrant",
+   "kiosk"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jayanth-r-dzuji/barricade-bgyss": {
+  "images": 70,
+  "classes": [
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sidewalk-barriers-datasets/sidewalk-barriers": {
+  "images": 23752,
+  "classes": [
+   "bicycle",
+   "bus",
+   "car",
+   "cone",
+   "jeep",
+   "motorcycle",
+   "pedestrian",
+   "person",
+   "pole",
+   "truck",
+   "van",
+   "barricade",
+   "blind block",
+   "bollard",
+   "cracked_pavement",
+   "curb",
+   "fire_hydrant",
+   "kiosk",
+   "movable_signage",
+   "potted_plant"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sachin-kz1f8/edge_barricade_detection": {
+  "images": 219,
+  "classes": [
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "abc-fw92p/barricade-detection-b16ri": {
+  "images": 162,
+  "classes": [
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "pomegranate/dataset-v4cn6": {
+  "images": 6500,
+  "classes": [
+   "bicycle",
+   "bus",
+   "car",
+   "cow",
+   "dog",
+   "motorbike",
+   "person",
+   "sheep",
+   "traffic light",
+   "truck",
+   "Ambulance",
+   "Auto_rikshaw",
+   "Barricade",
+   "Building",
+   "Bullok_cart",
+   "Crane",
+   "Electricity_pole",
+   "Man_hole",
+   "Road_divider",
+   "Street_light"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "vedant-madankar/cow_detection-paz2h": {
+  "images": 5342,
+  "classes": [
+   "animal",
+   "bicycle",
+   "bus",
+   "car",
+   "motorcycle",
+   "person",
+   "rider",
+   "traffic light",
+   "traffic sign",
+   "trailer",
+   "train",
+   "tree",
+   "truck",
+   "Information_board",
+   "autorickshaw",
+   "barricade",
+   "caravan",
+   "electricity_pole",
+   "plothole",
+   "rider_with_helmet"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "scottsdale/sidewalk-otzhb": {
+  "images": 3486,
+  "classes": [
+   "bench",
+   "bicycle",
+   "bus",
+   "car",
+   "chair",
+   "dog",
+   "motorcycle",
+   "person",
+   "pole",
+   "scooter",
+   "stop",
+   "table",
+   "truck",
+   "barricade",
+   "bollard",
+   "carrier",
+   "fire_hydrant",
+   "kiosk",
+   "movable_signage",
+   "potted_plant"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sid-klalj/barricade-detection__2": {
+  "images": 84,
+  "classes": [
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "haste/rainbow-six-0me81": {
+  "images": 14866,
+  "classes": [
+   "player",
+   "0",
+   "ADS",
+   "Alibi Prisma",
+   "Ally",
+   "Bandit",
+   "Barbed Wire",
+   "Baricade",
+   "Barricade",
+   "Bomb",
+   "Bomb Site",
+   "Camera",
+   "Castle",
+   "Character",
+   "Claymore",
+   "Defuser",
+   "Deployable Shield",
+   "Enemy",
+   "Fuze Charge",
+   "Gu Mine"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "object-detection-goggles/dataset_all-4": {
+  "images": 3827,
+  "classes": [
+   "1",
+   "10",
+   "11",
+   "3",
+   "8",
+   "9",
+   "Barricade",
+   "Garbage box",
+   "Pothole",
+   "Stairs",
+   "Stray animal",
+   "animals",
+   "garbage box"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "idd-dataset-uls88/idd_dataset-jhm58": {
+  "images": 11730,
+  "classes": [
+   "animal",
+   "bicycle",
+   "bus",
+   "car",
+   "debris",
+   "motorcycle",
+   "person",
+   "pothole",
+   "rider",
+   "traffic light",
+   "traffic sign",
+   "trailer",
+   "train",
+   "truck",
+   "Bus",
+   "Car",
+   "Motorcycle",
+   "Person",
+   "autorickshaw",
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "hearsighttesting/hs-custom-classes": {
+  "images": 6548,
+  "classes": [
+   "flower",
+   "parrot",
+   "pencil",
+   "0",
+   "1",
+   "2",
+   "awning_extension",
+   "bank",
+   "barricade",
+   "bicycle_wheel",
+   "fruit_shop",
+   "hen",
+   "ice_cream_parlour",
+   "lamp_post",
+   "nameboard-beauty_parlour",
+   "nameboard-books_toys_gift_shop",
+   "nameboard-courier_office",
+   "nameboard-jewellery_shop",
+   "nameboard-mobile_shop",
+   "plastic_chair"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "chandana-k-v-d78vp/barricades-qdaov": {
+  "images": 1075,
+  "classes": [
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "traffic-e8pir/object-detection-zbtt2": {
+  "images": 1419,
+  "classes": [
+   "animal",
+   "bicycle",
+   "bus",
+   "car",
+   "debris",
+   "motorcycle",
+   "person",
+   "pothole",
+   "rider",
+   "traffic light",
+   "traffic sign",
+   "trailer",
+   "train",
+   "truck",
+   "autorickshaw",
+   "barricade",
+   "caravan",
+   "road damage",
+   "vehicle fallback"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "robo-oigbq/blind-object-extra-ap3g1": {
+  "images": 13558,
+  "classes": [
+   "auto",
+   "bus",
+   "motorcycle",
+   "pole",
+   "pothole",
+   "truck",
+   "barricade",
+   "closed manhole",
+   "curb",
+   "open manhole",
+   "puddle",
+   "speedbreaker"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "111-7d0af/2cow-fsod-o41hc": {
+  "images": 2210,
+  "classes": [
+   "E-barricade",
+   "E-handcart",
+   "E-ladder",
+   "E-mobile-scaffold",
+   "E-opening",
+   "M-bulldozer",
+   "M-compactor",
+   "M-concrete-truck",
+   "M-dump-truck",
+   "M-excavator",
+   "M-tower-crane",
+   "P-gloves",
+   "P-goggles",
+   "P-harness",
+   "P-helmet",
+   "P-vest"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "divolka/barricade-barrier": {
+  "images": 228,
+  "classes": [
+   "barricade",
+   "barricade-barrier",
+   "barrier"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "firstworkspace-nmuqb/dyoc-signs": {
+  "images": 9998,
+  "classes": [
+   "Barrel",
+   "Barricade",
+   "Car",
+   "Deer",
+   "Left-Turn",
+   "Person",
+   "Railroad-Crossing",
+   "Railroad-Sign",
+   "Right-Turn",
+   "Speed-Limit",
+   "Stop",
+   "Yield",
+   "dne",
+   "left_turn_only",
+   "right_turn_only",
+   "rto",
+   "speed_limit",
+   "speedlimit",
+   "stop_sign",
+   "yield"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "srmtech-iybaz/test_team_od": {
+  "images": 406,
+  "classes": [
+   "Animal",
+   "Autorickshaw",
+   "Barricade",
+   "Bicycle",
+   "Bicyclist",
+   "Bus",
+   "Car",
+   "Debris",
+   "Motorcycle",
+   "Motorcyclist",
+   "Pedestrian",
+   "Pothole",
+   "Road damage",
+   "Traffic light",
+   "Traffic sign",
+   "Truck",
+   "Vehicle fallback"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "new-mpnkg/object_2-dpupa": {
+  "images": 798,
+  "classes": [
+   "car",
+   "person",
+   "0",
+   "1",
+   "2",
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "wordspace/dataset-tlqkv": {
+  "images": 28,
+  "classes": [
+   "person",
+   "barricade",
+   "crossing"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "abajateamego/abaja-26-uni1": {
+  "images": 7733,
+  "classes": [
+   "Barricade",
+   "Bicycle",
+   "Car",
+   "Cones",
+   "Cow",
+   "Light",
+   "Pedestrian",
+   "Speed Sign",
+   "Two wheeler"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "brians-workspace-vvhmn/jumino": {
+  "images": 225,
+  "classes": [
+   "bubble",
+   "cherry",
+   "barricade",
+   "boulder",
+   "coins",
+   "minecart",
+   "score",
+   "tracks"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "odc1/traffic-objects-2hhuf": {
+  "images": 29304,
+  "classes": [
+   "bicycle",
+   "fire hydrant",
+   "pedestrian",
+   "Amber_light",
+   "Barricade",
+   "Bus",
+   "Car",
+   "Cow",
+   "Dog",
+   "Horse",
+   "Speed_limit_10",
+   "Speed_limit_20",
+   "Speed_limit_25",
+   "Speed_limit_30",
+   "Speed_limit_40",
+   "Speed_limit_5",
+   "Speed_limit_50",
+   "Speed_limit_60",
+   "Speed_limit_70",
+   "Speed_limit_80"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fsevval/traffic-sign-guy19": {
+  "images": 4113,
+  "classes": [
+   "0",
+   "Barrier Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle Crossing",
+   "Dangerous Dip",
+   "Eating Place",
+   "Falling Rocks",
+   "Ferry",
+   "First Aid Post",
+   "Give Way",
+   "Horn Prohibited",
+   "Hospital",
+   "Hump",
+   "Left Hair Pin Bend",
+   "Left Reverse Bend",
+   "Left hand curve",
+   "Light Refreshment",
+   "Men at Work",
+   "Narrow Bridge"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sit-asmsw/road-sign-detection-in-real-time": {
+  "images": 3628,
+  "classes": [
+   "Barrier Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle Crossing",
+   "Dangerous Dip",
+   "Eating Place",
+   "Falling Rocks",
+   "Ferry",
+   "First Aid Post",
+   "Give Way",
+   "Horn Prohibited",
+   "Hospital",
+   "Hump",
+   "Left Hair Pin Bend",
+   "Left Reverse Bend",
+   "Left hand curve",
+   "Light Refreshment",
+   "Men at Work",
+   "Narrow Bridge",
+   "Narrow road ahead"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "alabama-transport-insititue-tbwq8/ati-yolov8": {
+  "images": 4148,
+  "classes": [
+   "0",
+   "Barrier Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle Crossing",
+   "Dangerous Dip",
+   "Eating Place",
+   "Falling Rocks",
+   "Ferry",
+   "First Aid Post",
+   "Give Way",
+   "Horn Prohibited",
+   "Hospital",
+   "Hump",
+   "Left Hair Pin Bend",
+   "Left Reverse Bend",
+   "Left hand curve",
+   "Light Refreshment",
+   "Men at Work",
+   "Narrow Bridge"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "tfg-7qtpm/accesibility-street": {
+  "images": 4968,
+  "classes": [
+   "bench",
+   "bike",
+   "car",
+   "cone",
+   "container",
+   "crack",
+   "crosswalk",
+   "fence",
+   "ladder",
+   "moto",
+   "person",
+   "pole",
+   "pothole",
+   "scooter",
+   "sign",
+   "stair",
+   "tree",
+   "truck",
+   "trunk",
+   "wall"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "rosa-saepul-nugraha-3galv/signtrafficindonesia": {
+  "images": 2794,
+  "classes": [
+   "Barrier Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle Crossing",
+   "Dangerous Dip",
+   "Eating Place",
+   "Falling Rocks",
+   "Ferry",
+   "First Aid Post",
+   "Give Way",
+   "Horn Prohibited",
+   "Hospital",
+   "Hump",
+   "Left Hair Pin Bend",
+   "Left Reverse Bend",
+   "Left hand curve",
+   "Light Refreshment",
+   "Men at Work",
+   "Narrow Bridge",
+   "Narrow road ahead"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "utem-o9d4a/water-filled-barrier": {
+  "images": 331,
+  "classes": [
+   "barrier"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "andres-calderon-unab/traffic-signs-dsjv6": {
+  "images": 1428,
+  "classes": [
+   "Airplanes",
+   "Barrier Ahead",
+   "Beginning_of_center_divider",
+   "Bicycles",
+   "Both_ways",
+   "Bridge",
+   "Curve_to_right",
+   "Curving_left",
+   "Cycle Crossing",
+   "Danger",
+   "Double_curve_left",
+   "Double_curve_right",
+   "Downward_slope",
+   "Drive_both_sides",
+   "Drive_to_the_right",
+   "End_of_center_divider_side",
+   "Falling_rocks",
+   "Four-way_intersection",
+   "Give Way",
+   "Habitual_congestion_section"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "safewalkbd/safewalkbd-l8jbn": {
+  "images": 10141,
+  "classes": [
+   "Animal",
+   "Crosswalk",
+   "Obstacle",
+   "Over-bridge",
+   "Person",
+   "Pole",
+   "Pothole",
+   "Railway",
+   "Road-barrier",
+   "Sidewalk",
+   "Stairs",
+   "Traffic-light",
+   "Traffic-sign",
+   "Train",
+   "Tree",
+   "Vehicle"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "autonomous-vehicle-detection/object-detection-0b4gg": {
+  "images": 4148,
+  "classes": [
+   "0",
+   "Barrier Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle Crossing",
+   "Dangerous Dip",
+   "Eating Place",
+   "Falling Rocks",
+   "Ferry",
+   "First Aid Post",
+   "Give Way",
+   "Horn Prohibited",
+   "Hospital",
+   "Hump",
+   "Left Hair Pin Bend",
+   "Left Reverse Bend",
+   "Left hand curve",
+   "Light Refreshment",
+   "Men at Work",
+   "Narrow Bridge"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "neevd/neevd": {
+  "images": 1966,
+  "classes": [
+   "bicycle",
+   "building",
+   "debris",
+   "dustbin",
+   "motorcycle",
+   "scooter",
+   "skateboard",
+   "stop sign",
+   "traffic light",
+   "trailer",
+   "tree",
+   "umbrella",
+   "100kph speed limit",
+   "100kph speed limit sign",
+   "40kph speed limit for trucks and buses sign",
+   "40kph speed limit sign",
+   "50kph speed limit sign",
+   "50mph speed limit sign",
+   "60kph speed limit sign",
+   "70kph speed limit for all other vehicles sign"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "singapore-university-of-technology-and-design/interior-furniture": {
+  "images": 9267,
+  "classes": [
+   "door",
+   "object",
+   "table",
+   "0",
+   "1",
+   "2",
+   "Barrier",
+   "Cabinet",
+   "Cabinetry",
+   "Chair",
+   "Chair_Modern",
+   "Chest of drawers",
+   "Close_empty",
+   "Close_full",
+   "Door",
+   "Dustbin",
+   "GlassPanel",
+   "Healthy trash can",
+   "LevelChange",
+   "Open_full"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "new-workspace-hbhr7/nuimages-10k-dataset": {
+  "images": 9998,
+  "classes": [
+   "animal",
+   "human-pedestrian-adult",
+   "human-pedestrian-child",
+   "human-pedestrian-construction_worker",
+   "human-pedestrian-personal_mobility",
+   "human-pedestrian-police_officer",
+   "human-pedestrian-stroller",
+   "human-pedestrian-wheelchair",
+   "movable_object-barrier",
+   "movable_object-debris",
+   "movable_object-pushable_pullable",
+   "movable_object-trafficcone",
+   "static_object-bicycle_rack",
+   "vehicle-bicycle",
+   "vehicle-bus-bendy",
+   "vehicle-bus-rigid",
+   "vehicle-car",
+   "vehicle-construction",
+   "vehicle-ego",
+   "vehicle-emergency-police"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "michael-batavia/construction-site-annotations-v2": {
+  "images": 4645,
+  "classes": [
+   "car",
+   "cone",
+   "construction",
+   "hardhat",
+   "ladder",
+   "person",
+   "pole",
+   "truck",
+   "vest",
+   "worker",
+   "Barricades",
+   "Camion",
+   "Cone",
+   "Drum",
+   "Foot",
+   "Ladder",
+   "Machine",
+   "Safety-barrier",
+   "Safety-bollard",
+   "Safety-cone"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "safewalkbd-7jrsx/safewalkbd-final": {
+  "images": 27059,
+  "classes": [
+   "Animal",
+   "Crosswalk",
+   "Obstacle",
+   "Over-bridge",
+   "Person",
+   "Pole",
+   "Pothole",
+   "Railway",
+   "Road-barrier",
+   "Sidewalk",
+   "Stairs",
+   "Traffic-light",
+   "Traffic-sign",
+   "Train",
+   "Tree",
+   "Vehicle"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "kareem-assad-zepvi/concrete-and-water-barricades": {
+  "images": 326,
+  "classes": [
+   "barrier"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sengunthar-engineering-college/traffic_sign-gv5rp": {
+  "images": 1575,
+  "classes": [
+   "Barrier Ahead",
+   "Cycle Crossing",
+   "Give Way",
+   "Horn Prohibited",
+   "Hospital",
+   "Left Hair Pin Bend",
+   "Left hand curve",
+   "Men at Work",
+   "No Parking",
+   "No Stopping",
+   "Parking Lot Cars",
+   "Parking Lot Cycle",
+   "Pedestrian Crossing",
+   "Pedestrian Prohibited",
+   "Petrol Pump/ Gas Station",
+   "Right Hair Pin Bend",
+   "Right Hand Curve",
+   "Right Reverse Bend",
+   "Road Wideness Ahead",
+   "School Ahead"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "housing-quality2/hq_2": {
+  "images": 3704,
+  "classes": [
+   "1_damaged building facade",
+   "2_2",
+   "2_non_existent/broken/obstructed door",
+   "3_broken/unguarded windows",
+   "4_no barrier-free facilities at entrance",
+   "5_no space for physical activity",
+   "Broken fence",
+   "Messy/loose wires/pipes/air conditioners",
+   "Mixed entrance for pedestrians and cars",
+   "Non-standard parking phenomenon",
+   "Stacked and discarded garbage",
+   "Unauthorized construction on the building facade",
+   "Unhardened/damaged road",
+   "\u3001"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "horizon-cgt2k/subway-surfers-object-dataset": {
+  "images": 2328,
+  "classes": [
+   "train",
+   "wall",
+   "boots-powerup",
+   "boxtrain",
+   "jump-barrier",
+   "jump-electric",
+   "jump-hedge",
+   "jump-roll-barrier",
+   "jump-trash",
+   "ledge",
+   "pogstick-powerup",
+   "ramp",
+   "roll-barrier",
+   "traffic-light",
+   "undercover-barrier",
+   "wall-left",
+   "wall-right"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "johnny-pov7t/traffic-63ikp": {
+  "images": 5148,
+  "classes": [
+   "bus",
+   "tram",
+   "bus-number-plate",
+   "bus-stop",
+   "green-minibus",
+   "private-vehicle",
+   "red-minibus",
+   "safety-barrier",
+   "safety-bollard",
+   "staircase",
+   "traffic-light",
+   "tram-number-plate",
+   "white-zebra-crossing",
+   "yellow-zebra-crossing"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "yolo-8uj6d/barriere-et-danger": {
+  "images": 134,
+  "classes": [
+   "Attention",
+   "Site-barrier"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "traffic-a6iku/traffic-signs-detection-emvtp": {
+  "images": 7949,
+  "classes": [
+   "Barrier-Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle-Crossing",
+   "Dangerous-Dip",
+   "Eating-Place",
+   "Falling-Rocks",
+   "Ferry",
+   "First-Aid-Post",
+   "Give-Way",
+   "Horn-Prohibited",
+   "Hospital",
+   "Hump",
+   "Left-Hair-Pin-Bend",
+   "Left-Reverse-Bend",
+   "Left-hand-curve",
+   "Light-Refreshment",
+   "Men-at-Work",
+   "Narrow-Bridge",
+   "Narrow-road-ahead"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "main-kchzf/barrier-djdnc": {
+  "images": 384,
+  "classes": [
+   "Barrier"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "golf-cart/golfv3": {
+  "images": 4935,
+  "classes": [
+   "Ambulance",
+   "Animal",
+   "Autorickshaw",
+   "Bicycle",
+   "Bus",
+   "Car",
+   "Commercial Vehicle",
+   "Cone",
+   "Construction Vehicle",
+   "Marked Speed Bump",
+   "Motorcycle",
+   "Person",
+   "Pothole",
+   "Pushcart",
+   "Route Board",
+   "Speed limit 10",
+   "Speed limit 15",
+   "Speed limit 20",
+   "Stop",
+   "Temporary Traffic Barrier"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "lu-rhjwg/traffic-os22d": {
+  "images": 9858,
+  "classes": [
+   "bus",
+   "tram",
+   "bus-number-plate",
+   "bus-stop",
+   "covered-bus-stop",
+   "green-minibus",
+   "private-vehicle",
+   "red-minibus",
+   "safety-barrier",
+   "safety-bollard",
+   "staircase",
+   "traffic-light",
+   "tram-number-plate",
+   "white-zebra-crossing",
+   "yellow-zebra-crossing"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "guard-rails/swbc-ynmsb-rsb-balanced-data": {
+  "images": 564,
+  "classes": [
+   "Rubber Speed Breaker",
+   "Single-W-Beam-Crash-Barrier",
+   "YNM INFORMATORY SIGN BOARDS"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sagawi5079-4h1uy/ev-k5cw7": {
+  "images": 3628,
+  "classes": [
+   "Barrier Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle Crossing",
+   "Dangerous Dip",
+   "Eating Place",
+   "Falling Rocks",
+   "Ferry",
+   "First Aid Post",
+   "Give Way",
+   "Horn Prohibited",
+   "Hospital",
+   "Hump",
+   "Left Hair Pin Bend",
+   "Left Reverse Bend",
+   "Left hand curve",
+   "Light Refreshment",
+   "Men at Work",
+   "Narrow Bridge",
+   "Narrow road ahead"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "baptiste-mabille-4b4or/trash_can_annotated": {
+  "images": 264,
+  "classes": [
+   "bicycle",
+   "car",
+   "crosswalk",
+   "dog",
+   "person",
+   "pole",
+   "tree",
+   "truck",
+   "barrier",
+   "shutters",
+   "signboard",
+   "trash_can"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "new-workspace-hbhr7/nuimages-5k": {
+  "images": 4946,
+  "classes": [
+   "human-pedestrian-adult",
+   "movable_object-barrier",
+   "movable_object-trafficcone",
+   "vehicle-bicycle",
+   "vehicle-bus-rigid",
+   "vehicle-car",
+   "vehicle-motorcycle",
+   "vehicle-truck"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "roboobjectdetection/valorant-ability-detection": {
+  "images": 480,
+  "classes": [
+   "Astra Cosmic Divide",
+   "Astra Gravity Well",
+   "Astra Nebula-Dissipate",
+   "Breach Aftershock",
+   "Breach Fault Line",
+   "Breach Flashpoint",
+   "Breach Rolling Thunder",
+   "Brimestone Sky Smoke",
+   "Brimstone Incendiary",
+   "Brimstone Orbital Strike",
+   "Brimstone Stim Beacon",
+   "Chamber Randezvous",
+   "Chamber Trademark",
+   "Clove Meddle",
+   "Clove Ruse",
+   "Cypher Cyber Cage",
+   "Cypher Trapwire",
+   "Deadlock Annihilation",
+   "Deadlock Barrier Mesh",
+   "Deadlock GravNet"
+  ],
+  "ours": [
+   "road_blocked",
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "motorsport-6xmsk/motorsport-racing-dataset-hddvm": {
+  "images": 2212,
+  "classes": [
+   "car",
+   "barrier",
+   "concrete_wall",
+   "curb",
+   "graphic_wall"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "vision-l47wl/vision-hyyjq": {
+  "images": 98,
+  "classes": [
+   "airplane",
+   "animal",
+   "bike",
+   "boat",
+   "bus",
+   "car",
+   "chair",
+   "cone",
+   "dog",
+   "fence",
+   "hydrant",
+   "motorbike",
+   "motorcycle",
+   "person",
+   "pipe",
+   "pole",
+   "pothole",
+   "scooter",
+   "sign",
+   "tractor"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "kari-u4qvw/all-mahg1": {
+  "images": 9977,
+  "classes": [
+   "bicycle",
+   "bus",
+   "car",
+   "crosswalk",
+   "dog",
+   "motorcycle",
+   "person",
+   "pole",
+   "sign",
+   "tree",
+   "tricycle",
+   "truck",
+   "ashcan",
+   "blind_road",
+   "fire_hydrant",
+   "green_light",
+   "red_light",
+   "reflective_cone",
+   "roadblock",
+   "warning_column"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ubma/walking-data": {
+  "images": 8978,
+  "classes": [
+   "bicycle",
+   "bus",
+   "car",
+   "crosswalk",
+   "dog",
+   "motorcycle",
+   "person",
+   "pole",
+   "sign",
+   "tree",
+   "tricycle",
+   "truck",
+   "ashcan",
+   "blind_road",
+   "fire_hydrant",
+   "green_light",
+   "red_light",
+   "reflective_cone",
+   "roadblock",
+   "warning_column"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "the-newbies-ael9e/bfmc-ynbzk": {
+  "images": 6507,
+  "classes": [
+   "car",
+   "crosswalk",
+   "parking",
+   "pedestrian",
+   "roundabout",
+   "stop",
+   "trafficlight",
+   "highway_entry",
+   "highway_exit",
+   "no_entry",
+   "onewayroad",
+   "priority",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "bfmc/abc-qyucm": {
+  "images": 4633,
+  "classes": [
+   "car",
+   "crosswalk",
+   "parking",
+   "pedestrian",
+   "roundabout",
+   "stop",
+   "trafficlight",
+   "doll",
+   "highway_entry",
+   "highway_exit",
+   "no_entry",
+   "onewayorad",
+   "onewayroad",
+   "priority",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sakuravillagers-workspace/ros-ihu88": {
+  "images": 35,
+  "classes": [
+   "line",
+   "end",
+   "qrcode",
+   "roadblock",
+   "roadblock-line-end-qrcode"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-am3bg/object-detect-opmzc": {
+  "images": 6443,
+  "classes": [
+   "Bike",
+   "Light",
+   "People",
+   "Roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "eduard-ybxyf/bfmc_v2.0": {
+  "images": 2739,
+  "classes": [
+   "car",
+   "pedestrian",
+   "crossed_highway_sign",
+   "green_light",
+   "highway_sign",
+   "no_entry_sign",
+   "one_way_road_sign",
+   "parking_sign",
+   "pedestrian_sign",
+   "priority_sign",
+   "red_light",
+   "road_blocked_barrier",
+   "roadblock",
+   "roundabout_sign",
+   "stop_sign",
+   "yellow_light"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "new-jmbcx/navisight_v3": {
+  "images": 3444,
+  "classes": [
+   "bike",
+   "crosswalk",
+   "person",
+   "vehicle",
+   "bus_stop",
+   "caution_wet_floor",
+   "conebarrel",
+   "disability_sign",
+   "escalator",
+   "go_signal",
+   "ladies_cr",
+   "mens_cr",
+   "mrt",
+   "pedestrian_signs",
+   "powerstrip",
+   "roadblock",
+   "stairs",
+   "stop_signal"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "tes-jt6no/ngueee": {
+  "images": 897,
+  "classes": [
+   "pedestrian",
+   "pole",
+   "pothole",
+   "tree",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "robo-research/gab-eye-c6rro": {
+  "images": 3341,
+  "classes": [
+   "car",
+   "chair",
+   "door",
+   "fence",
+   "motorcycle",
+   "obstacle",
+   "pedestrian",
+   "pole",
+   "pothole",
+   "stair",
+   "tree",
+   "bad road",
+   "drain",
+   "garbage bin",
+   "gate barrier",
+   "left turn",
+   "plant pot",
+   "puddle",
+   "right turn",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "robo-research/gab-eye-guided-assistance-for-the-blind-in-everywhere-for-everyone-lxkuj": {
+  "images": 299,
+  "classes": [
+   "car",
+   "chair",
+   "door",
+   "fence",
+   "motorcycle",
+   "obstacle",
+   "pedestrian",
+   "pole",
+   "pothole",
+   "stair",
+   "tree",
+   "bad road",
+   "drain",
+   "garbage bin",
+   "gate barrier",
+   "left turn",
+   "plant pot",
+   "puddle",
+   "right turn",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sjc/yolov5-krrno": {
+  "images": 174,
+  "classes": [
+   "line",
+   "end",
+   "left",
+   "right",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "new-workspace-tcsnq/bfmc-q9wuj": {
+  "images": 839,
+  "classes": [
+   "car",
+   "crosswalk",
+   "parking",
+   "pedestrian",
+   "roundabout",
+   "stop",
+   "trafficlight",
+   "highway_entry",
+   "highway_exit",
+   "no_entry",
+   "onewayroad",
+   "priority",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "hobby-w5cfr/bfmc_3": {
+  "images": 2998,
+  "classes": [
+   "car",
+   "pedestrian",
+   "end_highway_sign",
+   "green_light",
+   "highway_sign",
+   "no_entry_sign",
+   "one_way_road_sign",
+   "parking_sign",
+   "pedestrian_sign",
+   "priority_sign",
+   "red_light",
+   "roadblock",
+   "roundabout_sign",
+   "stop_sign",
+   "yellow_light"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "north-carolina-at-state-university-uypdq/objectdetector-k9kxm": {
+  "images": 1804,
+  "classes": [
+   "cone",
+   "crosswalk",
+   "0",
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "Block"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "image-obstacle-in-public-spaces/image-obstacle-in-public-spaces": {
+  "images": 4182,
+  "classes": [
+   "car",
+   "chair",
+   "door",
+   "fence",
+   "motorcycle",
+   "obstacle",
+   "pedestrian",
+   "pole",
+   "pothole",
+   "stair",
+   "tree",
+   "bad road",
+   "drain",
+   "garbage bin",
+   "gate barrier",
+   "left turn",
+   "plant pot",
+   "puddle",
+   "right turn",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "BY-NC-SA 4.0",
+  "used_before": false
+ },
+ "zzztest1/car-525": {
+  "images": 5267,
+  "classes": [
+   "PPoint",
+   "QRcode",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "rude/roadblock-l3y0w": {
+  "images": 165,
+  "classes": [
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "autobahn/webots-autonomous": {
+  "images": 57,
+  "classes": [
+   "EDGEROAD",
+   "Grass",
+   "Lane",
+   "MARKER",
+   "Road",
+   "RoadBlock",
+   "RoadEdge",
+   "Schild",
+   "TRUCK"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "event-roadblocks/roadblocks-2": {
+  "images": 37,
+  "classes": [
+   "Roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jj-l84ni/jjk-egwtl": {
+  "images": 3341,
+  "classes": [
+   "car",
+   "chair",
+   "door",
+   "fence",
+   "motorcycle",
+   "obstacle",
+   "pedestrian",
+   "pole",
+   "pothole",
+   "stair",
+   "tree",
+   "bad road",
+   "drain",
+   "garbage bin",
+   "gate barrier",
+   "left turn",
+   "plant pot",
+   "puddle",
+   "right turn",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "cath-oxqmx/obstacle-in-public-spaces": {
+  "images": 3341,
+  "classes": [
+   "car",
+   "chair",
+   "door",
+   "fence",
+   "motorcycle",
+   "obstacle",
+   "pedestrian",
+   "pole",
+   "pothole",
+   "stair",
+   "tree",
+   "bad road",
+   "drain",
+   "garbage bin",
+   "gate barrier",
+   "left turn",
+   "plant pot",
+   "puddle",
+   "right turn",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "data-8yxg1/sata-u2asx": {
+  "images": 624,
+  "classes": [
+   "bicycle",
+   "bus",
+   "car",
+   "crosswalk",
+   "dog",
+   "motorcycle",
+   "person",
+   "pole",
+   "sign",
+   "tree",
+   "tricycle",
+   "truck",
+   "ashcan",
+   "blind_road",
+   "fire_hydrant",
+   "green_light",
+   "red_light",
+   "reflective_cone",
+   "roadblock",
+   "warning_column"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fyp1-zv0aq/20classdataset_47_47": {
+  "images": 9396,
+  "classes": [
+   "bicycle",
+   "bus",
+   "car",
+   "crosswalk",
+   "dog",
+   "motorcycle",
+   "person",
+   "pole",
+   "sign",
+   "tree",
+   "tricycle",
+   "truck",
+   "ashcan",
+   "blind_road",
+   "fire_hydrant",
+   "green_light",
+   "red_light",
+   "reflective_cone",
+   "roadblock",
+   "warning_column"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "hobby-w5cfr/bfmc_2": {
+  "images": 660,
+  "classes": [
+   "car",
+   "green_light",
+   "highway_sign",
+   "no_entry_sign",
+   "one_way_road_sign",
+   "parking_sign",
+   "pedestrian_sign",
+   "priority_sign",
+   "red_light",
+   "roadblock",
+   "stop_sign",
+   "yellow_light"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "yolov11-malq7/y-w7tqb": {
+  "images": 315,
+  "classes": [
+   "crosswalk",
+   "green light",
+   "red light",
+   "Braille pathway",
+   "Ladder obstacle",
+   "MRT",
+   "TRA",
+   "bicycle sign",
+   "bus bell",
+   "caution wet floor",
+   "disability sign",
+   "elevator sign",
+   "green man",
+   "handle bell",
+   "ladies room",
+   "men's room",
+   "pedestrian signs",
+   "red man",
+   "roadblock",
+   "tactile paving"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "akatsuki-hilyi/akatsuki": {
+  "images": 908,
+  "classes": [
+   "car",
+   "crosswalk",
+   "parking",
+   "pedestrian",
+   "roundabout",
+   "stop",
+   "trafficlight",
+   "doll",
+   "highway_entry",
+   "highway_exit",
+   "no_entry",
+   "onewayroad",
+   "priority",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "thesis2025/trial_filter_od": {
+  "images": 1789,
+  "classes": [
+   "Bicycle",
+   "Bus",
+   "Car",
+   "Dog",
+   "Fire hydrant",
+   "Motorbike",
+   "Person",
+   "Pole",
+   "Reflective cone",
+   "Spherical roadblock",
+   "Stop sign",
+   "Trashcan",
+   "Tricycle",
+   "Truck",
+   "Uncovered Manhole",
+   "Warning column"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": null,
+  "used_before": false
+ },
+ "hobby-w5cfr/bfmc-2erat": {
+  "images": 770,
+  "classes": [
+   "car",
+   "pedestrian",
+   "crossed_highway_sign",
+   "green_light",
+   "highway_sign",
+   "no_entry_sign",
+   "one_way_road_sign",
+   "parking_sign",
+   "pedestrian_sign",
+   "priority_sign",
+   "red_light",
+   "roadblock",
+   "roundabout_sign",
+   "stop_sign",
+   "yellow_light"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "bus-hclqm/roadblock-nwqy7": {
+  "images": 100,
+  "classes": [
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "boyu-su/barricade-bgi2t": {
+  "images": 59,
+  "classes": [
+   "bike",
+   "boat",
+   "car",
+   "people",
+   "Barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "spurring-ventures-7qqjf/barricade-wwloe": {
+  "images": 108,
+  "classes": [
+   "Barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "skp-nddhp/barricade-uino9": {
+  "images": 25,
+  "classes": [
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ml-project-w2i3i/barricade-nfbek": {
+  "images": 67,
+  "classes": [
+   "Barricade",
+   "single-label"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "dyx-vheid/barricade-jfgzo": {
+  "images": 420,
+  "classes": [
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "da-rrzzj/barricade-detection-w9dwq": {
+  "images": 77,
+  "classes": [
+   "Road Barriers",
+   "no"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "myplace-65bsf/barricade-detection-kaaty": {
+  "images": 600,
+  "classes": [
+   "Barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "shivaa-r/barricade-detection-pfppv": {
+  "images": 61,
+  "classes": [
+   "Barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sid-klalj/barricade-detection": {
+  "images": 55,
+  "classes": [
+   "Barricades",
+   "Not Barricades"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "yashs-workspace-csrzp/barricade-detection-s6men": {
+  "images": 154,
+  "classes": [
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "wong-yong-jun/road-block": {
+  "images": 1909,
+  "classes": [
+   "animal",
+   "barrier",
+   "obstacles",
+   "road block",
+   "speed bump"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-uyx6c/outdoor-detection-model": {
+  "images": 7732,
+  "classes": [
+   "Animal",
+   "Crosswalk",
+   "Obstacle",
+   "Person",
+   "Pole",
+   "Pothole",
+   "Road-barrier",
+   "Sidewalk",
+   "Stairs",
+   "Traffic-light",
+   "Tree",
+   "Vehicle",
+   "footpath"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "creamfactory/lab-1-rwfq9": {
+  "images": 1000,
+  "classes": [
+   "cone",
+   "Road signs",
+   "Traffic Light"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fsli/traffic-signs-l1dd1": {
+  "images": 8151,
+  "classes": [
+   "-",
+   "0",
+   "Barrier-Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle-Crossing",
+   "Dangerous-Dip",
+   "Eating-Place",
+   "Falling-Rocks",
+   "Ferry",
+   "First-Aid-Post",
+   "Give-Way",
+   "Horn-Prohibited",
+   "Hospital",
+   "Hump",
+   "Left-Hair-Pin-Bend",
+   "Left-Reverse-Bend",
+   "Left-hand-curve",
+   "Light-Refreshment",
+   "Men-at-Work"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "hari-mfv8l/trafficsign-vxojx": {
+  "images": 523,
+  "classes": [
+   "'Animal-Crossing-Sign'",
+   "'Bicycle-Crossing-Sign'",
+   "'Do-Not-Enter'",
+   "'Hospital-Sign'",
+   "'Keep-Left-Sign'",
+   "'Keep-Right-Sign'",
+   "'Lane-Use-Control'",
+   "'Merge-Sign'",
+   "'No Left Trun'",
+   "'No RightTrun'",
+   "'No-Overtaking-Sign'",
+   "'No-Parking'",
+   "'No-U-Trun-Sign'",
+   "'One-Way-Sign'",
+   "'Pedestrian-Crossing-Sign'",
+   "'Public-Phone'",
+   "'Railroad-Crossing'",
+   "'Road-Work-Ahead-Sign'",
+   "'School-Zone-Sign'",
+   "'Slippery-Road-Sign'"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "uiam-adas/signage-z4vbg": {
+  "images": 395,
+  "classes": [
+   "Airplanes",
+   "Barrier Ahead",
+   "Beginning_of_center_divider",
+   "Bicycles",
+   "Both_ways",
+   "Bridge",
+   "Curve_to_right",
+   "Curving_left",
+   "Cycle Crossing",
+   "Danger",
+   "Double_curve_left",
+   "Double_curve_right",
+   "Downward_slope",
+   "Drive_both_sides",
+   "Drive_to_the_right",
+   "End_of_center_divider_side",
+   "Falling_rocks",
+   "Four-way_intersection",
+   "Give Way",
+   "Habitual_congestion_section"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "mastan-shaik/traffic_signs-v6jnl": {
+  "images": 1091,
+  "classes": [
+   "0",
+   "Barrier Ahead",
+   "Cattle",
+   "Cycle Crossing",
+   "Dangerous Dip",
+   "Falling Rocks",
+   "Give Way",
+   "Hump",
+   "Left Hair Pin Bend",
+   "Left hand curve",
+   "Light Refreshment",
+   "Men at Work",
+   "Narrow Bridge",
+   "Narrow road ahead",
+   "No Stopping",
+   "No Thorough Road",
+   "No Thorough SideRoad",
+   "Parking Lot Cycle",
+   "Parking Lot Scooter and MotorCycle",
+   "Pedestrian Crossing"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "buitems-j03ng/model_images": {
+  "images": 248,
+  "classes": [
+   "door",
+   "gun",
+   "knife",
+   "person",
+   "Airport Nearby Sign",
+   "All Motors prohibited sign",
+   "Animals Ahead Sign",
+   "Animals Sing",
+   "Barrier Ahead Sign",
+   "Bend Right Sign",
+   "Bend left Sign",
+   "Bicycle on right way",
+   "Bicycle on wrong way",
+   "Bike Sign",
+   "Both Way Road Sign",
+   "BuiCycle Lane Sign",
+   "Bullocks Prohibited Sign",
+   "Burglar",
+   "Burglary",
+   "Bus Lane Sing"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "unofficialopenpilotws/traffic-sign-recognition-iokfc": {
+  "images": 4148,
+  "classes": [
+   "0",
+   "Barrier Ahead",
+   "Cattle",
+   "Caution",
+   "Cycle Crossing",
+   "Dangerous Dip",
+   "Eating Place",
+   "Falling Rocks",
+   "Ferry",
+   "First Aid Post",
+   "Give Way",
+   "Horn Prohibited",
+   "Hospital",
+   "Hump",
+   "Left Hair Pin Bend",
+   "Left Reverse Bend",
+   "Left hand curve",
+   "Light Refreshment",
+   "Men at Work",
+   "Narrow Bridge"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "bus-hclqm/road-construction-ve7zd": {
+  "images": 209,
+  "classes": [
+   "road_construction"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "more-accidents/improved-road-construction-model-qsemq": {
+  "images": 124,
+  "classes": [
+   "Arrow Board",
+   "cones"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "huhaochuan-hu-gmail-com/construction-nura1": {
+  "images": 219,
+  "classes": [
+   "excavator",
+   "driver"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ophir-knaan-r0bl3/construction-x83q0": {
+  "images": 3915,
+  "classes": [
+   "car",
+   "EXCAVATORS",
+   "Loader",
+   "Mixer Truck",
+   "PickUp",
+   "Truck",
+   "dump truck",
+   "objects",
+   "wheel loader"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "daminiprashantvichare/construction-wi79p": {
+  "images": 1916,
+  "classes": [
+   "construction"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": null,
+  "used_before": false
+ },
+ "unv-on8ky/construction-kznnr": {
+  "images": 2955,
+  "classes": [
+   "bus",
+   "excavator",
+   "fire hydrant",
+   "pipe",
+   "sedan",
+   "stone",
+   "trailer",
+   "truck",
+   "van",
+   "vehicle",
+   "Excavator",
+   "Gloves",
+   "Hardhat",
+   "Ladder",
+   "Mask",
+   "NO-Hardhat",
+   "NO-Mask",
+   "NO-Safety Vest",
+   "Person",
+   "SUV"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "e20-office-support-zbnvd/construction-mhrvb": {
+  "images": 717,
+  "classes": [
+   "bus",
+   "fire hydrant",
+   "sedan",
+   "trailer",
+   "truck",
+   "van",
+   "vehicle",
+   "Excavator",
+   "Gloves",
+   "Hardhat",
+   "Ladder",
+   "Mask",
+   "NO-Hardhat",
+   "NO-Mask",
+   "NO-Safety Vest",
+   "Person",
+   "SUV",
+   "Safety Cone",
+   "Safety Vest",
+   "dump truck"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "persevere/city-management-gssr6": {
+  "images": 3294,
+  "classes": [
+   "Abnormal manhole",
+   "Advertising",
+   "Overflow of garbage",
+   "Pathole",
+   "Piled-materials",
+   "Roadwork",
+   "Vendor"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "persevere/city-management": {
+  "images": 1931,
+  "classes": [
+   "Abnormal manhole",
+   "Advertising",
+   "Overflow of garbage",
+   "Pathole",
+   "Piled-materials",
+   "Roadwork",
+   "Vendor"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ranias-workspace-s2vq6/pfe-va5y7": {
+  "images": 1102,
+  "classes": [
+   "car",
+   "green light",
+   "pedestrian",
+   "red light",
+   "stop sign",
+   "No entry sign",
+   "Roadwork",
+   "barrier",
+   "danger sign",
+   "green-light",
+   "nid de poule",
+   "speed bump",
+   "speed_limit_30",
+   "speed_limit_50",
+   "speed_limit_70"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "bonice-de-mole/signal_detection-dy6wc": {
+  "images": 1261,
+  "classes": [
+   "roundabout",
+   "stop",
+   "go_straight",
+   "roadwork",
+   "turn_left",
+   "turn_right",
+   "yield_sign"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "cvdemos/cone-roadworksign-fence-wxm1p": {
+  "images": 847,
+  "classes": [
+   "cone",
+   "fence",
+   "roadwork sign"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "wtmsql/city-management-tyyjb": {
+  "images": 3281,
+  "classes": [
+   "Abnormal manhole",
+   "Advertising",
+   "Overflow of garbage",
+   "Pathole",
+   "Piled-materials",
+   "Roadwork",
+   "Vendor"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jorge-tneqh/bbox_complete_dataset_thesis": {
+  "images": 7355,
+  "classes": [
+   "42in_Cone",
+   "Channelizing_Barricades",
+   "Cone",
+   "Drum",
+   "Fence",
+   "Flagger",
+   "Other Roadwork Objects",
+   "PCMS",
+   "PCMS_Arrow Board",
+   "Police Officer",
+   "Police Vehicle",
+   "Temporary Traffic Control Sign",
+   "Types_Barricade",
+   "Vertical Panel",
+   "Work Equipment",
+   "Work Vehicle",
+   "Workzone_Personnel"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jorge-tneqh/bbox-complete-dataset-copy": {
+  "images": 7354,
+  "classes": [
+   "Arrow Board",
+   "Barricade",
+   "Barrier",
+   "Bike Lane",
+   "Cone",
+   "Drum",
+   "Fence",
+   "Other Roadwork Objects",
+   "Police Officer",
+   "Police Vehicle",
+   "Temporary Traffic Control Message Board",
+   "Temporary Traffic Control Sign",
+   "Tubular Marker",
+   "Vertical Panel",
+   "Work Equipment",
+   "Work Vehicle",
+   "Worker"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "roadsign-eohfo/road_signs-fexkc": {
+  "images": 119,
+  "classes": [
+   "warning",
+   "Speedlimit",
+   "railroad",
+   "roadwork"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "constructionseg/road_costruction": {
+  "images": 2741,
+  "classes": [
+   "Arrow Board",
+   "Barricade",
+   "Barrier",
+   "Bike Lane ",
+   "Cone",
+   "Drum",
+   "Fence",
+   "Other Roadwork Objects ",
+   "Police Officer",
+   "Police Vehicle",
+   "Temporary Traffic Control Message Board",
+   "Temporary Traffic Control Sign",
+   "Tubular Marker",
+   "Vertical Panel ",
+   "Work Equipment",
+   "Work Vehicle",
+   "Worker"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "deteccion-objetos/deteccion-de-senales": {
+  "images": 444,
+  "classes": [
+   "AheadOnly",
+   "DotLine",
+   "Giveway",
+   "Green",
+   "Red",
+   "Roadwork",
+   "Roundabout",
+   "Stop",
+   "StraightLine",
+   "TurnLeft",
+   "TurnRight",
+   "Yellow"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "auv-ioqkk/auv-data": {
+  "images": 143,
+  "classes": [
+   "0",
+   "1",
+   "4",
+   "Barricade",
+   "Barrier",
+   "Bike Lane",
+   "Cone",
+   "Drum",
+   "Fence",
+   "Other Roadwork Objects",
+   "Police Vehicle",
+   "Temporary Traffic Control Message Board",
+   "Temporary Traffic Control Sign",
+   "Tubular Marker",
+   "Work Equipment",
+   "Work Vehicle",
+   "Worker"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "cvdemos/cone-roadworksign-fence-cablebox-qenkt": {
+  "images": 1050,
+  "classes": [
+   "cone",
+   "fence",
+   "cablebox",
+   "roadwork sign"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "wtmsql/my-first-project-bzdjm": {
+  "images": 3204,
+  "classes": [
+   "Abnormal manhole",
+   "Advertising",
+   "Overflow of garbage",
+   "Pathole",
+   "Piled-materials",
+   "Roadwork",
+   "Vendor"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "markus-39soa/vip-obstacles-ecki": {
+  "images": 2159,
+  "classes": [
+   "Board",
+   "Bollard",
+   "EScooter",
+   "Pothole",
+   "Puddle",
+   "RoadWork",
+   "TrashBag",
+   "WheelieBin"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "BY-NC-SA 4.0",
+  "used_before": false
+ },
+ "elec5308-w8jl5/australia-traffic-sign": {
+  "images": 4201,
+  "classes": [
+   "10 km/h Speed Limit",
+   "100 km/h Speed Limit",
+   "20 km/h Speed Limit",
+   "30 km/h Speed Limit",
+   "40 km/h Speed Limit",
+   "50 km/h Speed Limit",
+   "60 km/h Speed Limit",
+   "80 km/h Speed Limit",
+   "Added Lane (left)",
+   "Advisory speed 20",
+   "Bicycle Lane",
+   "Bicycles Only",
+   "Bus Lane",
+   "Curve to left",
+   "Curve to right",
+   "End Clearway",
+   "End Roadwork",
+   "End of Shared Zone",
+   "End of road Curve marker",
+   "Give Way to Pedestrians"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "au-signs-training/au-sign-detection": {
+  "images": 4371,
+  "classes": [
+   "10 km-h Speed Limit",
+   "100 km-h Speed Limit",
+   "20 km-h Speed Limit",
+   "30 km-h Speed Limit",
+   "40 km-h Speed Limit",
+   "50 km-h Speed Limit",
+   "60 km-h Speed Limit",
+   "80 km-h Speed Limit",
+   "Added Lane -left-",
+   "Advisory speed 20",
+   "Bicycle Lane",
+   "Bicycles Only",
+   "Bus Lane",
+   "Curve to left",
+   "Curve to right",
+   "End Clearway",
+   "End Roadwork",
+   "End of Shared Zone",
+   "End of road Curve marker",
+   "Give Way to Pedestrians"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "university-km5u7/traffic-sign-detection-yolov8-awuus": {
+  "images": 1149,
+  "classes": [
+   "no entry",
+   "parking",
+   "roundabout",
+   "stop",
+   "bend left",
+   "bend right",
+   "hump",
+   "no left turn",
+   "no overtaking",
+   "no right turn",
+   "no stopping",
+   "no u turn",
+   "no waiting",
+   "roadwork",
+   "speed limit 40",
+   "t_hump",
+   "turn left",
+   "turn right"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "testyolo-qmlrh/roadsigndetection-mapilliary": {
+  "images": 8995,
+  "classes": [
+   "bicycle",
+   "construction",
+   "crosswalk",
+   "danger",
+   "parking",
+   "stop",
+   "truck",
+   "warning",
+   "-Road narrows on right",
+   "100km",
+   "20km",
+   "30km",
+   "30km_speed_limit",
+   "40km",
+   "50 mph speed limit",
+   "50km",
+   "50km_speed_limit",
+   "6",
+   "60km",
+   "60km_speed_limit"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "irfantesting/vipguard_uk_test": {
+  "images": 208,
+  "classes": [
+   "bicycle",
+   "bus",
+   "car",
+   "dog",
+   "person",
+   "pole",
+   "tree",
+   "truck",
+   "Board",
+   "Bollard",
+   "EScooter",
+   "RoadWork",
+   "VIPGuard-UK-test",
+   "WheelieBin",
+   "ashcan",
+   "reflective_cone",
+   "tactile_paving"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "te3002b-5smfj/singnals": {
+  "images": 10000,
+  "classes": [
+   "green",
+   "red",
+   "roundabout",
+   "stop",
+   "yellow",
+   "forward",
+   "give-way",
+   "right",
+   "roadcross",
+   "roadwork"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "rosjects-4dw1i/auton-nav-traffic-signs-o46px": {
+  "images": 293,
+  "classes": [
+   "stop",
+   "Traffic-Signs",
+   "give_away",
+   "go_ahead",
+   "max_speed",
+   "roadwork",
+   "traffic_light_green",
+   "traffic_light_red",
+   "traffic_light_yellow",
+   "turn_right"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "wtmsql/my-project-51pwm": {
+  "images": 3204,
+  "classes": [
+   "Abnormal manhole",
+   "Advertising",
+   "Overflow of garbage",
+   "Pathole",
+   "Piled-materials",
+   "Roadwork",
+   "Vendor"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "te3002b-5smfj/singnals-2": {
+  "images": 10000,
+  "classes": [
+   "green",
+   "red",
+   "roundabout",
+   "stop",
+   "yellow",
+   "forward",
+   "give-way",
+   "right",
+   "roadcross",
+   "roadwork"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "crystalhead/traffic-sign-bcmar": {
+  "images": 353,
+  "classes": [
+   "Careful Bicycle",
+   "Danger",
+   "Deer Crossing",
+   "Limit 100 km/hr",
+   "Limit 20 km/hr",
+   "Limit 30 km/hr",
+   "Limit 60 km/hr",
+   "Limit 70 km/hr",
+   "No U-turn",
+   "Roadwork",
+   "Signs",
+   "Slippery road",
+   "Stop"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "brenda-ahtbc/trafficsigns-wa5zr": {
+  "images": 5117,
+  "classes": [
+   "roundabout",
+   "stop",
+   "ahead-only",
+   "giveway",
+   "left",
+   "right",
+   "roadwork"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "deteccion-objetos/deteccionseniales2.0": {
+  "images": 3089,
+  "classes": [
+   "roundabout",
+   "stop",
+   "aheadOnly",
+   "dotLine",
+   "giveWay",
+   "greenLight",
+   "redLight",
+   "roadwork",
+   "turnLeft",
+   "turnRight",
+   "yellowLight"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "wtmsql/my-project-fzuh2": {
+  "images": 2936,
+  "classes": [
+   "Abnormal manhole",
+   "Advertising",
+   "Overflow of garbage",
+   "Piled-materials",
+   "Roadwork",
+   "Vendor"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "cone-fxyny/work-zone-label": {
+  "images": 943,
+  "classes": [
+   "car",
+   "cone",
+   "pedestrian",
+   "person",
+   "vehicle",
+   "Cyclist",
+   "barrel",
+   "barricade"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "mira-chakra/construction-work-zone-detection-0aper": {
+  "images": 681,
+  "classes": [
+   "Construction-Work-Zone-Detection",
+   "barriers",
+   "equipements",
+   "warning_sign"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "18744-step2/work-zone-object-detection-du0gk": {
+  "images": 3532,
+  "classes": [
+   "consecutive-work-zone-boundary",
+   "discrete-work-zone-boundary",
+   "work-zone-sign"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "safety-monitoring-at-construction-site/danger-zone-puq72": {
+  "images": 6052,
+  "classes": [
+   "Construction Vehicle",
+   "Person"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "tnst-ub3nr/stree_sign_object_detection-2-dtisp": {
+  "images": 3304,
+  "classes": [
+   "construction",
+   "parking",
+   "stop",
+   "crossroad",
+   "left",
+   "right",
+   "speed100",
+   "speed50",
+   "traffic_light",
+   "tunnel"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ppe1-btsut/ppe1-zzzjz": {
+  "images": 9999,
+  "classes": [
+   "cat",
+   "dog",
+   "forklift",
+   "glasses",
+   "helmet",
+   "mask",
+   "person",
+   "phone",
+   "vest",
+   "Fire-Extinguisher",
+   "Fire-risk",
+   "Pedestrian-Prohibited",
+   "Unspecified-Hazard",
+   "biological-hazard",
+   "construction-vehicle",
+   "corrosion-risk",
+   "drinking-prohibited",
+   "earmuff",
+   "electric-shock",
+   "explosion-risk"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "rajdeeps/traffic-signs-m7hdy": {
+  "images": 49,
+  "classes": [
+   "6",
+   "Auto Rickshaw",
+   "Bike",
+   "Bus",
+   "Car",
+   "Caution",
+   "Compulsory Keep right",
+   "Compulsory ahead or right turn",
+   "Compulsory ahead or turn left",
+   "Compulsory keep left",
+   "Compulsory right",
+   "Compulsory straight",
+   "Construction ahead",
+   "Cross Roads",
+   "Cross walk",
+   "Do not cross",
+   "Fill in the black",
+   "Gravel Road",
+   "Inclined road",
+   "Left Reverse Bend"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fsm-hd1zt/traffic_cone-rgyqn": {
+  "images": 2551,
+  "classes": [
+   "bicycle",
+   "car",
+   "cone",
+   "person",
+   "van",
+   "# Traffic Cones > augmentated version",
+   "Blue-traffic-cone",
+   "Cone",
+   "Drum",
+   "Tube",
+   "construction-barrel",
+   "road traffic cones",
+   "traffic cone",
+   "traffic cones",
+   "traffic-cone",
+   "wrong traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "soruce/source": {
+  "images": 1950,
+  "classes": [
+   "Construction Helmet",
+   "no-helmet"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "deepbin-juwfd/deepbin-c-w": {
+  "images": 6296,
+  "classes": [
+   "brick",
+   "pallet",
+   "rebar",
+   "wood",
+   "Brick",
+   "Rebar",
+   "Rebar_Heap",
+   "Rebar_Stack",
+   "Wooden-Pallet",
+   "bricks",
+   "cementitious",
+   "cementitious_debris",
+   "construction-waste",
+   "log",
+   "metallic",
+   "pvc",
+   "wires"
+  ],
+  "ours": [
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "no-helmet/classification-of-helmet": {
+  "images": 4499,
+  "classes": [
+   "Construction Helmet",
+   "no-helmet",
+   "not construction helmet"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "robointurtle/roboin_yolo": {
+  "images": 1620,
+  "classes": [
+   "construction",
+   "obstacle",
+   "park",
+   "parking",
+   "stop",
+   "intersection",
+   "left",
+   "right",
+   "tune",
+   "tunnel",
+   "turn_left",
+   "turn_right"
+  ],
+  "ours": [
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "tm-thesis/conversion-7bkbc": {
+  "images": 200,
+  "classes": [
+   "Concrete Crack",
+   "Construction Joint",
+   "External",
+   "Insufficient",
+   "Surface defect"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "work-mpjwe/construct-object-detection": {
+  "images": 684,
+  "classes": [
+   "debris",
+   "hammer",
+   "pipe",
+   "tray",
+   "wrench",
+   "bar",
+   "base",
+   "construction-debris",
+   "construction-material",
+   "construction-tool",
+   "drill",
+   "handrail-pillar",
+   "pillar",
+   "pliers",
+   "saw",
+   "scaffold",
+   "shackles",
+   "shovel",
+   "squared-pipe",
+   "steel-plate"
+  ],
+  "ours": [
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "small-start-nodebris/add-up-extra-details": {
+  "images": 61,
+  "classes": [
+   "construction debris",
+   "no debris",
+   "non construction debris"
+  ],
+  "ours": [
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "compressive-object-tracking/road-anomalies-ztbqq": {
+  "images": 50,
+  "classes": [
+   "bus",
+   "car",
+   "roundabout",
+   "stop",
+   "50mph-speed-limit",
+   "Do not Horn",
+   "Hospital",
+   "Men-at-work",
+   "No-turning",
+   "One way",
+   "barcade",
+   "baricade",
+   "can overtake",
+   "construction ahead",
+   "crash",
+   "diversion",
+   "give way",
+   "go-slow",
+   "no-left-turn",
+   "no-parking"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "tm-thesis/reduced-images": {
+  "images": 76,
+  "classes": [
+   "Cavity in concrete",
+   "Concrete Crack",
+   "External",
+   "Insufficient",
+   "concrete construction separation",
+   "external"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "anastasias-workspace-jslec/ai_competition-whloj": {
+  "images": 563,
+  "classes": [
+   "- Auto-orientation of pixel data (with EXIF-orientation stripping)",
+   "- collaborate with your team on computer vision projects",
+   "- understand and search unstructured image data",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "==============================",
+   "Construction Site Safety - v30 raw-images_latestversion",
+   "No image augmentation techniques were applied-",
+   "Roboflow is an end-to-end computer vision platform that helps you",
+   "The dataset includes 717 images-",
+   "The following pre-processing was applied to each image:",
+   "visit https:--github-com-roboflow-notebooks"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "anshit-q6mde/fggh-y9tw0": {
+  "images": 1224,
+  "classes": [
+   "construction",
+   "danger",
+   "no entry",
+   "pedestrian crossing",
+   "roundabout",
+   "slippery road",
+   "snow",
+   "stop",
+   "traffic signal",
+   "axle_weight_limit",
+   "bend",
+   "bend left",
+   "bend right",
+   "bikes",
+   "cycle_crossing",
+   "cycles crossing",
+   "distance_limit",
+   "end_of_no_overtaking",
+   "give way",
+   "go left"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sem2l1/competition-u1dph": {
+  "images": 229,
+  "classes": [
+   "construction",
+   "green",
+   "parking",
+   "crossing",
+   "intersection",
+   "left",
+   "red_yellow",
+   "right",
+   "tunnel"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "new-workspace-b2ncp/garbage_11_26_v2": {
+  "images": 2040,
+  "classes": [
+   "betel nut bags",
+   "cement bags",
+   "chewing gum",
+   "cigarette butts",
+   "construction waste",
+   "disposable lunch boxes",
+   "fruit skins",
+   "mineral water bottles",
+   "paper towels",
+   "pop cans",
+   "waste concrete blocks",
+   "woven bags"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ai-b1c5a/gtsdb_upgraded": {
+  "images": 3795,
+  "classes": [
+   "construction",
+   "danger",
+   "no entry",
+   "pedestrian crossing",
+   "roundabout",
+   "slippery road",
+   "snow",
+   "stop",
+   "traffic signal",
+   "animals",
+   "bend",
+   "bend left",
+   "bend right",
+   "cycles crossing",
+   "give way",
+   "go left",
+   "go left or straight",
+   "go right",
+   "go right or straight",
+   "go straight"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "mohamedkamal-6a3ei/construction-sign-wsmpr": {
+  "images": 52,
+  "classes": [
+   "construction sign"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "aaf11/construction-lckqs": {
+  "images": 5458,
+  "classes": [
+   "20",
+   "21",
+   "Cars",
+   "Construction Tool",
+   "Feminist",
+   "Fire",
+   "Fire Extinguisher",
+   "Human Face",
+   "Humans",
+   "Mask",
+   "No Helmet",
+   "No Mask",
+   "No Safety Vest",
+   "Safety Cones",
+   "Toilet",
+   "Trucks",
+   "Wearing Gloves",
+   "Wearing Goggles",
+   "Wearing Helmet",
+   "Wearing Mask"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "no-helmet/source-classification": {
+  "images": 1500,
+  "classes": [
+   "Construction Helmet"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "foduxobda/combo-3p4hp": {
+  "images": 4770,
+  "classes": [
+   "human",
+   "pothole",
+   "Crack",
+   "Edgecrack",
+   "Electronic part",
+   "FOD_types",
+   "Metal object",
+   "Plastic object",
+   "Small Arms",
+   "bomblet",
+   "dropped",
+   "lightweight object",
+   "mineral-construction material",
+   "misc object",
+   "placed",
+   "projected",
+   "rubber-flexibles",
+   "thrown",
+   "wood object"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "irem36/hep6": {
+  "images": 3000,
+  "classes": [
+   "boat",
+   "bus",
+   "car",
+   "motorcycle",
+   "person",
+   "train",
+   "truck",
+   "agricultural vehicle",
+   "construction vehicle",
+   "uai",
+   "uap"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "annotate-ilnle/cone-1nd3g": {
+  "images": 222,
+  "classes": [
+   "Ambulance",
+   "Animal",
+   "Autorickshaw",
+   "Bus",
+   "Car",
+   "Commercial Vehicle",
+   "Cone",
+   "Construction Vehicle",
+   "Motorcycle",
+   "Person",
+   "Route Board",
+   "Temporary Traffic Barrier",
+   "Tractor",
+   "Traffic Sign",
+   "Truck",
+   "Unmarked Speed Bump"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "mashruk-jahangir/cone-9phow": {
+  "images": 503,
+  "classes": [
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "jkjkj/cone-hj2qb": {
+  "images": 957,
+  "classes": [
+   "blue-traffic-cone",
+   "orange-traffic-cone",
+   "yellow-traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "traffic-cone-8c5sf/cone-bwc42": {
+  "images": 839,
+  "classes": [
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "test1-yaqo3/traffic-cone-jrvbn": {
+  "images": 556,
+  "classes": [
+   "bicycle",
+   "car",
+   "cone",
+   "person",
+   "van",
+   "Cone",
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "motosport/traffic-cone-z6lab": {
+  "images": 137,
+  "classes": [
+   "Blue-traffic-cone",
+   "traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "traffic-cone-8c5sf/traffic-cone-0o8yx": {
+  "images": 383,
+  "classes": [
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": null,
+  "used_before": false
+ },
+ "ev-a4t0l/traffic-cone-u2vmm": {
+  "images": 717,
+  "classes": [
+   "cone",
+   "traffic-cone",
+   "\uae40\uc2b9\uc6b0"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "cone-detection-0kxwh/cone-detection-5f4yq": {
+  "images": 4517,
+  "classes": [
+   "-",
+   "==============================",
+   "traffic-cone - v1 2024-09-11 5:15pm"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "traffic-cone/traffice-cone": {
+  "images": 27,
+  "classes": [
+   "Traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "cyivs/traffic-cone-ub4r8": {
+  "images": 145,
+  "classes": [
+   "traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "traffic-cone-8c5sf/traffic-cone-public": {
+  "images": 383,
+  "classes": [
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "derrickmaos-workspace/skyflow-cone-detection": {
+  "images": 3151,
+  "classes": [
+   "Cone",
+   "traffic cones",
+   "yolo_tapdi - v1 2024-12-13 3:38pm"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "anthony-nolan/cone-labelling": {
+  "images": 104,
+  "classes": [
+   "9",
+   "Orange-traffic-cones"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "chip-d2opc/cone-color": {
+  "images": 108,
+  "classes": [
+   "car",
+   "Cone",
+   "Drum",
+   "Tube",
+   "traffic cone",
+   "trafficcone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "de/traffic-cone-7gmzq": {
+  "images": 267,
+  "classes": [
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ev-a4t0l/traffic-cone-zoh30": {
+  "images": 71,
+  "classes": [
+   "traffic-cone",
+   "\uae40\uc2b9\uc6b0"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "dklyolo1/traffic-cone-qmvtu": {
+  "images": 47,
+  "classes": [
+   "traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "nissanpoc/traffic-cone-oax2m": {
+  "images": 49,
+  "classes": [
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "tobii/traffic-cone-fxks1": {
+  "images": 30,
+  "classes": [
+   "traffic-cones"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "seongyun/traffic-cone-aqwji": {
+  "images": 1860,
+  "classes": [
+   "Drum",
+   "traffic barrel",
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-eahsc/person-or-traffic-cone": {
+  "images": 48,
+  "classes": [
+   "person",
+   "-person-or-trafficcone-",
+   "0",
+   "1",
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-c1ti9/traffic-cone-qpsks": {
+  "images": 710,
+  "classes": [
+   "traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "justins-workspace-yaqye/traffic-cone-f2hgc": {
+  "images": 28,
+  "classes": [
+   "Traffic-Cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "capstone-zjsgk/cone-object-data-set": {
+  "images": 1274,
+  "classes": [
+   "cone",
+   "Cone",
+   "Drum",
+   "Tube",
+   "construction-barrel",
+   "traffic barrel",
+   "traffic delinator",
+   "traffic-barrels"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "bren-kce6j/fire-extinguisher-traffic-cone": {
+  "images": 124,
+  "classes": [
+   "Find fire extinguisher - vdataset find-fire-extinguisher-mokum",
+   "Find traffic cone - vdataset find-traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jyj-lvqzw/my-first-projecttraffic-cone": {
+  "images": 962,
+  "classes": [
+   "orange-traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "iput/traffic-cone-finder": {
+  "images": 45,
+  "classes": [
+   "traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "test-dhzvg/traffic-cone-detection-tiyhs": {
+  "images": 50,
+  "classes": [
+   "traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-c1ti9/color-traffic-cone-kpfiu": {
+  "images": 553,
+  "classes": [
+   "blue-traffic-cone",
+   "orange-traffic-cone",
+   "yellow-traffic-cone"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "hazard-detection-kzrtt/fallen-tree-e4f2f": {
+  "images": 63,
+  "classes": [
+   "fallen_tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "jeevithas-workspace-vv8nz/fallen-tree-detection-8alls": {
+  "images": 99,
+  "classes": [
+   "Fallen-Tree-Detection"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "forestrestorativerobotics/of-a-fallen-tree": {
+  "images": 146,
+  "classes": [
+   "of a fallen tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "nick-jhvqi/tree-processing-iqims": {
+  "images": 158,
+  "classes": [
+   "Fallen tree",
+   "path"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "pauls-workspace-l1m4e/common-brayw": {
+  "images": 911,
+  "classes": [
+   "drone",
+   "fire",
+   "graffiti",
+   "hydrant",
+   "ladder",
+   "manhole",
+   "pallet",
+   "safety helmet",
+   "safety vest",
+   "smoke",
+   "spill",
+   "stop sign",
+   "bolt cutter",
+   "cable reel",
+   "closed door",
+   "closed window",
+   "emergency exit sign",
+   "extinguisher",
+   "fallen person",
+   "garage door"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "lumen-visual-assistant/environmental_hazards-vnsbh": {
+  "images": 3514,
+  "classes": [
+   "pothole",
+   "stone",
+   "Collapsed-Wall",
+   "Cracked pavement",
+   "Drain Hole",
+   "Fallen Electrical Pole",
+   "Fallen Signage",
+   "Fallen Tree",
+   "Fire Source",
+   "Garbage Pillups",
+   "Loose Sewer",
+   "Manhole",
+   "Open-Manhole",
+   "Pothole",
+   "Sewer",
+   "Wall"
+  ],
+  "ours": [
+   "fallen_pole",
+   "fallen_tree"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "aa-vrqxv/cp500": {
+  "images": 1502,
+  "classes": [
+   "fire",
+   "accident",
+   "fallen tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "aa-vrqxv/cp6-kdciw": {
+  "images": 1801,
+  "classes": [
+   "fire",
+   "accident",
+   "fallen tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jyccccc/my-first-project-tiryd": {
+  "images": 936,
+  "classes": [
+   "stone",
+   "fallen tree",
+   "landslide",
+   "objects",
+   "road collapse"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "hardware-sbyjf/urban-issues-kejel": {
+  "images": 270,
+  "classes": [
+   "pothole",
+   "Damaged Electrical Poles",
+   "Damaged Road Signs",
+   "Garbage",
+   "fallen-trees"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "forestrestorativerobotics/dataset_customer": {
+  "images": 907,
+  "classes": [
+   "boulder",
+   "deadfall",
+   "felling remnants",
+   "of a fallen tree",
+   "ravine",
+   "stump"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "university-of-genoa-a0rgb/obstacles-btq8u": {
+  "images": 2429,
+  "classes": [
+   "rock",
+   "fallen-tree",
+   "generic-rock",
+   "generic-tree",
+   "railway"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "farmer-czkww/farm-xn1ea": {
+  "images": 72,
+  "classes": [
+   "grass",
+   "fallen tree leaves",
+   "farm",
+   "plant A",
+   "plant B",
+   "red flower",
+   "soiles",
+   "soils",
+   "white flower",
+   "yellow flower"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": null,
+  "used_before": false
+ },
+ "pig-kft3y/yolo_detect-kkaki": {
+  "images": 7590,
+  "classes": [
+   "stone",
+   "fallen tree",
+   "landslide",
+   "road collapse"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "smartvision-vyr4n/smart-vision-project-alebi": {
+  "images": 4563,
+  "classes": [
+   "damage",
+   "fire",
+   "garbage",
+   "accident",
+   "doodle",
+   "fallen-tree",
+   "pothol"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "detection-b1qkf/electric-pole-fire-ds5hs": {
+  "images": 144,
+  "classes": [
+   "broken-pole",
+   "fire-smoke"
+  ],
+  "ours": [
+   "fallen_pole",
+   "smoke"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "yumdaniil/brawl-stars-ai-q0qkj": {
+  "images": 7032,
+  "classes": [
+   "box",
+   "coin",
+   "debris",
+   "pet",
+   "player",
+   "rock",
+   "smoke",
+   "wall",
+   "water",
+   "8-bit",
+   "Ball",
+   "Bea",
+   "Brock",
+   "Byron",
+   "Enemy",
+   "Friendly",
+   "Gem",
+   "Hot_Zone",
+   "Jesse",
+   "Me"
+  ],
+  "ours": [
+   "road_debris",
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sewage-defect-detection-s68df/sewer-defects-u8zwz": {
+  "images": 978,
+  "classes": [
+   "Buckling",
+   "Crack",
+   "Debris",
+   "Hole",
+   "Joint offset",
+   "Obstacle",
+   "Utility intrusion"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "college-ouan4/spacehack": {
+  "images": 685,
+  "classes": [
+   "debris",
+   "object",
+   "satellite",
+   "sat",
+   "space debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "chanwoo/satellites-for-korea": {
+  "images": 50,
+  "classes": [
+   "satellite",
+   "space debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "nikita-grigorev/kosmo_v1-ky8eq": {
+  "images": 554,
+  "classes": [
+   "satellite",
+   "space debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "andy-fitia/zebular": {
+  "images": 1090,
+  "classes": [
+   "debris",
+   "pet",
+   "wall",
+   "water",
+   "brawler",
+   "brawler-ally",
+   "bush",
+   "damage-zone",
+   "gas",
+   "indestructible-wall",
+   "jump-pad",
+   "power-box",
+   "power-cube",
+   "projectile",
+   "zebular"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "al-45kdp/mosquito-species": {
+  "images": 78,
+  "classes": [
+   "Culex erythrothorax",
+   "Culex tarsalis",
+   "Culiseta inornata",
+   "Debris",
+   "Insect",
+   "Mosquito"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "yoloing/tire-damage": {
+  "images": 2160,
+  "classes": [
+   "crack",
+   "debris",
+   "ground",
+   "normal",
+   "bead_damage",
+   "outside_sidewallcut",
+   "side",
+   "side_cut"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "capstone-design-ecfaa/space-debris-pidgc": {
+  "images": 4784,
+  "classes": [
+   "Debris",
+   "Satellite"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "199050418-hziee-edu-cn/cleaner-n64ho": {
+  "images": 3671,
+  "classes": [
+   "car",
+   "debris",
+   "dog",
+   "paper",
+   "people",
+   "person",
+   "plastic",
+   "trash",
+   "cleaner",
+   "paper_can",
+   "plastic_can",
+   "traffic police",
+   "trash_can"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "underwater-ztbtg/underwater-object-detection-5xmdy": {
+  "images": 1003,
+  "classes": [
+   "Accessories",
+   "Cutlery",
+   "Glass",
+   "Litter",
+   "Metal",
+   "Natual-Debris",
+   "Plastic",
+   "Rope",
+   "Rubber",
+   "Wood"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jaya-rakesh-davuluri-fba0c/all_merged-classes": {
+  "images": 3825,
+  "classes": [
+   "debris",
+   "manhole",
+   "pothole",
+   "Abondoned_house",
+   "Bad_painting",
+   "Encroachment",
+   "Graffiti",
+   "House_Under_Maintenance",
+   "Latitude_Longitude_Date_Time",
+   "aligator_cracks",
+   "communication_station",
+   "cracks",
+   "damaged_cables",
+   "garbage bins",
+   "garbage-overflow",
+   "writing_on_wall"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "field-detection-mnrmt/my-first-project-xppjy": {
+  "images": 25186,
+  "classes": [
+   "debris",
+   "stone",
+   "Bird",
+   "Cats",
+   "Cow",
+   "Deer",
+   "Dog",
+   "Elephant",
+   "Giraffle",
+   "Person",
+   "Pig",
+   "Sheep",
+   "broken_pole",
+   "fallen_tree",
+   "unbroken_pole",
+   "undefined"
+  ],
+  "ours": [
+   "fallen_pole",
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "debris-flow/debris-flow": {
+  "images": 61,
+  "classes": [
+   "debris-flow"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "gavril-birgauan/pipe-defects-detection": {
+  "images": 1000,
+  "classes": [
+   "crack",
+   "debris",
+   "hole",
+   "buckling",
+   "jntoffs",
+   "obsc",
+   "utits"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "space-debrisw/space-debris-1": {
+  "images": 2080,
+  "classes": [
+   "debris",
+   "# Space debris > 2024-06-26 9:51pm",
+   "10",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "License: CC BY 4.0",
+   "Provided by a Roboflow user",
+   "https://universe.roboflow.com/woah-noah/space-debris-mugw2"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "mti-r15l0/tsdr-pdydh": {
+  "images": 5958,
+  "classes": [
+   "roundabout",
+   "stop",
+   "70",
+   "71",
+   "72",
+   "73",
+   "74",
+   "75",
+   "axel-mass-limit",
+   "bicycles-crossing",
+   "bicycles-only",
+   "children",
+   "complementary--chevron-left",
+   "complementary--chevron-right",
+   "complementary--distance",
+   "crossing-with-barriers",
+   "crossing-without-barriers",
+   "crossroads",
+   "curve-left",
+   "curve-right"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sewage-defect-detection-s68df/sewage-defect-detection": {
+  "images": 980,
+  "classes": [
+   "Buckling",
+   "Crack",
+   "Debris",
+   "Hole",
+   "Joint offset",
+   "Obstacle",
+   "Utility intrusion"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "underwater-ztbtg/thesis-rkzov": {
+  "images": 281,
+  "classes": [
+   "Accessories",
+   "Cutlery",
+   "Glass",
+   "Litter",
+   "Metal",
+   "Natural-Debris",
+   "Plastic",
+   "Rope",
+   "Rubber",
+   "Wood"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "surface-debris-detection-7g1df/surface-debris-detection-k31hd": {
+  "images": 861,
+  "classes": [
+   "Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "new-tnbye/diplom3-4uin1": {
+  "images": 2967,
+  "classes": [
+   "satellite",
+   "space debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jaya-rakesh-davuluri-fba0c/debris-2.0": {
+  "images": 546,
+  "classes": [
+   "debris",
+   "Encroachment",
+   "garbage bins",
+   "garbage-overflow"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "orbital-debris-detection/orbital-debris-detection": {
+  "images": 34,
+  "classes": [
+   "satellite",
+   "0",
+   "1",
+   "2",
+   "Object",
+   "space debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "nikita-grigoriev-uxj7y/kosmo_duble_v9": {
+  "images": 55,
+  "classes": [
+   "satellite",
+   "space debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "wildfire2024/forestfire2024": {
+  "images": 657,
+  "classes": [
+   "Alive Tree",
+   "Beetle-Fire Tree",
+   "Dead Tree",
+   "Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "debris-detection/debris-model": {
+  "images": 460,
+  "classes": [
+   "Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "images4/merged_bottles": {
+  "images": 425,
+  "classes": [
+   "bottle",
+   "debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "lake-yxte6/lake-object": {
+  "images": 132,
+  "classes": [
+   "debris",
+   "grass",
+   "tree",
+   "colour",
+   "lake"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sohag-n9u7x/debris-mpk6p": {
+  "images": 17190,
+  "classes": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "aswathy-dpap9/debris-5jvun": {
+  "images": 2085,
+  "classes": [
+   "Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "ecoms-workspace/debris-8phq0": {
+  "images": 973,
+  "classes": [
+   "debris_can",
+   "debris_carton",
+   "debris_cup",
+   "debris_diffrentdebris",
+   "debris_fishing_gear",
+   "debris_gl_bottle",
+   "debris_glass_bottle",
+   "debris_lifebuoy",
+   "debris_packaging",
+   "debris_plastic_bag",
+   "debris_plastic_bottle",
+   "nature_animal",
+   "nature_plant",
+   "nature_rocks",
+   "nature_wood"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "nest-lbh9n/debris-6xw5r": {
+  "images": 89,
+  "classes": [
+   "debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sivaji/debris-dieux": {
+  "images": 1746,
+  "classes": [
+   "plastic_litter"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-irgvi/debris-6cokm": {
+  "images": 169,
+  "classes": [
+   "Vegetated_Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "aswathy-dpap9/debris-rhnut": {
+  "images": 1601,
+  "classes": [
+   "debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "rajesh-kumar-b-qcc3x/debris-jq7kv": {
+  "images": 29,
+  "classes": [
+   "boat",
+   "other_debris",
+   "plastic_litter",
+   "water_body",
+   "water_hyacinth"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "riverdebrissegment/debris-jbuzs": {
+  "images": 441,
+  "classes": [
+   "debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "debris-jbtjd/debris-nbmlg": {
+  "images": 992,
+  "classes": [
+   "0",
+   "Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "hilam/debris-kywav": {
+  "images": 65,
+  "classes": [
+   "Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sohag-tupuw/debris-wmbbg": {
+  "images": 2800,
+  "classes": [
+   "Debris"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "kimyeonju/debris-qbqiu": {
+  "images": 51,
+  "classes": [
+   "debris",
+   "tree"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "hazard-detection-bd/debris-nqrwm": {
+  "images": 4698,
+  "classes": [
+   "debris",
+   "broken_pole",
+   "fallen_tree",
+   "unbroken_pole",
+   "undefined"
+  ],
+  "ours": [
+   "fallen_pole",
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jaya-rakesh-davuluri-fba0c/debris-r65tg": {
+  "images": 237,
+  "classes": [
+   "debris",
+   "garbage",
+   "Encroachment",
+   "garbage-overflow"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "laasya-wdzur/road-obstacle-detection-pbirj": {
+  "images": 2529,
+  "classes": [
+   "road_obstacle"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "laasya-wdzur/road-obstacle-detection-6zwj5": {
+  "images": 3484,
+  "classes": [
+   "pothole",
+   "barrier",
+   "fallen_tree",
+   "road_debris",
+   "traffic_cone"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_blocked",
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-ganpo/road-obstacle-detection": {
+  "images": 199,
+  "classes": [
+   "road",
+   "LMVs",
+   "four_wheelers",
+   "obstacles",
+   "stalls",
+   "worksite_materials"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "josiahs-workspace-2ds0l/road-obstacle-detection-2alu7": {
+  "images": 3403,
+  "classes": [
+   "debris",
+   "obstacle",
+   "pothole",
+   "vehicle",
+   "bad road",
+   "construction_obstacle",
+   "fallen_tree",
+   "gate barrier",
+   "open_drain",
+   "road_obstruction",
+   "roadblock",
+   "rocks",
+   "sidewalk_obstruction"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_blocked",
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "tj-sjhez/obstacle-9qezo": {
+  "images": 884,
+  "classes": [
+   "Obstacle"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "static-kaefw/obstacle-tc2kz": {
+  "images": 105,
+  "classes": [
+   "obstacle",
+   "swarm"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "deepwork/obstacle-khjr3": {
+  "images": 199,
+  "classes": [
+   "fire",
+   "people",
+   "smoke",
+   "roadblock"
+  ],
+  "ours": [
+   "road_blocked",
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "dave-an-wp1mo/obstacle-yuqpj": {
+  "images": 194,
+  "classes": [
+   "obstacle",
+   "cars",
+   "obstacleb"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "yahias-workspace-w1i3v/obstacle-hnb4o": {
+  "images": 275,
+  "classes": [
+   "Obstacle"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "adoons-workspace/obstacle-znzkj": {
+  "images": 96,
+  "classes": [
+   "obstacle"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "chinh78/obstacle-ambvb": {
+  "images": 160,
+  "classes": [
+   "AFV",
+   "obstacle-right"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "1sman/obstacle-clp6v": {
+  "images": 126,
+  "classes": [
+   "4",
+   "plastic-road-barrier",
+   "traffic cone"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "luna-aqila-nayawijaya/obstacle-lb0d0": {
+  "images": 36,
+  "classes": [
+   "obstacle"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "obstaclehand-dyvog/obstacle-ce2ce": {
+  "images": 215,
+  "classes": [
+   "Obstacle"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "yleng/obstacle-zjlxk": {
+  "images": 4277,
+  "classes": [
+   "bicycle",
+   "bus",
+   "car",
+   "cone",
+   "dog",
+   "person",
+   "tricycle",
+   "spherical_roadblock"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "mobile-robot-zzdhu/obstacle-ckem4": {
+  "images": 50,
+  "classes": [
+   "Finish",
+   "Objects",
+   "Obstacle",
+   "Robot"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "traffic-ai-8xnmy/car-fire-yssjr": {
+  "images": 81,
+  "classes": [
+   "Car-fire-HK8E"
+  ],
+  "ours": [
+   "vehicle_fire"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "fire-yhil6/car-fire-m7e8d": {
+  "images": 2000,
+  "classes": [
+   "smoke",
+   "flame"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "toby-ai/fire-rl4eg": {
+  "images": 362,
+  "classes": [
+   "fire",
+   "helmet",
+   "smoke",
+   "not_helmet",
+   "not_reflective_body",
+   "reflective"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "firedetection-140ks/fire-ezwmx": {
+  "images": 100,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "coloss-lise-4dgzw/fire-52816": {
+  "images": 8939,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "2025fire/fire-gypje": {
+  "images": 15150,
+  "classes": [
+   "FIRE",
+   "SMOKE",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "evfire/car-fire-detection-500-other-xkq3v": {
+  "images": 500,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "workspace1-z41zd/fire-detection2-ojabk": {
+  "images": 1519,
+  "classes": [
+   "Fie",
+   "Fire",
+   "Null",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "airujing-aliyun-com/fire-smoke-uxbbf": {
+  "images": 758,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "aiproject-ynnc4/gun-fire-ytmez": {
+  "images": 400,
+  "classes": [
+   "pistol",
+   "smoke",
+   "Fire"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "fire-a7xyy/vehicle-fire-lz9wt": {
+  "images": 681,
+  "classes": [
+   "Vehicle Fire"
+  ],
+  "ours": [
+   "vehicle_fire"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fire-a7xyy/ai-vehicle-fire-detection": {
+  "images": 815,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "studentwork/fire-b4gzb": {
+  "images": 6062,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "drone-pfm2s/fire-dnkkx": {
+  "images": 20354,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "water-rg4td/person-smoke-vehicle-fire": {
+  "images": 339,
+  "classes": [
+   "fire",
+   "person",
+   "smoke",
+   "Vehicle"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "drone-pfm2s/person-vehicle-fire-smoke_water": {
+  "images": 23255,
+  "classes": [
+   "boat",
+   "fire",
+   "person",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "water-rg4td/person-smoke-vehicle-fire-uc3kw": {
+  "images": 162,
+  "classes": [
+   "fire",
+   "person",
+   "smoke",
+   "Vehicle"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "test-pkubl/fire-1-bjvbz": {
+  "images": 4811,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "dvids-workspace-5mfuw/fire-detection-ecb2q": {
+  "images": 8939,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "leilamegdiche/fire-detection-rsqrr": {
+  "images": 1542,
+  "classes": [
+   "fire",
+   "light",
+   "smoke",
+   "no-fire"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "large-benchmark-datasets/logistics-sz9jr": {
+  "images": 99238,
+  "classes": [
+   "barcode",
+   "car",
+   "cardboard box",
+   "fire",
+   "forklift",
+   "freight container",
+   "helmet",
+   "ladder",
+   "license plate",
+   "person",
+   "qr code",
+   "road sign",
+   "safety vest",
+   "smoke",
+   "traffic light",
+   "truck",
+   "van",
+   "wood pallet",
+   "gloves",
+   "traffic cone"
+  ],
+  "ours": [
+   "road_construction",
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "kuumoneko/fire-detection-for-khkt": {
+  "images": 10967,
+  "classes": [
+   "fire",
+   "object",
+   "smoke",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "Liquid",
+   "Metal",
+   "Solid"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "MIT",
+  "used_before": false
+ },
+ "fire-dataset-tp9jt/fire-detection-sejra": {
+  "images": 8939,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "detection-e83li/smokeandfire": {
+  "images": 9848,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "visionwork/smoking_person": {
+  "images": 3895,
+  "classes": [
+   "Cigarette",
+   "Person",
+   "Smoke",
+   "Vape"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "mytest-blult/fire-smoke-detection-eozii": {
+  "images": 8785,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "roboflow-100/smoke-uvylj": {
+  "images": 746,
+  "classes": [
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-i6bzi/smoking-person-detection-ec7ec": {
+  "images": 977,
+  "classes": [
+   "person",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "situational-awarnessinnovsense/fire-detection-ypseh": {
+  "images": 9558,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fire-32zax/fire-aonru": {
+  "images": 9629,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "veli-t/firesmokedetection-5w49j": {
+  "images": 5749,
+  "classes": [
+   "fire",
+   "smoke",
+   "Fire"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "firedetection-sserj/fire_detection-uhbdr": {
+  "images": 86617,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ensam-swz2h/smoke-detection-88ggt": {
+  "images": 248,
+  "classes": [
+   "person",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ak-rfpt5/fire-and-smoke-detection-idbvj": {
+  "images": 9332,
+  "classes": [
+   "fire",
+   "smoke",
+   "3",
+   "4",
+   "5",
+   "Cooking Oil",
+   "Electrical",
+   "Fire",
+   "Gas",
+   "Liquid",
+   "Metal",
+   "Solid",
+   "default",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fire-project/fire-and-smoke-lkzok": {
+  "images": 11930,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sreyoshi-mitra/fire_detection-d5jqa": {
+  "images": 7893,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "middle-east-tech-university/fire-and-smoke-detection-hiwia": {
+  "images": 6391,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "latifa-sassi-zqgnz/fire-smoke-mx4z8": {
+  "images": 9010,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "gradproject-4qcgs/fire-smoke-lzyry": {
+  "images": 6256,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "2709-qrfck/fire-q29fp": {
+  "images": 5949,
+  "classes": [
+   "fire",
+   "smoke",
+   "Fire",
+   "clear",
+   "nf"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "brad-dwyer/wildfire-smoke": {
+  "images": 737,
+  "classes": [
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "BY-NC-SA 4.0",
+  "used_before": false
+ },
+ "richie-lab/smoking-tasfx": {
+  "images": 5786,
+  "classes": [
+   "smoking",
+   "Cigarette",
+   "Person",
+   "Smoke",
+   "Vape"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "deteksi-asap-api/deteksiasapapi-rq3px": {
+  "images": 6071,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "buitems-ycaeh/fire-smoke-datasets": {
+  "images": 9429,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "my-space-3zzwr/fire-smoke-detection-odvk6": {
+  "images": 5000,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fireandsmokepart1/fireandsmokedataset1": {
+  "images": 8252,
+  "classes": [
+   "fire",
+   "smoke",
+   "\\",
+   "c",
+   "other",
+   "y"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "fire-project/new_fire-jbaii": {
+  "images": 21210,
+  "classes": [
+   "fire",
+   "person",
+   "smoke",
+   "Apron",
+   "Bare hands",
+   "Boot",
+   "Cap",
+   "gloves",
+   "hairnet",
+   "no_Apron",
+   "no_hairnet",
+   "other",
+   "without_boot"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "object-detection-for-umi/fire_smoke_detection-4ypoh": {
+  "images": 695,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "spyrobot/fire-smoke-and-human-detector": {
+  "images": 9749,
+  "classes": [
+   "fire",
+   "human",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ipv-investigacao/wildfire-detection-5odum": {
+  "images": 3110,
+  "classes": [
+   "smoke",
+   "Fire"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "custom-thxhn/fire-wrpgm": {
+  "images": 979,
+  "classes": [
+   "smoke",
+   "Fire",
+   "`",
+   "default"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ismael-rodriguez/valorant-smokes-and-flashes": {
+  "images": 8262,
+  "classes": [
+   "smoke",
+   "flash",
+   "viper-ult",
+   "viper-wall"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "catargiuconstantin/firesmokedataset": {
+  "images": 21118,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "roboflow-ngkro/logistics-h0uec": {
+  "images": 104784,
+  "classes": [
+   "barcode",
+   "car",
+   "cardboard box",
+   "fire",
+   "forklift",
+   "freight container",
+   "helmet",
+   "ladder",
+   "license plate",
+   "person",
+   "qr code",
+   "road sign",
+   "safety vest",
+   "smoke",
+   "traffic light",
+   "truck",
+   "van",
+   "wood pallet",
+   "freight container text",
+   "gloves"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": null,
+  "used_before": false
+ },
+ "ghulam-ishaq-khan-institute-3qit1/forest-fire-detection-fis51": {
+  "images": 870,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "emads-workspace-7vnih/fire-smoke-qaict": {
+  "images": 709,
+  "classes": [
+   "Flame",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "athikhuns-workspace/fire-and-smoke-c882c": {
+  "images": 311,
+  "classes": [
+   "fire",
+   "smoke",
+   "flame"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "mahmoud-9wyf6/fire-smoke-detection": {
+  "images": 202,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "newstuff/fire-smoke-oy01q": {
+  "images": 3052,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "wojtek-bednorz-oertn/fire-smoke-xfvrl": {
+  "images": 9767,
+  "classes": [
+   "smoke",
+   "0",
+   "1",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "ppedet/fire-smoke-8at5o": {
+  "images": 5932,
+  "classes": [
+   "fire",
+   "human",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "eagle-eye-0g9vq/smoke-fire-fig5u": {
+  "images": 357,
+  "classes": [
+   "smoke",
+   "objects"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "object-detection-istuk/fire-smoke-1lidj": {
+  "images": 1851,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "forestfireai/fire-smoke-em9wx": {
+  "images": 4222,
+  "classes": [
+   "fire",
+   "smoke",
+   "default"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "taowang/fire-smoke-lftbo": {
+  "images": 6944,
+  "classes": [
+   "fire",
+   "smoke",
+   "0",
+   "1"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sixabnormalbehavivor/fire-smoke-hx55p": {
+  "images": 1473,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "firsttry-2zqyq/fire-smoke-awvye": {
+  "images": 293,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "yldz-teknik-niversitesi/fire-smoke-4sogz": {
+  "images": 913,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "sejong-x037c/fire-smoke-f1fv1": {
+  "images": 8939,
+  "classes": [
+   "fire",
+   "smoke",
+   "other"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "debs-workplace/fire-smoke-peub0": {
+  "images": 500,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "my-ou2vk/smoke-fire-crq5b": {
+  "images": 30043,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "yolo-gsv3g/fire-smoke-datui": {
+  "images": 80,
+  "classes": [
+   "Fire",
+   "Fire-Smoke",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "test-h7wfm/fire-smoke-s6dc4": {
+  "images": 803,
+  "classes": [
+   "Fire",
+   "Smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "uvic/fire-smoke-fgvwu": {
+  "images": 1715,
+  "classes": [
+   "smoke",
+   "Fire",
+   "default"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "senem/fire-smoke-vmmyk": {
+  "images": 468,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "tejaswini-raj/fire-smoke-epetf": {
+  "images": 1311,
+  "classes": [
+   "fire",
+   "smoke"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "thesis-grzdh/road-hazard-detection-hxntc": {
+  "images": 1910,
+  "classes": [
+   "pedestrian",
+   "pothole",
+   "animals",
+   "humps",
+   "roadworks"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "olumuyiwas-workspace/road-hazard-detector": {
+  "images": 1308,
+  "classes": [
+   "car",
+   "crack",
+   "person",
+   "pothole",
+   "tricycle",
+   "billboard",
+   "edge_cutting",
+   "patching",
+   "road_obstacle",
+   "surface_deformation",
+   "utility_pole"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "capstone-k24oh/road-hazard-detection": {
+  "images": 6484,
+  "classes": [
+   "Box",
+   "Crocodile Crack",
+   "Excavator",
+   "Garbage",
+   "Line Crack",
+   "Manhole",
+   "Pothole"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "rugved-1hbyd/road-hazard-detection-prip4": {
+  "images": 62,
+  "classes": [
+   "car",
+   "debris",
+   "2 Wheeler",
+   "3 wheeler",
+   "Bad patch",
+   "Truck",
+   "big_pothole",
+   "small_pothole",
+   "speedbreaker"
+  ],
+  "ours": [
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "daniels-workspace-aftvk/road-hazard-detection-aprbe": {
+  "images": 370,
+  "classes": [
+   "debris",
+   "construction_obstacle",
+   "fallen_cargos",
+   "fallen_tree",
+   "moving_vehicle",
+   "rocks",
+   "stopped_vehicle"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "Public Domain",
+  "used_before": false
+ },
+ "kaustav-vd2tj/hazard-pe7fw": {
+  "images": 5680,
+  "classes": [
+   "fire",
+   "smoke",
+   "Puddle",
+   "accident",
+   "rocks"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": null,
+  "used_before": false
+ },
+ "handong-university/road-hazard-factor-detection": {
+  "images": 901,
+  "classes": [
+   "bike",
+   "bus",
+   "car",
+   "cone",
+   "crack",
+   "face",
+   "manhole",
+   "person",
+   "pothole",
+   "0",
+   "1",
+   "10",
+   "11",
+   "12",
+   "2",
+   "3",
+   "4",
+   "5",
+   "7",
+   "9"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "thesis-grzdh/road-hazard-detection-5-zxkrv": {
+  "images": 2083,
+  "classes": [
+   "pedestrian",
+   "pothole",
+   "animals",
+   "humps",
+   "roadworks"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "thesis-grzdh/road-hazard-detection-6": {
+  "images": 5000,
+  "classes": [
+   "pedestrian",
+   "pothole",
+   "animals",
+   "humps",
+   "roadworks"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "thesis-grzdh/road-hazard-detection-2-shhvb": {
+  "images": 1282,
+  "classes": [
+   "pedestrian",
+   "pothole",
+   "animals",
+   "humps",
+   "roadworks"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "project-una8p/road-disaster-dataset": {
+  "images": 555,
+  "classes": [
+   "bus",
+   "car",
+   "fire",
+   "motorcycle",
+   "person",
+   "smoke",
+   "truck"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "loucif-hebbache/disaster-lsyoa": {
+  "images": 220,
+  "classes": [
+   "Car",
+   "Damaged_Roof",
+   "Deconstruction",
+   "Flooded_Area",
+   "Undamaged_Roof",
+   "Vegetation"
+  ],
+  "ours": [
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "school-9zcc8/disaster-dataset2": {
+  "images": 4098,
+  "classes": [
+   "fire",
+   "smoke",
+   "caraccident",
+   "collapse"
+  ],
+  "ours": [
+   "smoke"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "rail-project-fg3pc/rail-way-ogfde": {
+  "images": 811,
+  "classes": [
+   "elephant",
+   "goat",
+   "human",
+   "lion",
+   "rock",
+   "fallen_tree",
+   "track"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "lap-ymbl2/lap_project": {
+  "images": 860,
+  "classes": [
+   "wire",
+   "fallen_tree",
+   "pylon"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "tanikas-space/civic-issues-nq7sy": {
+  "images": 250,
+  "classes": [
+   "broken_street_lights",
+   "fallen_tree",
+   "illegal_dumping",
+   "overflowing_bin",
+   "potholes",
+   "waterlogging"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "prachis-workspace-3i8ln/my-first-project-srype": {
+  "images": 200,
+  "classes": [
+   "fallen_tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "my-projects-3fbn8/road-damages-gzvct": {
+  "images": 30,
+  "classes": [
+   "crack",
+   "pothole",
+   "fallen_tree",
+   "flood",
+   "rift"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "anomaly-detection-3wprl/anomaly-detecton": {
+  "images": 470,
+  "classes": [
+   "cyclist",
+   "debris",
+   "pedestrian",
+   "ANIMAL",
+   "fallen_tree",
+   "potholes",
+   "speed_braker",
+   "traffic_sign"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "siva-hleca/prior-model": {
+  "images": 4262,
+  "classes": [
+   "debris",
+   "pothole",
+   "Bad_painting",
+   "aligator_cracks",
+   "cracks",
+   "damaged_traffic-signs",
+   "fallen_tree",
+   "garden_waste",
+   "good_sign_board",
+   "sand_on_the_road",
+   "water_puddles"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "siva-hleca/all_classes_combined_new-3": {
+  "images": 1969,
+  "classes": [
+   "manhole",
+   "Abondoned_house",
+   "damaged_cables",
+   "fallen_tree",
+   "garden_waste",
+   "good_sign_board"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "hi-dkwj3/cjfeh_rorcp": {
+  "images": 1023,
+  "classes": [
+   "cat",
+   "deer",
+   "dog",
+   "person",
+   "rock",
+   "Fallen_tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "anshul-das/sih_yolo_detect": {
+  "images": 457,
+  "classes": [
+   "boat",
+   "debris",
+   "person",
+   "vehicle",
+   "collapsed_struct",
+   "damaged_building",
+   "fallen_tree",
+   "submerged_building"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "objectdetection-d4gsn/tractor-te8qq": {
+  "images": 1452,
+  "classes": [
+   "cattle",
+   "human",
+   "tractor",
+   "fallen_tree",
+   "power_line"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "jaya-rakesh-davuluri-fba0c/newclasses_v2": {
+  "images": 1391,
+  "classes": [
+   "animal_carcasses",
+   "damaged_traffic-signs",
+   "fallen_tree",
+   "garden_waste",
+   "sand_on_the_road",
+   "vehicle_waste",
+   "waste on road",
+   "water_puddles"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "maxime-myrand/50_50_oak_evergreen": {
+  "images": 356,
+  "classes": [
+   "Oak",
+   "evergreen",
+   "fallen_tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "civictrackerai/civic-issues-6qw5e": {
+  "images": 5454,
+  "classes": [
+   "garbage",
+   "pothole",
+   "fallen_tree",
+   "streetlight",
+   "water_leak"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "tensorflow-1vbok/blindapp": {
+  "images": 544,
+  "classes": [
+   "bus",
+   "construction",
+   "hole",
+   "manhole",
+   "stair",
+   "barrier",
+   "bicycle_on_street",
+   "broken_road",
+   "crowd",
+   "electric_pole",
+   "fallen_tree",
+   "objects",
+   "wall_in_front"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_blocked",
+   "road_construction"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "siva-hleca/combined-8000-images": {
+  "images": 8486,
+  "classes": [
+   "debris",
+   "manhole",
+   "pothole",
+   "Abondoned_house",
+   "Bad_painting",
+   "Encroachment",
+   "Latitude_Longitude_Date_Time",
+   "aligator_cracks",
+   "animal_carcasses",
+   "bad_traffic_light",
+   "communication_station",
+   "cracks",
+   "damaged_cables",
+   "damaged_traffic-signs",
+   "fallen_tree",
+   "garbage bins",
+   "garbage-overflow",
+   "garden_waste",
+   "good_sign_board",
+   "sand_on_the_road"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "rounak-shukla-cefqh/tree-fall-detection-gh8z2": {
+  "images": 9766,
+  "classes": [
+   "human",
+   "Leaning Tree",
+   "Uprooting",
+   "fallen_tree",
+   "standing tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "avizit-biswas/river-feature-object-detection": {
+  "images": 436,
+  "classes": [
+   "building",
+   "road",
+   "Bank_protection",
+   "Erosion",
+   "Island",
+   "bed_fall",
+   "bed_protection",
+   "bedrock",
+   "bifurcation",
+   "fallen_tree",
+   "longitudinal_bar",
+   "organic_bed",
+   "ramp",
+   "riffle",
+   "root",
+   "transverse_bar",
+   "wood_stump",
+   "woody_debris_jam"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "illegal-logging/complete-ob-illegal-logging-testing": {
+  "images": 2140,
+  "classes": [
+   "chainsaw",
+   "person",
+   "axe",
+   "domestic_animals",
+   "fallen_tree",
+   "forest_canopy",
+   "forest_damage",
+   "illegal_logger",
+   "log_pile",
+   "logging_truck",
+   "tree_stump",
+   "wild_animals"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "s2-kzcpk/merged_project-ex0jt": {
+  "images": 9313,
+  "classes": [
+   "debris",
+   "manhole",
+   "pothole",
+   "Abondoned_house",
+   "Bad_painting",
+   "Encroachment",
+   "Latitude_Longitude_Date_Time",
+   "aligator_cracks",
+   "animal_carcasses",
+   "communication_station",
+   "cracks",
+   "damaged_cables",
+   "damaged_street_lights",
+   "damaged_traffic-signs",
+   "fallen_tree",
+   "garbage bins",
+   "garbage-overflow",
+   "garden_waste",
+   "good sign boards",
+   "good_sign_board"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "siva-hleca/combined-projects22classes-2-balanced": {
+  "images": 6697,
+  "classes": [
+   "debris",
+   "manhole",
+   "pothole",
+   "Abondoned_house",
+   "Bad_painting",
+   "Encroachment",
+   "Latitude_Longitude_Date_Time",
+   "aligator_cracks",
+   "animal_carcasses",
+   "communication_station",
+   "cracks",
+   "damaged_cables",
+   "damaged_traffic-signs",
+   "fallen_tree",
+   "garbage bins",
+   "garbage-overflow",
+   "garden_waste",
+   "good_sign_board",
+   "sand_on_the_road",
+   "water_puddles"
+  ],
+  "ours": [
+   "fallen_tree",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "s3-hpxhg/merged_project_0.3_dup": {
+  "images": 883,
+  "classes": [
+   "manhole",
+   " garden_waste",
+   "Bad_painting",
+   "aligator_cracks",
+   "cracks",
+   "damaged_cables",
+   "damaged_traffic-signs",
+   "fallen_tree",
+   "garbage bins",
+   "sand_on_the_road",
+   "water_puddles",
+   "writing_on_wall"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "overflow-thaap/fallen-trees-with-palms": {
+  "images": 8704,
+  "classes": [
+   "a",
+   "fallen_tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": true
+ },
+ "fish-detection-dgju1/wasteclasification-nvuli": {
+  "images": 291,
+  "classes": [
+   "default",
+   "fallen_tree",
+   "illegal",
+   "ligal"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "dogs-vs-pigs/police-patrol-ai": {
+  "images": 38450,
+  "classes": [
+   "fire",
+   "pothole",
+   "weapon",
+   "accident",
+   "fallen_person",
+   "fallen_tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "omar-workspace-sor1i/drive-assistant": {
+  "images": 28116,
+  "classes": [
+   "animal",
+   "bike",
+   "bus",
+   "car",
+   "motor",
+   "person",
+   "pothole",
+   "rider",
+   "train",
+   "truck",
+   "-",
+   "0",
+   "ALL_MOTOR_VEHICLE_PROHIBITED",
+   "AXLE_LOAD_LIMIT",
+   "BARRIER_AHEAD",
+   "BULLOCK_AND_HANDCART_PROHIBITED",
+   "BULLOCK_PROHIBITED",
+   "COMPULSARY_AHEAD",
+   "COMPULSARY_AHEAD_OR_TURN_LEFT",
+   "COMPULSARY_AHEAD_OR_TURN_RIGHT"
+  ],
+  "ours": [
+   "road_blocked"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "test-9rurm/master-hazard": {
+  "images": 728,
+  "classes": [
+   "pothole",
+   "fallen_tree"
+  ],
+  "ours": [
+   "fallen_tree"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "yolop-o6frp/indian-dataset-idd-uc2wx": {
+  "images": 112,
+  "classes": [
+   "animal",
+   "bicycle",
+   "bus",
+   "car",
+   "debris",
+   "motorcycle",
+   "person",
+   "pothole",
+   "rider",
+   "traffic light",
+   "traffic sign",
+   "trailer",
+   "train",
+   "truck",
+   "autorickshaw",
+   "barricade",
+   "caravan",
+   "road damage",
+   "vehicle fallback"
+  ],
+  "ours": [
+   "road_blocked",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ },
+ "pro-mp6pd/road-yaugr": {
+  "images": 598,
+  "classes": [
+   "obstacle",
+   "pothole",
+   "accident",
+   "emergency car",
+   "road work",
+   "road worker",
+   "sinkhole"
+  ],
+  "ours": [
+   "road_construction",
+   "road_debris"
+  ],
+  "license": "CC BY 4.0",
+  "used_before": false
+ }
+}

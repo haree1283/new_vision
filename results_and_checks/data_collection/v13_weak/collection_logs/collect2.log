@@ -1,0 +1,231 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 726.69it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 342/729 [00:00<00:00, 3404.83it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 4866.34it/s]
+source ready fallen_tree 1437
+source ready road_blocked 1700
+source ready road_construction 1706
+source ready road_blocked__b2 2522
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 743.35it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  88%|████████▊ | 639/729 [00:00<00:00, 6389.15it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 7028.69it/s]
+source ready fallen_tree 1437
+source ready road_blocked 1700
+source ready road_blocked__b2 2522
+source ready road_construction 1706
+source ready aa-vrqxv/cp6-kdciw {'fallen_tree': 1440}
+source ready aabha/bap-obqut {'road_blocked': 7}
+source ready capstone-k24oh/road-hazard-detection {'road_construction': 1356}
+source ready civictrackerai/civic-issues-6qw5e {'fallen_tree': 2940}
+source ready detection-b1qkf/electric-pole-fire-ds5hs {}
+source ready dogs-vs-pigs/police-patrol-ai {'fallen_tree': 854}
+source ready fire-a7xyy/vehicle-fire-lz9wt {'vehicle_fire': 775}
+source ready golf-cart/golfv3 {'road_construction': 109}
+source ready idd-dataset-uls88/idd_dataset-jhm58 {'road_debris': 221, 'road_blocked': 162}
+source ready jaya-rakesh-davuluri-fba0c/newclasses_v2 {'fallen_tree': 194}
+source ready jorge-tneqh/bbox_complete_dataset_thesis {'road_blocked': 7623, 'road_construction': 1757}
+source ready josiahs-workspace-2ds0l/road-obstacle-detection-2alu7 {'road_blocked': 213, 'fallen_tree': 341, 'road_debris': 250, 'road_construction': 67}
+source ready laasya-wdzur/road-obstacle-detection-6zwj5 {'road_blocked': 696, 'road_debris': 197, 'fallen_tree': 319}
+source ready lumen-visual-assistant/environmental_hazards-vnsbh {'fallen_tree': 26}
+source ready pig-kft3y/yolo_detect-kkaki {'fallen_tree': 7530}
+source ready siva-hleca/prior-model {'road_debris': 903, 'fallen_tree': 404}
+source ready smartvision-vyr4n/smart-vision-project-alebi {'fallen_tree': 813}
+source ready thesis-grzdh/road-hazard-detection-6 {'road_construction': 1965}
+18:16 processed 1000 (20730/h) kept 229 {'road_blocked': 63, 'fallen_tree': 45, 'road_construction': 45, 'road_debris': 76}
+source ready hazard-detection-bd/debris-nqrwm {'fallen_pole': 1635, 'fallen_tree': 20810, 'road_debris': 932}
+source ready robo-oigbq/blind-object-extra-ap3g1 {'road_blocked': 265}
+source ready s2-kzcpk/merged_project-ex0jt {'fallen_tree': 823, 'road_debris': 931}
+source ready sohag-n9u7x/debris-mpk6p {}
+18:22 processed 2750 (17749/h) kept 580 {'road_blocked': 132, 'fallen_tree': 92, 'road_construction': 92, 'road_debris': 158, 'fallen_pole': 106}
+18:26 processed 3250 (14760/h) kept 744 {'road_blocked': 175, 'fallen_tree': 122, 'road_construction': 122, 'road_debris': 209, 'fallen_pole': 116}
+18:32 processed 4000 (12591/h) kept 1069 {'road_blocked': 265, 'fallen_tree': 185, 'road_construction': 185, 'road_debris': 318, 'fallen_pole': 116}
+18:35 processed 5000 (13249/h) kept 1309 {'road_blocked': 331, 'fallen_tree': 232, 'road_construction': 232, 'road_debris': 398, 'fallen_pole': 116}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 723.63it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 12081.60it/s]
+source ready fallen_tree 1437
+source ready road_blocked 1700
+source ready road_blocked__b2 2522
+source ready road_construction 1706
+source ready road_construction__b2 2782
+source ready aa-vrqxv/cp6-kdciw {'fallen_tree': 1440}
+source ready aabha/bap-obqut {'road_blocked': 7}
+source ready capstone-k24oh/road-hazard-detection {'road_construction': 1356}
+source ready civictrackerai/civic-issues-6qw5e {'fallen_tree': 2940}
+source ready detection-b1qkf/electric-pole-fire-ds5hs {}
+source ready dogs-vs-pigs/police-patrol-ai {'fallen_tree': 854}
+source ready fire-a7xyy/vehicle-fire-lz9wt {'vehicle_fire': 775}
+source ready golf-cart/golfv3 {'road_construction': 109}
+source ready hazard-detection-bd/debris-nqrwm {'fallen_pole': 1635, 'fallen_tree': 20810, 'road_debris': 932}
+source ready idd-dataset-uls88/idd_dataset-jhm58 {'road_debris': 221, 'road_blocked': 162}
+source ready jaya-rakesh-davuluri-fba0c/newclasses_v2 {'fallen_tree': 194}
+source ready jorge-tneqh/bbox_complete_dataset_thesis {'road_blocked': 7623, 'road_construction': 1757}
+source ready josiahs-workspace-2ds0l/road-obstacle-detection-2alu7 {'road_blocked': 213, 'fallen_tree': 341, 'road_debris': 250, 'road_construction': 67}
+source ready laasya-wdzur/road-obstacle-detection-6zwj5 {'road_blocked': 696, 'road_debris': 197, 'fallen_tree': 319}
+source ready lumen-visual-assistant/environmental_hazards-vnsbh {'fallen_tree': 26}
+source ready pig-kft3y/yolo_detect-kkaki {'fallen_tree': 7530}
+source ready robo-oigbq/blind-object-extra-ap3g1 {'road_blocked': 265}
+source ready s2-kzcpk/merged_project-ex0jt {'fallen_tree': 823, 'road_debris': 931}
+source ready siva-hleca/prior-model {'road_debris': 903, 'fallen_tree': 404}
+source ready smartvision-vyr4n/smart-vision-project-alebi {'fallen_tree': 813}
+source ready sohag-n9u7x/debris-mpk6p {}
+source ready thesis-grzdh/road-hazard-detection-6 {'road_construction': 1965}
+18:39 processed 750 (43740/h) kept 1471 {'road_blocked': 376, 'fallen_tree': 264, 'road_construction': 264, 'road_debris': 451, 'fallen_pole': 116}
+18:41 processed 1500 (29802/h) kept 1598 {'road_blocked': 412, 'fallen_tree': 288, 'road_construction': 288, 'road_debris': 494, 'fallen_pole': 116}
+18:41 processed 1750 (27983/h) kept 1648 {'road_blocked': 425, 'fallen_tree': 298, 'road_construction': 298, 'road_debris': 511, 'fallen_pole': 116}
+source ready anis-xhapm/fire-detection-in1i0 {}
+source ready car-vnief/fire-d1r5c {}
+source ready car-vnief/fire-fz5lh {}
+source ready danny-wmwxg/fire-wb6t8 {}
+source ready detection-e83li/smokeandfire {'smoke': 4534}
+source ready fire-project/fire-and-smoke-lkzok {'smoke': 4896}
+source ready fire-sssor/firecops {'vehicle_fire': 782}
+source ready hbk-gkm6b/fire-smoke_detection-5ovkv {'smoke': 444}
+source ready mannagarwal/fire-sftma {'smoke': 869, 'vehicle_fire': 188}
+source ready mialo-technologies-dndrx/fire-detection-ofhl7 {}
+source ready objectdetection-rjxi3/fire-ihghl {'smoke': 213}
+source ready pfe-i4oui/car-accident-9lc7j {'road_debris': 80, 'smoke': 538}
+source ready sejong-university-pcrco/fire_detection-zxpkh {'smoke': 427}
+source ready water-rg4td/person-smoke-vehicle-fire {'smoke': 55}
+source ready wjsqorms123-seoultech-ac-kr/fire-smoke-ejl3r {'smoke': 14116}
+source ready yejin-xe9hb/fire-type-road-condition {'vehicle_fire': 825}
+source ready fallen_tree__b2 1059
+source ready 2025fire/fire-gypje {'smoke': 27500}
+source ready catargiuconstantin/firesmokedataset {'smoke': 36294}
+18:49 processed 3250 (17742/h) kept 2086 {'road_blocked': 453, 'fallen_tree': 317, 'road_construction': 317, 'road_debris': 544, 'fallen_pole': 116, 'vehicle_fire': 185, 'smoke': 154}
+18:52 processed 4000 (17058/h) kept 2285 {'road_blocked': 461, 'fallen_tree': 323, 'road_construction': 323, 'road_debris': 554, 'fallen_pole': 116, 'vehicle_fire': 277, 'smoke': 231}
+source ready fallen_pole__b2 356
+source ready smoke__b2 1120
+19:05 processed 5500 (11959/h) kept 2716 {'road_blocked': 547, 'fallen_tree': 383, 'road_construction': 383, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 329, 'smoke': 274}
+19:08 processed 6000 (11982/h) kept 2892 {'road_blocked': 598, 'fallen_tree': 418, 'road_construction': 418, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 359, 'smoke': 299}
+19:14 processed 7250 (12008/h) kept 3373 {'road_blocked': 735, 'fallen_tree': 515, 'road_construction': 514, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 441, 'smoke': 368}
+19:17 processed 7750 (11963/h) kept 3584 {'road_blocked': 795, 'fallen_tree': 557, 'road_construction': 557, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 477, 'smoke': 398}
+19:18 processed 8000 (11955/h) kept 3687 {'road_blocked': 825, 'fallen_tree': 577, 'road_construction': 577, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 495, 'smoke': 413}
+source ready vehicle_fire__b2 1517
+19:19 processed 8250 (11966/h) kept 3790 {'road_blocked': 854, 'fallen_tree': 598, 'road_construction': 598, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 513, 'smoke': 427}
+19:22 processed 8750 (11954/h) kept 3980 {'road_blocked': 909, 'fallen_tree': 636, 'road_construction': 636, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 545, 'smoke': 454}
+19:23 processed 9000 (11971/h) kept 4071 {'road_blocked': 935, 'fallen_tree': 654, 'road_construction': 654, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 561, 'smoke': 467}
+19:25 processed 9500 (11974/h) kept 4266 {'road_blocked': 991, 'fallen_tree': 693, 'road_construction': 693, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 594, 'smoke': 495}
+19:33 processed 11250 (12167/h) kept 4934 {'road_blocked': 1181, 'fallen_tree': 827, 'road_construction': 827, 'road_debris': 625, 'fallen_pole': 175, 'vehicle_fire': 709, 'smoke': 590}
+source ready road_debris__b2 1292
+19:48 processed 12000 (10254/h) kept 5098 {'road_blocked': 1186, 'fallen_tree': 831, 'road_construction': 830, 'road_debris': 771, 'fallen_pole': 175, 'vehicle_fire': 712, 'smoke': 593}
+source ready smoke__b3 874
+source ready vehicle_fire__b3 2968
+20:01 processed 12750 (9189/h) kept 5270 {'road_blocked': 1201, 'fallen_tree': 841, 'road_construction': 841, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 721, 'smoke': 601}
+20:02 processed 13000 (9252/h) kept 5360 {'road_blocked': 1227, 'fallen_tree': 859, 'road_construction': 859, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 736, 'smoke': 614}
+20:04 processed 13500 (9395/h) kept 5512 {'road_blocked': 1271, 'fallen_tree': 890, 'road_construction': 889, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 762, 'smoke': 635}
+20:06 processed 14000 (9523/h) kept 5684 {'road_blocked': 1319, 'fallen_tree': 924, 'road_construction': 924, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 792, 'smoke': 660}
+20:15 processed 14750 (9135/h) kept 5818 {'road_blocked': 1358, 'fallen_tree': 951, 'road_construction': 950, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 815, 'smoke': 679}
+20:49 processed 17250 (7860/h) kept 6091 {'road_blocked': 1436, 'fallen_tree': 1005, 'road_construction': 1005, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 862, 'smoke': 718}
+21:31 processed 20000 (6929/h) kept 6251 {'road_blocked': 1482, 'fallen_tree': 1038, 'road_construction': 1037, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 741}
+21:35 processed 21000 (7103/h) kept 6576 {'road_blocked': 1594, 'fallen_tree': 1116, 'road_construction': 1116, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 797}
+21:37 processed 21500 (7192/h) kept 6727 {'road_blocked': 1646, 'fallen_tree': 1153, 'road_construction': 1152, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 823}
+21:38 processed 21750 (7240/h) kept 6793 {'road_blocked': 1669, 'fallen_tree': 1168, 'road_construction': 1168, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 835}
+21:39 processed 22000 (7284/h) kept 6872 {'road_blocked': 1696, 'fallen_tree': 1188, 'road_construction': 1187, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 848}
+21:41 processed 22500 (7368/h) kept 7032 {'road_blocked': 1751, 'fallen_tree': 1226, 'road_construction': 1226, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 876}
+21:42 processed 22750 (7402/h) kept 7121 {'road_blocked': 1782, 'fallen_tree': 1248, 'road_construction': 1247, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 891}
+21:45 processed 23500 (7510/h) kept 7380 {'road_blocked': 1871, 'fallen_tree': 1310, 'road_construction': 1310, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 936}
+21:49 processed 24250 (7608/h) kept 7635 {'road_blocked': 1959, 'fallen_tree': 1372, 'road_construction': 1371, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 980}
+21:53 processed 25000 (7688/h) kept 7919 {'road_blocked': 2057, 'fallen_tree': 1440, 'road_construction': 1440, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1029}
+21:54 processed 25250 (7713/h) kept 8015 {'road_blocked': 2091, 'fallen_tree': 1463, 'road_construction': 1463, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1045}
+22:01 processed 26750 (7880/h) kept 8582 {'road_blocked': 2286, 'fallen_tree': 1600, 'road_construction': 1600, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1143}
+22:03 processed 27000 (7906/h) kept 8679 {'road_blocked': 2319, 'fallen_tree': 1624, 'road_construction': 1623, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1160}
+22:07 processed 28000 (8020/h) kept 9019 {'road_blocked': 2436, 'fallen_tree': 1706, 'road_construction': 1706, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1218}
+22:09 processed 28500 (8091/h) kept 9173 {'road_blocked': 2489, 'fallen_tree': 1743, 'road_construction': 1743, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1245}
+22:16 processed 30250 (8301/h) kept 9700 {'road_blocked': 2671, 'fallen_tree': 1870, 'road_construction': 1870, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1336}
+22:20 processed 31000 (8378/h) kept 9955 {'road_blocked': 2759, 'fallen_tree': 1932, 'road_construction': 1931, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1380}
+22:21 processed 31250 (8411/h) kept 10028 {'road_blocked': 2785, 'fallen_tree': 1949, 'road_construction': 1949, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1392}
+22:28 processed 33000 (8581/h) kept 10575 {'road_blocked': 2973, 'fallen_tree': 2081, 'road_construction': 2081, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1487}
+22:37 processed 35000 (8771/h) kept 11152 {'road_blocked': 3172, 'fallen_tree': 2221, 'road_construction': 2220, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1586}
+22:44 processed 36750 (8947/h) kept 11610 {'road_blocked': 3330, 'fallen_tree': 2331, 'road_construction': 2331, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1665}
+22:45 processed 37000 (8969/h) kept 11681 {'road_blocked': 3355, 'fallen_tree': 2348, 'road_construction': 2348, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1677}
+22:47 processed 37500 (9013/h) kept 11816 {'road_blocked': 3401, 'fallen_tree': 2381, 'road_construction': 2381, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1700}
+22:51 processed 38250 (9073/h) kept 12049 {'road_blocked': 3481, 'fallen_tree': 2437, 'road_construction': 2437, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1741}
+22:55 processed 39250 (9146/h) kept 12331 {'road_blocked': 3579, 'fallen_tree': 2505, 'road_construction': 2505, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1789}
+23:00 processed 41000 (9362/h) kept 12667 {'road_blocked': 3695, 'fallen_tree': 2586, 'road_construction': 2586, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1847}
+23:02 processed 41250 (9364/h) kept 12744 {'road_blocked': 3721, 'fallen_tree': 2605, 'road_construction': 2605, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1860}
+23:04 processed 41500 (9365/h) kept 12802 {'road_blocked': 3741, 'fallen_tree': 2619, 'road_construction': 2619, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1870}
+23:07 processed 42000 (9360/h) kept 12929 {'road_blocked': 3785, 'fallen_tree': 2649, 'road_construction': 2649, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1893}
+23:09 processed 42250 (9334/h) kept 12991 {'road_blocked': 3806, 'fallen_tree': 2665, 'road_construction': 2664, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1903}
+23:12 processed 42500 (9296/h) kept 13043 {'road_blocked': 3824, 'fallen_tree': 2677, 'road_construction': 2677, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1912}
+23:33 processed 44250 (8977/h) kept 13449 {'road_blocked': 3964, 'fallen_tree': 2775, 'road_construction': 2775, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1982}
+23:36 processed 44500 (8958/h) kept 13499 {'road_blocked': 3981, 'fallen_tree': 2787, 'road_construction': 2787, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 1991}
+23:42 processed 45000 (8861/h) kept 13631 {'road_blocked': 4027, 'fallen_tree': 2819, 'road_construction': 2819, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2013}
+23:52 processed 45750 (8730/h) kept 13828 {'road_blocked': 4095, 'fallen_tree': 2866, 'road_construction': 2866, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2048}
+00:02 processed 46500 (8608/h) kept 14046 {'road_blocked': 4170, 'fallen_tree': 2919, 'road_construction': 2919, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2085}
+00:14 processed 47500 (8471/h) kept 14266 {'road_blocked': 4246, 'fallen_tree': 2972, 'road_construction': 2972, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2123}
+00:32 processed 48750 (8253/h) kept 14525 {'road_blocked': 4335, 'fallen_tree': 3035, 'road_construction': 3034, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2168}
+01:10 processed 51750 (7907/h) kept 15144 {'road_blocked': 4549, 'fallen_tree': 3184, 'road_construction': 3184, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2274}
+01:40 processed 55000 (7813/h) kept 15646 {'road_blocked': 4642, 'fallen_tree': 3335, 'road_construction': 3334, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2382}
+02:03 processed 58250 (7853/h) kept 16001 {'road_blocked': 4642, 'fallen_tree': 3466, 'road_construction': 3465, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2475}
+02:15 processed 60000 (7874/h) kept 16206 {'road_blocked': 4642, 'fallen_tree': 3541, 'road_construction': 3541, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2529}
+02:20 processed 61000 (7916/h) kept 16297 {'road_blocked': 4642, 'fallen_tree': 3575, 'road_construction': 3574, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2553}
+02:23 processed 61500 (7929/h) kept 16337 {'road_blocked': 4642, 'fallen_tree': 3589, 'road_construction': 3589, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2564}
+02:25 processed 61750 (7925/h) kept 16361 {'road_blocked': 4642, 'fallen_tree': 3598, 'road_construction': 3598, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2570}
+02:36 processed 63750 (7991/h) kept 16550 {'road_blocked': 4642, 'fallen_tree': 3668, 'road_construction': 3667, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2620}
+03:02 processed 69500 (8269/h) kept 17019 {'road_blocked': 4642, 'fallen_tree': 3876, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2769}
+03:11 processed 73750 (8616/h) kept 17290 {'road_blocked': 4642, 'fallen_tree': 4034, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 2882}
+03:26 processed 79000 (8967/h) kept 18025 {'road_blocked': 4642, 'fallen_tree': 4463, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3188}
+03:30 processed 80000 (9018/h) kept 18241 {'road_blocked': 4642, 'fallen_tree': 4589, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3278}
+03:33 processed 81000 (9074/h) kept 18436 {'road_blocked': 4642, 'fallen_tree': 4703, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3359}
+03:34 processed 81250 (9088/h) kept 18491 {'road_blocked': 4642, 'fallen_tree': 4735, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3382}
+03:38 processed 82250 (9141/h) kept 18701 {'road_blocked': 4642, 'fallen_tree': 4857, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3470}
+03:40 processed 83000 (9184/h) kept 18825 {'road_blocked': 4642, 'fallen_tree': 4930, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3521}
+03:42 processed 83500 (9209/h) kept 18931 {'road_blocked': 4642, 'fallen_tree': 4992, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3565}
+03:47 processed 85000 (9288/h) kept 19220 {'road_blocked': 4642, 'fallen_tree': 5160, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3686}
+03:48 processed 85250 (9301/h) kept 19270 {'road_blocked': 4642, 'fallen_tree': 5189, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3707}
+03:48 processed 85500 (9313/h) kept 19346 {'road_blocked': 4642, 'fallen_tree': 5234, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3738}
+03:52 processed 86500 (9366/h) kept 19612 {'road_blocked': 4642, 'fallen_tree': 5389, 'road_construction': 3779, 'road_debris': 890, 'fallen_pole': 175, 'vehicle_fire': 888, 'smoke': 3849}
+v13 weak collection 2026-12-04 03:59: kept 19974 (goal 25000)
+
+road_debris        kept    890  quota 6000
+road_blocked       kept   4642  quota 5000
+fallen_pole        kept    175  quota 4000
+fallen_tree        kept   5600  quota 3500
+road_construction  kept   3779  quota 3500
+vehicle_fire       kept    888  quota 3000
+smoke              kept   4000  quota 2500
+
+  fallen_pole        ov                             59
+  fallen_pole        rf_debris-nqrwm                116
+  fallen_tree        ov                             20
+  fallen_tree        rf_civic-issues-6qw5e          1091
+  fallen_tree        rf_cp6-kdciw                   529
+  fallen_tree        rf_debris-nqrwm                3360
+  fallen_tree        rf_environmental_hazards-vn    7
+  fallen_tree        rf_newclasses_v2               38
+  fallen_tree        rf_police-patrol-ai            179
+  fallen_tree        rf_road-obstacle-detection-    134
+  fallen_tree        rf_yolo_detect-kkaki           242
+  road_blocked       ov                             882
+  road_blocked       rf_bap-obqut                   5
+  road_blocked       rf_bbox_complete_dataset_th    3342
+  road_blocked       rf_blind-object-extra-ap3g1    137
+  road_blocked       rf_idd_dataset-jhm58           137
+  road_blocked       rf_road-obstacle-detection-    139
+  road_construction  ov                             1207
+  road_construction  rf_bbox_complete_dataset_th    576
+  road_construction  rf_golfv3                      69
+  road_construction  rf_road-hazard-detection       659
+  road_construction  rf_road-hazard-detection-6     1249
+  road_construction  rf_road-obstacle-detection-    19
+  road_debris        ov                             265
+  road_debris        rf_car-accident-9lc7j          32
+  road_debris        rf_debris-nqrwm                10
+  road_debris        rf_idd_dataset-jhm58           205
+  road_debris        rf_merged_project-ex0jt        103
+  road_debris        rf_prior-model                 148
+  road_debris        rf_road-obstacle-detection-    127
+  smoke              rf_car-accident-9lc7j          14
+  smoke              rf_fire-and-smoke-lkzok        1059
+  smoke              rf_fire-gypje                  1057
+  smoke              rf_fire-ihghl                  49
+  smoke              rf_fire-sftma                  266
+  smoke              rf_fire-smoke-ejl3r            555
+  smoke              rf_fire-smoke_detection-5ov    68
+  smoke              rf_fire_detection-zxpkh        60
+  smoke              rf_smokeandfire                872
+  vehicle_fire       ov                             89
+  vehicle_fire       rf_fire-sftma                  122
+  vehicle_fire       rf_fire-type-road-condition    307
+  vehicle_fire       rf_firecops                    370
+ALL DONE

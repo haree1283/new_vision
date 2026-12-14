@@ -1,0 +1,985 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 4391.94it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 8094.90it/s]
+queued ov fallen_pole 89
+queued yt vehicle_fire 84
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 12497.93it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  65%|██████▍   | 471/729 [00:00<00:00, 4690.86it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 4839.44it/s]
+queued ov fallen_pole 620
+queued yt vehicle_fire 652
+queued cm vehicle_fire 4
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready kaustav-vd2tj/hazard-pe7fw {'vehicle_fire(fire)': 1948}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {'road_debris': 2527}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+source ready sohag-tupuw/debris-wmbbg {'road_debris': 2800}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 12889.69it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 12064.92it/s]
+queued ov road_debris 74
+queued ov fallen_pole 620
+queued yt vehicle_fire 766
+queued cm vehicle_fire 4
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready kaustav-vd2tj/hazard-pe7fw {'vehicle_fire(fire)': 1948}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {'road_debris': 2527}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+source ready sohag-tupuw/debris-wmbbg {'road_debris': 2800}
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 270ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 247ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 185ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 48ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 381ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 208ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 294ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 120ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 265ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 176ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 130ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 258ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 354ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 128ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 361ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 203ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued ov road_debris 471
+queued yt vehicle_fire 363
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 219ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 406ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 720ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 661ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 302ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 159ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 115ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 219ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 839ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 383ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 700ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 189ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued ov road_debris 435
+queued yt vehicle_fire 503
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 1.36s
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 130ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 276ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 232ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 360ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 143ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 12587.95it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  83%|████████▎ | 606/729 [00:00<00:00, 6058.04it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 6359.78it/s]
+queued ov road_debris 1316
+queued ov fallen_pole 620
+queued yt vehicle_fire 1996
+queued cm vehicle_fire 7
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready kaustav-vd2tj/hazard-pe7fw {'vehicle_fire(fire)': 1948}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {'road_debris': 2527}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+source ready sohag-tupuw/debris-wmbbg {'road_debris': 2800}
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 636ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 916ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 11360.52it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 10635.70it/s]
+queued ov road_debris 1322
+queued ov fallen_pole 620
+queued yt vehicle_fire 2131
+queued cm vehicle_fire 7
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready kaustav-vd2tj/hazard-pe7fw {'vehicle_fire(fire)': 1948}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+source ready sohag-tupuw/debris-wmbbg {'road_debris': 2800}
+queued ov road_debris 411
+queued yt vehicle_fire 385
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 557ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 118ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 304ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 159ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 365ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 122ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 365ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 240ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 279ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 123ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 416ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 130ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued ov vehicle_fire 313
+queued ov road_debris 115
+queued yt vehicle_fire 492
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 250ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 133ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 543ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 4.70s
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 4.30s
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 2.61s
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 856ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 155ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 531ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 256ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 235ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 104ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 226ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 90ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 901ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 1.00s
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 270ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 154ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 257ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 1.15s
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 249ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 435ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 569ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 145ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 276ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 352ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 229ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 104ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued ov vehicle_fire 436
+queued yt vehicle_fire 415
+queued cm vehicle_fire 3
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 242ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 149ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 263ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 171ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 2.00s
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 4.11s
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 335ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 111ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 340ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 2.88s
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 265ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 378ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued ov vehicle_fire 210
+queued yt vehicle_fire 210
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 736.02it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 16342.40it/s]
+queued ov vehicle_fire 959
+queued ov road_debris 1848
+queued ov fallen_pole 620
+queued yt vehicle_fire 3676
+queued cm vehicle_fire 12
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready kaustav-vd2tj/hazard-pe7fw {'vehicle_fire(fire)': 1948}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+source ready sohag-tupuw/debris-wmbbg {'road_debris': 2800}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 19562.99it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 14927.00it/s]
+queued ov vehicle_fire 959
+queued ov road_debris 1848
+queued ov fallen_pole 620
+queued yt vehicle_fire 3967
+queued cm vehicle_fire 12
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready kaustav-vd2tj/hazard-pe7fw {'vehicle_fire(fire)': 1948}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+queued yt vehicle_fire 513
+queued yt road_debris 268
+queued cm vehicle_fire 15
+queued yt vehicle_fire 498
+queued yt road_debris 398
+queued cm vehicle_fire 4
+queued yt vehicle_fire 231
+queued yt road_debris 237
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 831.21it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 13843.97it/s]
+queued ov vehicle_fire 959
+queued ov road_debris 1848
+queued ov fallen_pole 620
+queued yt vehicle_fire 5286
+queued yt road_debris 963
+queued cm vehicle_fire 31
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready kaustav-vd2tj/hazard-pe7fw {'vehicle_fire(fire)': 1948}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 5100.08it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 17366.78it/s]
+queued ov vehicle_fire 959
+queued ov road_debris 1848
+queued ov fallen_pole 620
+queued yt vehicle_fire 5315
+queued yt road_debris 1022
+queued cm vehicle_fire 31
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+12:15 processed 600 (7277/h) kept {'vehicle_fire': 86, 'fallen_pole': 86, 'road_debris': 114}
+queued yt vehicle_fire 501
+queued yt road_debris 288
+queued cm vehicle_fire 5
+queued yt vehicle_fire 377
+queued yt road_debris 219
+queued cm vehicle_fire 1
+queued yt vehicle_fire 586
+queued yt road_debris 274
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 7727.16it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 7288.69it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 7277.29it/s]
+queued ov vehicle_fire 959
+queued ov road_debris 1848
+queued ov fallen_pole 620
+queued yt vehicle_fire 6779
+queued yt road_debris 1979
+queued cm vehicle_fire 37
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 259ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 132ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 255ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 367ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+12:32 processed 200 (4040/h) kept {'vehicle_fire': 151, 'fallen_pole': 151, 'road_debris': 201}
+queued yt road_debris 295
+queued cm vehicle_fire 5
+queued yt road_debris 130
+queued cm vehicle_fire 5
+queued yt road_debris 329
+queued cm vehicle_fire 2
+queued yt road_debris 641
+12:52 processed 2000 (5184/h) kept {'vehicle_fire': 223, 'fallen_pole': 222, 'road_debris': 296}
+12:54 processed 2200 (5439/h) kept {'vehicle_fire': 227, 'fallen_pole': 227, 'road_debris': 302}
+queued yt road_debris 405
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 210ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 158ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued yt road_debris 663
+queued cm vehicle_fire 1
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 275ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 106ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 519ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 2.22s
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued yt road_debris 164
+queued yt fallen_pole 369
+queued cm vehicle_fire 5
+queued yt road_debris 116
+queued yt fallen_pole 490
+queued cm vehicle_fire 1
+queued yt fallen_pole 597
+queued yt fallen_pole 431
+queued cm vehicle_fire 5
+queued yt fallen_pole 553
+queued cm vehicle_fire 2
+queued yt fallen_pole 562
+queued yt fallen_pole 624
+queued cm vehicle_fire 98
+queued yt fallen_pole 278
+queued cm vehicle_fire 11
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 831.31it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  77%|███████▋  | 561/729 [00:00<00:00, 5604.45it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 6011.61it/s]
+queued ov vehicle_fire 959
+queued ov fallen_pole 620
+queued yt vehicle_fire 6779
+queued yt road_debris 4722
+queued yt fallen_pole 4107
+queued cm vehicle_fire 172
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+source ready rocklemon/unusal-road-obstacles-zeael {'road_debris': 4158}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 6582.40it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 8616.34it/s]
+queued ov vehicle_fire 959
+queued ov fallen_pole 620
+queued yt vehicle_fire 6779
+queued yt road_debris 4722
+queued yt fallen_pole 4199
+queued cm vehicle_fire 172
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 14768.68it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 14336.17it/s]
+queued ov vehicle_fire 959
+queued ov fallen_pole 620
+queued yt vehicle_fire 6779
+queued yt road_debris 4722
+queued yt fallen_pole 4614
+queued cm vehicle_fire 172
+source ready dequillaprojects/utility-pole-y8w7k {'fallen_pole': 18443}
+source ready geopig/russia-tilted {'fallen_pole': 43}
+source ready ghost-gsj7h/broken-pole {'fallen_pole': 867}
+source ready ghost-gsj7h/ghost03-utility-pole {'fallen_pole': 870}
+source ready ghost-gsj7h/ghost04-pole {'fallen_pole': 1073}
+source ready ghost-gsj7h/ghost05-utility-pole {'fallen_pole': 1162}
+source ready help-my-fyp/road-hazard-2 {}
+source ready infosys-uyzkr/electric-pole-damages {'fallen_pole': 212}
+source ready laasya-wdzur/road-obstacle-detection-pbirj {}
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 501ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 92ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued cm vehicle_fire 4
+queued cm vehicle_fire 15
+[31m[1mrequirements:[0m Ultralytics requirement ['pi-heif'] not found, attempting AutoUpdate...
+WARNING ⚠️ Retry 1/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ Retry 2/2 failed: Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+WARNING ⚠️ [31m[1mrequirements:[0m ❌ Command '['uv', 'pip', 'install', '--no-cache-dir', '--python', '/usr/bin/python3', 'pi-heif', '--index-strategy=unsafe-best-match', '--break-system-packages']' returned non-zero exit status 2.
+Using Python 3.10.12 environment at: /usr
+Resolved 2 packages in 249ms
+Downloading pi-heif (1.4MiB)
+ Downloaded pi-heif
+Prepared 1 package in 109ms
+error: Failed to install: pi_heif-1.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (pi-heif==1.4.0)
+  Caused by: Failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`
+  Caused by: failed to create directory `/usr/local/lib/python3.10/dist-packages/pi_heif`: Permission denied (os error 13)
+
+queued cm vehicle_fire 22
+queued cm vehicle_fire 3
+queued cm vehicle_fire 14
+14:33 processed 3600 (4645/h) kept {'vehicle_fire': 452, 'fallen_pole': 452, 'road_debris': 603}
+queued cm vehicle_fire 9
+14:38 processed 4000 (4637/h) kept {'vehicle_fire': 463, 'fallen_pole': 463, 'road_debris': 617}
+queued cm vehicle_fire 4
+queued cm vehicle_fire 2
+v13 round-3 collection 2026-12-04 15:00
+
+vehicle_fire   kept    499
+road_debris    kept    666
+fallen_pole    kept    499
+
+  fallen_pole    ov                             41
+  fallen_pole    rf_electric-pole-damages       75
+  fallen_pole    rf_ghost04-pole                59
+  fallen_pole    rf_ghost05-utility-pole        142
+  fallen_pole    rf_russia-tilted               1
+  fallen_pole    rf_utility-pole-y8w7k          181
+  road_debris    ov                             68
+  road_debris    rf_road-obstacle-detection-    32
+  road_debris    rf_unusal-road-obstacles-ze    351
+  road_debris    yt                             215
+  vehicle_fire   ov                             5
+  vehicle_fire   rf_hazard-pe7fw                25
+  vehicle_fire   yt                             469
+ALL DONE

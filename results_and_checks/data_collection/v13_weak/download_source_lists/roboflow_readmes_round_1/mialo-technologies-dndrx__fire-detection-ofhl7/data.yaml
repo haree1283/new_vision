@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Fire']
+
+roboflow:
+  workspace: mialo-technologies-dndrx
+  project: fire-detection-ofhl7
+  version: 3
+  license: Public Domain
+  url: https://universe.roboflow.com/mialo-technologies-dndrx/fire-detection-ofhl7/dataset/3

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['broken_pole', 'damaged_cables', 'debris', 'fallen_tree', 'unbroken_pole']
+
+roboflow:
+  workspace: hazard-detection-bd
+  project: debris-nqrwm
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/hazard-detection-bd/debris-nqrwm/dataset/4

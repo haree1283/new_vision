@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 8
+names: ['Box', 'Crocodile Crack', 'Excavator', 'Garbage', 'Lateral Crack', 'Longitudinal Crack', 'Manhole', 'Pothole']
+
+roboflow:
+  workspace: capstone-k24oh
+  project: road-hazard-detection
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/capstone-k24oh/road-hazard-detection/dataset/4

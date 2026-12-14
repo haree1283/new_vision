@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['------------------------------', 'accident', 'fallen - v2 2022-12-08 10-29am', 'fallen_tree', 'fire', 'pothole']
+
+roboflow:
+  workspace: dogs-vs-pigs
+  project: police-patrol-ai
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dogs-vs-pigs/police-patrol-ai/dataset/4

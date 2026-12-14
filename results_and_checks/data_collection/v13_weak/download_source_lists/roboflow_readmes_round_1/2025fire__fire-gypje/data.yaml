@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['FIRE', 'SMOKE', 'other']
+
+roboflow:
+  workspace: 2025fire
+  project: fire-gypje
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/2025fire/fire-gypje/dataset/2

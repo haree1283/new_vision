@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['fire', 'person', 'smoke', 'vehicle']
+
+roboflow:
+  workspace: mannagarwal
+  project: fire-sftma
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mannagarwal/fire-sftma/dataset/3

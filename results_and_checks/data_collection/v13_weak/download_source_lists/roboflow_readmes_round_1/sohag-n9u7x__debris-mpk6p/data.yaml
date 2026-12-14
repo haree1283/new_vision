@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['0', '1', '2', '3', '4']
+
+roboflow:
+  workspace: sohag-n9u7x
+  project: debris-mpk6p
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sohag-n9u7x/debris-mpk6p/dataset/4

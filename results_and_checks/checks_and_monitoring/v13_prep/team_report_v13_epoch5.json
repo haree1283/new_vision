@@ -1,0 +1,953 @@
+[
+ {
+  "stem": "rep_accident_03339",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_accident_03340",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_accident_03341",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_accident_03342",
+  "held_by_v12": false,
+  "missed": [
+   "accident"
+  ],
+  "wrong": [
+   "truck"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_accident_03343",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_animal_03344",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_animal_03345",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_animal_03346",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_auto_03347",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_auto_03348",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_auto_03349",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_auto_03350",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_auto_03351",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bicycle_03352",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bicycle_03353",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bus_03354",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bus_03355",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bus_03356",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bus_03357",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bus_03358",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_car_03359",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "bus"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_car_03360",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "truck"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_clogged_drain_03361",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_clogged_drain_03362",
+  "held_by_v12": false,
+  "missed": [
+   "clogged_drain"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_clogged_drain_03363",
+  "held_by_v12": false,
+  "missed": [
+   "clogged_drain"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_clogged_drain_03364",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_clogged_drain_03365",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_clogged_drain_03366",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_pole_03367",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_pole_03368",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_pole_03369",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_pole_03370",
+  "held_by_v12": false,
+  "missed": [
+   "fallen_pole"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_fallen_tree_03371",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_tree_03372",
+  "held_by_v12": false,
+  "missed": [
+   "fallen_tree"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_fallen_tree_03373",
+  "held_by_v12": false,
+  "missed": [
+   "fallen_tree"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_vehicle_fire_03374",
+  "held_by_v12": false,
+  "missed": [
+   "vehicle_fire",
+   "smoke"
+  ],
+  "wrong": [
+   "animal"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_vehicle_fire_03375",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "car"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_vehicle_fire_03376",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_vehicle_fire_03377",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_vehicle_fire_03378",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "smoke"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_flood_03379",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_flood_03380",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_hood_open_03381",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_hood_open_03382",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_motorcycle_03383",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_motorcycle_03384",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_motorcycle_03385",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_pothole_03386",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_pothole_03387",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_pothole_03388",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_pothole_03389",
+  "held_by_v12": false,
+  "missed": [
+   "pothole"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_clogged_drain_03390",
+  "held_by_v12": false,
+  "missed": [
+   "clogged_drain"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_clogged_drain_03391",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_clogged_drain_03392",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_clogged_drain_03393",
+  "held_by_v12": false,
+  "missed": [
+   "clogged_drain"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_clogged_drain_03394",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_clogged_drain_03395",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_tree_03396",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_tree_03397",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_tree_03398",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_tree_03399",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_tree_03400",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [
+   "bus"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_fallen_tree_03401",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_tree_03402",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_pole_03403",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "fallen_tree"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_fallen_pole_03404",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_pole_03405",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_pole_03406",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_fallen_pole_03407",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_construction_03408",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_construction_03409",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_construction_03410",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_debris_03411",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_debris_03412",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_debris_03413",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_debris_03414",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_debris_03415",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_debris_03416",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_blocked_03417",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_blocked_03418",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_blocked_03419",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_rock_03420",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_rock_03421",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_rock_03422",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_rock_03423",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bicycle_03424",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_bicycle_03425",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_construction_03426",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "road_construction"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_road_construction_03427",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_truck_03428",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_vehicle_fire_03429",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "smoke"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_vehicle_fire_03430",
+  "held_by_v12": false,
+  "missed": [
+   "vehicle_fire",
+   "smoke"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_vehicle_fire_03431",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_smoke_03432",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_vehicle_fire_03433",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_animal_03434",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_animal_03435",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_animal_03436",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_animal_03437",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_rock_03438",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_animal_03439",
+  "held_by_v12": false,
+  "missed": [
+   "animal"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_road_blocked_03440",
+  "held_by_v12": false,
+  "missed": [
+   "road_blocked"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_road_blocked_03441",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_road_blocked_03442",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_truck_03443",
+  "held_by_v12": false,
+  "missed": [
+   "road_blocked"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_road_blocked_03444",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_smoke_03455",
+  "held_by_v12": false,
+  "missed": [
+   "smoke"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_smoke_03456",
+  "held_by_v12": false,
+  "missed": [
+   "smoke"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_smoke_03457",
+  "held_by_v12": false,
+  "missed": [
+   "smoke"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_smoke_03458",
+  "held_by_v12": false,
+  "missed": [
+   "smoke"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_truck_03459",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_truck_03460",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_truck_03461",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "accident"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_truck_03462",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "accident"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_accident_03463",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_accident_03464",
+  "held_by_v12": true,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_accident_03465",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "flood"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_accident_03466",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "car"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_accident_03467",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [
+   "vehicle_in_flood"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_accident_03468",
+  "held_by_v12": true,
+  "missed": [
+   "vehicle_in_flood"
+  ],
+  "wrong": [
+   "animal"
+  ],
+  "pass": false
+ },
+ {
+  "stem": "rep_accident_03469",
+  "held_by_v12": false,
+  "missed": [
+   "accident"
+  ],
+  "wrong": [],
+  "pass": false
+ },
+ {
+  "stem": "rep_accident_03470",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_accident_03471",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_accident_03472",
+  "held_by_v12": false,
+  "missed": [],
+  "wrong": [],
+  "pass": true
+ },
+ {
+  "stem": "rep_accident_03473",
+  "held_by_v12": false,
+  "missed": [
+   "accident"
+  ],
+  "wrong": [],
+  "pass": false
+ }
+]

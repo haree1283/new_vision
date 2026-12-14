@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['car', 'dummy', 'fire']
+
+roboflow:
+  workspace: danny-wmwxg
+  project: fire-wb6t8
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/danny-wmwxg/fire-wb6t8/dataset/2

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Vehicle Fire']
+
+roboflow:
+  workspace: fire-a7xyy
+  project: vehicle-fire-lz9wt
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fire-a7xyy/vehicle-fire-lz9wt/dataset/1

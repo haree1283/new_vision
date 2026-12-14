@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['road_obstacle']
+
+roboflow:
+  workspace: laasya-wdzur
+  project: road-obstacle-detection-pbirj
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/laasya-wdzur/road-obstacle-detection-pbirj/dataset/1

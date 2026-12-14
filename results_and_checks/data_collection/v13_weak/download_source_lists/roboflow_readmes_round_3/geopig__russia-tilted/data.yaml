@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Straight Long', 'Straight Short', 'Tilted Long', 'Tilted Short']
+
+roboflow:
+  workspace: geopig
+  project: russia-tilted
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/geopig/russia-tilted/dataset/1

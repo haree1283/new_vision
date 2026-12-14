@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['accident', 'damage', 'doodle', 'fallen-tree', 'fire', 'garbage', 'pothol']
+
+roboflow:
+  workspace: smartvision-vyr4n
+  project: smart-vision-project-alebi
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/smartvision-vyr4n/smart-vision-project-alebi/dataset/3

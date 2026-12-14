@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['bikesmoke', 'bussmoke', 'carsmoke']
+
+roboflow:
+  workspace: sejong-university-pcrco
+  project: fire_detection-zxpkh
+  version: 12
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sejong-university-pcrco/fire_detection-zxpkh/dataset/12

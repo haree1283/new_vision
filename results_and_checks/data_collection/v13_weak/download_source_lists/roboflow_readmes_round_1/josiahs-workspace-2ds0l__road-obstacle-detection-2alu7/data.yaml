@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['bad road', 'construction_obstacle', 'debris', 'fallen_tree', 'gate barrier', 'obstacle', 'open_drain', 'pothole', 'roadblock', 'rocks', 'sidewalk_obstruction', 'vehicle']
+
+roboflow:
+  workspace: josiahs-workspace-2ds0l
+  project: road-obstacle-detection-2alu7
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/josiahs-workspace-2ds0l/road-obstacle-detection-2alu7/dataset/6

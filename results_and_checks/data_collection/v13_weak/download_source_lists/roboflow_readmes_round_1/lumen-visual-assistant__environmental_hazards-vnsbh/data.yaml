@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['Drain Hole', 'Fallen Tree', 'Fire Source', 'Garbage Pillups', 'Open-Manhole', 'Pothole', 'Sewer', 'pothole', 'stone']
+
+roboflow:
+  workspace: lumen-visual-assistant
+  project: environmental_hazards-vnsbh
+  version: 2
+  license: Public Domain
+  url: https://universe.roboflow.com/lumen-visual-assistant/environmental_hazards-vnsbh/dataset/2

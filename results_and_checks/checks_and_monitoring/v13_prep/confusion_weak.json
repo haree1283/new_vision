@@ -1,0 +1,140 @@
+{
+ "road_debris": {
+  "gt": 52,
+  "found": 0.673,
+  "gt_went_to": {
+   "MISSED (background)": 0.327
+  },
+  "false_boxes": 132,
+  "false_from": {
+   "on background": 119,
+   "accident": 6,
+   "road_construction": 3,
+   "rock": 1
+  }
+ },
+ "road_blocked": {
+  "gt": 135,
+  "found": 0.504,
+  "gt_went_to": {
+   "MISSED (background)": 0.43,
+   "road_construction": 0.037,
+   "flood": 0.007,
+   "truck": 0.007
+  },
+  "false_boxes": 102,
+  "false_from": {
+   "on background": 97,
+   "road_construction": 4,
+   "license_plate": 1
+  }
+ },
+ "road_construction": {
+  "gt": 2026,
+  "found": 0.632,
+  "gt_went_to": {
+   "MISSED (background)": 0.353,
+   "truck": 0.006,
+   "road_blocked": 0.002,
+   "road_debris": 0.001
+  },
+  "false_boxes": 902,
+  "false_from": {
+   "on background": 890,
+   "truck": 5,
+   "road_blocked": 5,
+   "bus": 2
+  }
+ },
+ "smoke": {
+  "gt": 68,
+  "found": 0.676,
+  "gt_went_to": {
+   "MISSED (background)": 0.309,
+   "vehicle_fire": 0.015
+  },
+  "false_boxes": 147,
+  "false_from": {
+   "on background": 132,
+   "vehicle_fire": 15
+  }
+ },
+ "pothole": {
+  "gt": 3604,
+  "found": 0.663,
+  "gt_went_to": {
+   "MISSED (background)": 0.336,
+   "clogged_drain": 0.001,
+   "fallen_tree": 0.0
+  },
+  "false_boxes": 1055,
+  "false_from": {
+   "on background": 1052,
+   "road_construction": 3
+  }
+ },
+ "vehicle_fire": {
+  "gt": 381,
+  "found": 0.719,
+  "gt_went_to": {
+   "MISSED (background)": 0.234,
+   "smoke": 0.039,
+   "animal": 0.003,
+   "truck": 0.003
+  },
+  "false_boxes": 248,
+  "false_from": {
+   "on background": 227,
+   "car": 7,
+   "truck": 6,
+   "person": 3
+  }
+ },
+ "bicycle": {
+  "gt": 641,
+  "found": 0.718,
+  "gt_went_to": {
+   "MISSED (background)": 0.197,
+   "person": 0.055,
+   "motorcycle": 0.03,
+   "animal": 0.002
+  },
+  "false_boxes": 577,
+  "false_from": {
+   "on background": 525,
+   "motorcycle": 24,
+   "car": 18,
+   "person": 7
+  }
+ },
+ "clogged_drain": {
+  "gt": 56,
+  "found": 0.857,
+  "gt_went_to": {
+   "MISSED (background)": 0.143
+  },
+  "false_boxes": 28,
+  "false_from": {
+   "on background": 25,
+   "pothole": 2,
+   "license_plate": 1
+  }
+ },
+ "accident": {
+  "gt": 1290,
+  "found": 0.809,
+  "gt_went_to": {
+   "MISSED (background)": 0.158,
+   "car": 0.016,
+   "road_debris": 0.005,
+   "vehicle_in_flood": 0.003
+  },
+  "false_boxes": 527,
+  "false_from": {
+   "on background": 483,
+   "car": 20,
+   "truck": 8,
+   "motorcycle": 6
+  }
+ }
+}

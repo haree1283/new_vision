@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Car', 'Fire']
+
+roboflow:
+  workspace: car-vnief
+  project: fire-d1r5c
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/car-vnief/fire-d1r5c/dataset/1

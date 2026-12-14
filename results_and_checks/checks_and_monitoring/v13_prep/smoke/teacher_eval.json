@@ -1,0 +1,98 @@
+{
+ "v12_e84": {
+  "AP@0.5": 0.595,
+  "AP@0.3": 0.645,
+  "team_smoke_best_conf": [
+   0.65,
+   0,
+   0,
+   0.21,
+   0
+  ],
+  "names": {
+   "0": "animal",
+   "1": "flood",
+   "2": "pothole",
+   "3": "clogged_drain",
+   "4": "vehicle_in_flood",
+   "5": "fallen_tree",
+   "6": "fallen_pole",
+   "7": "rock",
+   "8": "road_debris",
+   "9": "road_blocked",
+   "10": "accident",
+   "11": "hood_open",
+   "12": "vehicle_fire",
+   "13": "smoke",
+   "14": "road_construction",
+   "15": "person",
+   "16": "bicycle",
+   "17": "car",
+   "18": "motorcycle",
+   "19": "bus",
+   "20": "truck",
+   "21": "auto",
+   "22": "license_plate"
+  }
+ },
+ "mining_training_v4": {
+  "AP@0.5": 0.539,
+  "AP@0.3": 0.578,
+  "team_smoke_best_conf": [
+   0.84,
+   0.74,
+   0.39,
+   0,
+   0
+  ],
+  "names": {
+   "0": "fire",
+   "1": "smoke"
+  }
+ },
+ "mining_yolov8n_fire_smoke_v3": {
+  "AP@0.5": 0.405,
+  "AP@0.3": 0.441,
+  "team_smoke_best_conf": [
+   0.82,
+   0.59,
+   0.66,
+   0.28,
+   0.44
+  ],
+  "names": {
+   "0": "fire",
+   "1": "smoke"
+  }
+ },
+ "mining_yolov8n_fire_smoke_manual": {
+  "AP@0.5": 0.493,
+  "AP@0.3": 0.527,
+  "team_smoke_best_conf": [
+   0,
+   0.76,
+   0.33,
+   0.7,
+   0
+  ],
+  "names": {
+   "0": "fire",
+   "1": "smoke"
+  }
+ },
+ "mining_yolov8n_fire_smoke_restored_largebox": {
+  "AP@0.5": 0.453,
+  "AP@0.3": 0.471,
+  "team_smoke_best_conf": [
+   0.85,
+   0.13,
+   0.34,
+   0.33,
+   0.25
+  ],
+  "names": {
+   "0": "fire",
+   "1": "smoke"
+  }
+ }
+}

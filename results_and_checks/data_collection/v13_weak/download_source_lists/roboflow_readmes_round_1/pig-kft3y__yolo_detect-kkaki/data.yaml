@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['fallen tree', 'landslide', 'road collapse', 'stone']
+
+roboflow:
+  workspace: pig-kft3y
+  project: yolo_detect-kkaki
+  version: 2
+  license: MIT
+  url: https://universe.roboflow.com/pig-kft3y/yolo_detect-kkaki/dataset/2

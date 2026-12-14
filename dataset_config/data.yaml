@@ -1,0 +1,29 @@
+path: /home/nikhil/VISION IQ/NH44_Traffic_Monitoring_and_Incident_Detection_Complete_Project_Flow/datasets/23_classes_v13
+train: train.txt
+val: images/val
+test: images/test
+nc: 23
+names:
+  0: animal
+  1: flood
+  2: pothole
+  3: clogged_drain
+  4: vehicle_in_flood
+  5: fallen_tree
+  6: fallen_pole
+  7: rock
+  8: road_debris
+  9: road_blocked
+  10: accident
+  11: hood_open
+  12: vehicle_fire
+  13: smoke
+  14: road_construction
+  15: person
+  16: bicycle
+  17: car
+  18: motorcycle
+  19: bus
+  20: truck
+  21: auto
+  22: license_plate

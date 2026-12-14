@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['Bad_painting', 'aligator_cracks', 'cracks', 'damaged_traffic-signs', 'debris', 'fallen_tree', 'garden_waste', 'good_sign_board', 'pothole', 'sand_on_the_road', 'water_puddles']
+
+roboflow:
+  workspace: siva-hleca
+  project: prior-model
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/siva-hleca/prior-model/dataset/1

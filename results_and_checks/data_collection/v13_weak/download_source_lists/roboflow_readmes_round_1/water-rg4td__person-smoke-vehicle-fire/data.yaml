@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Vehicle', 'fire', 'person', 'smoke']
+
+roboflow:
+  workspace: water-rg4td
+  project: person-smoke-vehicle-fire
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/water-rg4td/person-smoke-vehicle-fire/dataset/1

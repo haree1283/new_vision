@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['fire-smoke']
+
+roboflow:
+  workspace: detection-b1qkf
+  project: electric-pole-fire-ds5hs
+  version: 9
+  license: Public Domain
+  url: https://universe.roboflow.com/detection-b1qkf/electric-pole-fire-ds5hs/dataset/9

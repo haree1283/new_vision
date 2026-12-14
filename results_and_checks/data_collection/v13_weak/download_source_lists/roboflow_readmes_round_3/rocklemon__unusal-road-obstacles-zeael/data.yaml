@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['debris']
+
+roboflow:
+  workspace: rocklemon
+  project: unusal-road-obstacles-zeael
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/rocklemon/unusal-road-obstacles-zeael/dataset/6

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Puddle', 'accident', 'fire', 'rocks', 'smoke']
+
+roboflow:
+  workspace: kaustav-vd2tj
+  project: hazard-pe7fw
+  version: 10
+  license: Private
+  url: https://universe.roboflow.com/kaustav-vd2tj/hazard-pe7fw/dataset/10

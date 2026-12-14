@@ -1,0 +1,429 @@
+{
+ "vehicle_fire": {
+  "v13_lost": [
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc2_trafficnet_04e30ed125.jpg",
+    "v13_says": [
+     "truck"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_c84cda1391.jpg",
+    "v13_says": [
+     "car",
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_001c198c34.jpg",
+    "v13_says": [
+     "smoke"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_0c0238b22a.jpg",
+    "v13_says": [
+     "road_debris"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_479c7d72b2.jpg",
+    "v13_says": [
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_56adf1adfd.jpg",
+    "v13_says": [
+     "car",
+     "person",
+     "smoke"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_5bc3aaa266.jpg",
+    "v13_says": [
+     "car",
+     "smoke"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_9616f7755a.jpg",
+    "v13_says": [
+     "smoke"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_a3c0766dd6.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_adf7e4d4a2.jpg",
+    "v13_says": [
+     "car",
+     "smoke"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_b9d18bb4ec.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_bac3c0808d.jpg",
+    "v13_says": [
+     "smoke"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_d2444b3f7d.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_d926bb5297.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_f10c57ad08.jpg",
+    "v13_says": [
+     "car",
+     "smoke"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV001051.jpg",
+    "v13_says": [
+     "car",
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV006278.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV007039.jpg",
+    "v13_says": [
+     "car",
+     "motorcycle",
+     "road_blocked"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV008045.jpg",
+    "v13_says": [
+     "person",
+     "truck"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV013632.jpg",
+    "v13_says": [
+     "person",
+     "smoke",
+     "truck"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_v6_fire_ai_challenge_fire-382_png_jpg.rf.b7795769171982d34dc0ec0accb9d089.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_v6_fire_hackcimat_ac_447_jpg.rf.53a74e29f0dd7fd0998f78c9b50b7a77.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_v6_fire_hackcimat_ac_723_jpg.rf.26695b5e69ef709531dc9ae5f09dfe40.jpg",
+    "v13_says": [
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_bd_car-fire-m7e8d_63b647b49e.jpg",
+    "v13_says": [
+     "person",
+     "smoke"
+    ]
+   }
+  ],
+  "v13_gained": [
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_5c2829ecfe.jpg",
+    "v13_says": [
+     "car",
+     "smoke",
+     "vehicle_fire"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_fireacc_k_a18fe41efe.jpg",
+    "v13_says": [
+     "vehicle_fire"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV014499.jpg",
+    "v13_says": [
+     "car",
+     "person",
+     "vehicle_fire"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/nh5_v6_fire_hackcimat_ac_540_jpg.rf.f2d0e65694914708a498b7bf257c096e.jpg",
+    "v13_says": [
+     "vehicle_fire"
+    ]
+   }
+  ]
+ },
+ "hood_open": {
+  "v13_lost": [
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_bd_car-hood-open_5e4e3d849b.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_bd_car-hood-open_7bc3c430b2.jpg",
+    "v13_says": [
+     "car",
+     "truck"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w3_ho_carhood_7f50222ad7.jpg",
+    "v13_says": []
+   }
+  ],
+  "v13_gained": []
+ },
+ "fallen_tree": {
+  "v13_lost": [
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_0ad347d8cf.jpg",
+    "v13_says": [
+     "car",
+     "license_plate"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_13aafefaf6.jpg",
+    "v13_says": [
+     "rock"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_4bad428f46.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_9792d1077c.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_a9961109f1.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_d62ee6221b.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w2_rf_fallen_trees_vd_4f6c253766.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w2_rf_fallen_trees_vd_6493977a16.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w3_hz_bd_193be8d6f8.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w3_hz_bd_1dbcffacea.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w3_hz_bd_334d161de3.jpg",
+    "v13_says": [
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w3_hz_bd_481c5e78b9.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w3_hz_bd_5a88ebcc6b.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_ft2_d316a30a68.jpg",
+    "v13_says": [
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_ft2_fecb63b864.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_origin_0303058388.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_origin_67c2b23f89.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_origin_72c160ed39.jpg",
+    "v13_says": [
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_origin_7950230042.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_origin_bb7c82593c.jpg",
+    "v13_says": [
+     "rock"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_origin_daf1b36c98.jpg",
+    "v13_says": [
+     "car"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ob_pulse_b8e72996c7.jpg",
+    "v13_says": [
+     "car",
+     "license_plate",
+     "person"
+    ]
+   }
+  ],
+  "v13_gained": [
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_6eeb6cbd02.jpg",
+    "v13_says": [
+     "fallen_tree",
+     "rock"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_a101efd073.jpg",
+    "v13_says": [
+     "fallen_tree"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_c15_obstruction_debris-nqrwm_c38a903606.jpg",
+    "v13_says": [
+     "fallen_tree"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w2_kg_fallen_tree_sk_c93e19688d.jpg",
+    "v13_says": [
+     "car",
+     "fallen_tree"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w2_kg_fallen_tree_sk_f68180453c.jpg",
+    "v13_says": [
+     "fallen_tree"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_ft2_8563ecacb1.jpg",
+    "v13_says": [
+     "accident",
+     "car",
+     "fallen_tree"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_origin_6684d97beb.jpg",
+    "v13_says": [
+     "fallen_tree"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_ft_origin_c69d84c2e9.jpg",
+    "v13_says": [
+     "fallen_tree"
+    ]
+   }
+  ]
+ },
+ "fallen_pole": {
+  "v13_lost": [
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_new_ghost03-utility-pole_37e19c64a1.jpg",
+    "v13_says": [
+     "bus",
+     "car",
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_new_ghost05-utility-pole_905cecd3d3.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_new_utility-pole-y8w7k_a9823dfac2.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_new_utility-pole-y8w7k_ea3feb1aec.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w3_fp_ghost04_79a88ae2b3.jpg",
+    "v13_says": [
+     "car",
+     "person"
+    ]
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w3_hz_bd_86a9c2d24c.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_fp_roadfix_51a0583352.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_fp_roadfix_5589bb6b1c.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_fp_roadfix_7ae9ed15ea.jpg",
+    "v13_says": []
+   },
+   {
+    "img": "datasets/23_classes_v13/images/test/w4_fp_roadfix_b6076bb533.jpg",
+    "v13_says": [
+     "accident",
+     "car"
+    ]
+   }
+  ],
+  "v13_gained": [
+   {
+    "img": "datasets/23_classes_v13/images/test/ours_new_utility-pole-y8w7k_786a1cd720.jpg",
+    "v13_says": [
+     "car",
+     "fallen_pole",
+     "fallen_tree",
+     "person"
+    ]
+   }
+  ]
+ }
+}

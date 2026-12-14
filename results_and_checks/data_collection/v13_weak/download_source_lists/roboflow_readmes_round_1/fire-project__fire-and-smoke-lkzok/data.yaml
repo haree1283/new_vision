@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['fire', 'other', 'smoke']
+
+roboflow:
+  workspace: fire-project
+  project: fire-and-smoke-lkzok
+  version: 8
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fire-project/fire-and-smoke-lkzok/dataset/8

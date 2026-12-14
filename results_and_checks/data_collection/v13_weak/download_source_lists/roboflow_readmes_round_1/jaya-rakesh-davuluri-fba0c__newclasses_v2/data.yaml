@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 8
+names: ['animal_carcasses', 'damaged_traffic-signs', 'fallen_tree', 'garden_waste', 'sand_on_the_road', 'vehicle_waste', 'waste on road', 'water_puddles']
+
+roboflow:
+  workspace: jaya-rakesh-davuluri-fba0c
+  project: newclasses_v2
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jaya-rakesh-davuluri-fba0c/newclasses_v2/dataset/1

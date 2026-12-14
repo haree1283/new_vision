@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 25
+names: ['Ambulance', 'Barricade', 'Bike', 'Board', 'Building', 'Bus', 'Car', 'Cattle', 'Crane', 'Cycle', 'Dog', 'Electricity-Pole', 'Goat', 'Lamp-Post', 'Manhole', 'Person', 'Rikshaw', 'Road-Divider', 'Tempo', 'Tractor', 'Traffic-Sign-Board', 'Traffic-Signal', 'Tree', 'Truck', 'Zebra-Crossing']
+
+roboflow:
+  workspace: aabha
+  project: bap-obqut
+  version: 3
+  license: Public Domain
+  url: https://universe.roboflow.com/aabha/bap-obqut/dataset/3

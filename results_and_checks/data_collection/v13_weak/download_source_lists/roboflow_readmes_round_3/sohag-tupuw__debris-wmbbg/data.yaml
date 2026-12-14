@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Debris']
+
+roboflow:
+  workspace: sohag-tupuw
+  project: debris-wmbbg
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sohag-tupuw/debris-wmbbg/dataset/1

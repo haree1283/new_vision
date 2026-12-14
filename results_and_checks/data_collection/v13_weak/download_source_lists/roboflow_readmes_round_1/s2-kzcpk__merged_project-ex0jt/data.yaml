@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 22
+names: ['Abondoned_house', 'Bad_painting', 'Encroachment', 'Latitude_Longitude_Date_Time', 'aligator_cracks', 'animal_carcasses', 'communication_station', 'cracks', 'damaged_cables', 'damaged_street_lights', 'damaged_traffic-signs', 'debris', 'fallen_tree', 'garbage bins', 'garbage-overflow', 'garden_waste', 'good_sign_board', 'manhole', 'pothole', 'sand_on_the_road', 'water_puddles', 'writing_on_wall']
+
+roboflow:
+  workspace: s2-kzcpk
+  project: merged_project-ex0jt
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/s2-kzcpk/merged_project-ex0jt/dataset/2

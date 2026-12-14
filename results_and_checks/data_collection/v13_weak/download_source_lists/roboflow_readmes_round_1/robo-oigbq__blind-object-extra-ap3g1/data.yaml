@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['auto', 'barricade', 'bus', 'closed manhole', 'curb', 'motorcycle', 'open manhole', 'pole', 'pothole', 'puddle', 'speedbreaker', 'truck']
+
+roboflow:
+  workspace: robo-oigbq
+  project: blind-object-extra-ap3g1
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/robo-oigbq/blind-object-extra-ap3g1/dataset/1

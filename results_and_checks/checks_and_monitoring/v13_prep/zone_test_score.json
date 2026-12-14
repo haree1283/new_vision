@@ -1,0 +1,22 @@
+{
+ "v12_e84_old": {
+  "mAP50": 0.7159,
+  "road_construction": 0.644,
+  "road_blocked": 0.422
+ },
+ "v12_e84_zone": {
+  "mAP50": 0.7159,
+  "road_construction": 0.643,
+  "road_blocked": 0.422
+ },
+ "v11_old": {
+  "mAP50": 0.7284,
+  "road_construction": 0.728,
+  "road_blocked": 0.387
+ },
+ "v11_zone": {
+  "mAP50": 0.7284,
+  "road_construction": 0.728,
+  "road_blocked": 0.387
+ }
+}

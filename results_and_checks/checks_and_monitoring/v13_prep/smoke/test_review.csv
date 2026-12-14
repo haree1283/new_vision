@@ -1,0 +1,58 @@
+id,file,tier,e84,mine,box,fire_iou,decision
+0,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/added23_49d7e2f4a3f03e023a201d67.jpg,e84_only,0.674,0.0,0.0013 0.0000 0.5148 0.8578,0,reject: contains existing smoke boxes
+1,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_dfire_WEB09034.jpg,agree,0.208,0.307,0.4445 0.0019 0.6552 0.3991,0.788,accept
+2,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_1299e1163f.jpg,agree,0.576,0.338,0.2794 0.0000 0.9500 0.8019,0.545,accept
+3,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_19cb0c0e22.jpg,agree,0.796,0.328,0.0344 0.0000 1.0000 0.9781,0.929,accept
+4,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_232bdd4b2b.jpg,e84_only,0.537,0.0,0.0719 0.0000 0.9760 0.9771,0.883,accept
+5,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_3c83cc4f5d.jpg,e84_only,0.492,0.0,0.0000 0.0047 0.9760 0.9193,0.893,accept
+6,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_3f1a846c0b.jpg,mine_only,0.0,0.844,0.0152 0.0000 0.8966 1.0000,0.881,reject: night flames/glow
+7,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_42b906d1ac.jpg,mine_only,0.0,0.722,0.4476 0.0007 0.9972 0.4446,0.019,accept
+8,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_8ec624bfdd.jpg,mine_only,0.0,0.491,0.5322 0.4256 1.0000 1.0000,0.0,"reject: noise, unclear"
+9,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_93f8e10c3b.jpg,e84_only,0.434,0.0,0.4065 0.0023 0.9396 0.4750,0.214,accept
+10,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_9616f7755a.jpg,e84_only,0.352,0.0,0.0031 0.0000 0.8062 0.9411,0.916,accept
+11,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_a3b1bbccd4.jpg,e84_only,0.676,0.0,0.0255 0.0103 0.9901 0.8049,0.766,reject: night flames/glow
+12,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_b6b75fb80d.jpg,e84_only,0.606,0.0,0.0146 0.0000 0.9198 0.9781,0.885,reject: flames not smoke
+13,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_bac3c0808d.jpg,mine_only,0.0,0.48,0.5956 0.6562 0.8713 0.9963,0.094,"reject: partial box, #14 covers it"
+14,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_bac3c0808d.jpg,e84_only,0.463,0.0,0.1391 0.0000 0.8880 0.9594,0.718,accept
+15,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_e37fc4690e.jpg,e84_only,0.377,0.0,0.0026 0.0054 0.9750 0.4518,0.592,accept
+16,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_fireacc_k_f82e0ff14f.jpg,e84_only,0.488,0.0,0.0214 0.0028 0.7109 0.6315,0.562,reject: mostly flames
+17,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV001051.jpg,mine_only,0.0,0.643,0.4361 0.0055 0.6521 0.5294,0.469,accept
+18,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV001697.jpg,mine_only,0.0,0.618,0.1025 0.0000 0.6949 0.4580,0.515,accept
+19,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV002032.jpg,mine_only,0.0,0.698,0.3805 0.0035 0.5763 0.3137,0.506,accept
+20,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV002043.jpg,agree,0.324,0.552,0.0031 0.0065 0.4984 0.7324,0.917,accept
+21,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV002391.jpg,agree,0.486,0.779,0.1969 0.0000 0.8425 0.7115,0.707,accept
+22,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV004020.jpg,mine_only,0.0,0.691,0.0000 0.0034 0.7040 0.7446,0.713,accept
+23,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV004135.jpg,agree,0.271,0.529,0.0099 0.0000 0.4380 0.6865,0.872,reject: night flames
+24,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV004216.jpg,mine_only,0.0,0.512,0.1404 0.1198 0.9972 0.8114,0.684,accept
+25,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV005659.jpg,mine_only,0.0,0.639,0.0000 0.0018 0.6342 0.7904,0.659,accept
+26,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV005814.jpg,mine_only,0.0,0.749,0.3433 0.0012 0.6006 0.4048,0.743,accept
+27,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV005909.jpg,mine_only,0.0,0.668,0.2714 0.0002 0.7086 0.4276,0.278,accept
+28,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV005983.jpg,mine_only,0.0,0.578,0.0818 0.0031 0.9384 0.4793,0.433,accept
+29,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV006278.jpg,mine_only,0.0,0.726,0.0239 0.0000 0.5905 0.5092,0.354,accept
+30,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV006459.jpg,mine_only,0.0,0.598,0.0018 0.0000 0.5028 0.7187,0.704,accept
+31,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV008101.jpg,agree,0.266,0.526,0.0117 0.0000 0.4359 0.6818,0.866,reject: night flames
+32,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV008412.jpg,mine_only,0.0,0.59,0.3943 0.0041 0.8695 0.5304,0.626,accept
+33,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV008450.jpg,mine_only,0.0,0.545,0.0887 0.3272 0.2849 0.6667,0.164,accept
+34,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV008450.jpg,mine_only,0.0,0.459,0.3989 0.0784 0.5101 0.2941,0.099,accept
+35,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV009018.jpg,mine_only,0.0,0.525,0.0069 0.0032 0.5119 0.5137,0.521,accept
+36,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV009070.jpg,agree,0.442,0.413,0.3156 0.0016 0.7406 0.6348,0.749,accept
+37,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV009116.jpg,mine_only,0.0,0.462,0.3465 0.0207 0.7564 0.4171,0.205,accept
+38,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV009135.jpg,agree,0.722,0.537,0.2792 0.0045 1.0000 0.7292,0.888,accept
+39,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV009211.jpg,agree,0.555,0.614,0.2042 0.0031 0.9125 0.8656,0.722,accept
+40,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV009867.jpg,mine_only,0.0,0.683,0.0000 0.0041 0.7040 0.7459,0.745,accept
+41,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV010514.jpg,mine_only,0.0,0.675,0.1581 0.0005 0.5777 0.7313,0.676,accept
+42,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV010635.jpg,mine_only,0.0,0.758,0.4407 0.0028 0.7560 0.4452,0.358,accept
+43,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV010904.jpg,agree,0.374,0.753,0.1776 0.0224 0.9914 0.9318,0.889,accept
+44,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV011927.jpg,mine_only,0.0,0.5,0.1903 0.0000 0.7183 0.5432,0.722,accept
+45,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV012580.jpg,mine_only,0.0,0.513,0.4253 0.5344 0.7509 0.8721,0.14,accept
+46,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV013565.jpg,mine_only,0.0,0.516,0.0000 0.0059 0.4233 0.5254,0.544,accept
+47,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV013632.jpg,e84_only,0.551,0.0,0.0000 0.0016 0.4620 0.4570,0.714,accept
+48,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV013997.jpg,mine_only,0.0,0.452,0.3810 0.0033 0.6475 0.5082,0.586,accept
+49,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV014401.jpg,mine_only,0.0,0.533,0.0000 0.0059 0.4306 0.5237,0.549,accept
+50,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV014499.jpg,mine_only,0.0,0.536,0.0000 0.0057 0.4256 0.6436,0.368,accept
+51,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV014500.jpg,e84_only,0.49,0.0,0.0000 0.0008 0.4612 0.4460,0.691,accept
+52,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_pubfire_fasdd_bothFireAndSmoke_CV017735.jpg,mine_only,0.0,0.507,0.1103 0.0074 0.7256 0.3489,0.418,reject: night flames
+53,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_v6_fire_ai_challenge_fire-714_png_jpg.rf.fdf2a8146dc83ce04ab3dc75aec6a66c.jpg,e84_only,0.442,0.0,0.0000 0.0005 0.9771 0.5380,0.599,reject: flames not smoke
+54,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/nh5_v6_fire_hackcimat_ac_79_jpg.rf.396acb3d07efa7ebf41c518d7bca0872.jpg,agree,0.502,0.375,0.0000 0.0000 0.8104 0.7818,0.634,accept
+55,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/w4_sm_hill_5bf0a0c359.jpg,agree,0.156,0.642,0.6120 0.0042 0.9974 0.5250,0,reject: contains existing smoke box
+56,/home/nikhil/VISION IQ/new classes/1_ROAD_HAZARD_23cls/datasets/dataset_23cls_v12/images/test/w4_sm_night_c55064d4c1.jpg,agree,0.347,0.297,0.6312 0.0000 1.0000 0.4172,0,accept

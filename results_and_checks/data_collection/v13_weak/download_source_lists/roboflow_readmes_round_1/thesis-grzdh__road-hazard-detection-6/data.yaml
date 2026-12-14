@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['animals', 'humps', 'pedestrian', 'pothole', 'roadworks']
+
+roboflow:
+  workspace: thesis-grzdh
+  project: road-hazard-detection-6
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/thesis-grzdh/road-hazard-detection-6/dataset/3

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['backflow-of-manhole', 'building-fire', 'car-fire', 'crack', 'forest-fire', 'manhole', 'pothole']
+
+roboflow:
+  workspace: yejin-xe9hb
+  project: fire-type-road-condition
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yejin-xe9hb/fire-type-road-condition/dataset/3

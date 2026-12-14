@@ -1,0 +1,42 @@
+dataset_23cls_v13 build report (2026-12-03)
+
+train unique images: v12 286869 -> v13 294285 (none removed)
+  completion boxes added: 30126
+  road_blocked/construction boxes merged into zones (zone rule): 5942
+  smoke boxes added: 1002
+  road_debris boxes removed (garbage/litter): 5893
+  garbage/litter photos kept: 2388
+  new verified weak-class photos: 44
+  screen-photo copies added: 7350
+  team report screenshots held out by v12, now in train: 22
+  completion per class: {'car': 10739, 'person': 14151, 'bus': 652, 'truck': 1217, 'license_plate': 817, 'motorcycle': 1668, 'bicycle': 568, 'auto': 314}; truck boxes skipped (e84 < 0.5): 1762
+
+balance: train.txt entries 613256 (v12: 453430), est. 100 epochs ~83 h
+
+class               images  v11 expo  v12 expo   target  v13 expo v13/max
+animal                9221     18082     18124    18124     18786    1.04
+flood                17097     25204     29062    29062     35494    1.22
+pothole              26558     42599     28387    51119     52977    1.24
+clogged_drain         7055     10081     26600    31920     32066    1.21
+vehicle_in_flood     17935     27299     34873    38360     38775    1.11
+fallen_tree          17200     29574     33745    37120     37542    1.11
+fallen_pole          15137     25584     29541    35449     35734    1.21
+rock                  8172     13092     23802    23802     24016    1.01
+road_debris           8007     13441     20179    26233     26506    1.31
+road_blocked         14669     26676     15054    37346     38030    1.43
+accident             23294     32886     45525    54630     55335    1.22
+hood_open             8664     10833     17015    17015     17673    1.04
+vehicle_fire         22026     32407     42964    51557     51907    1.21
+smoke                33053     44561     38459    62385     66318    1.49
+road_construction    19709     32093     20370    41721     42480    1.32
+person               75295    109887    103222   109887    148809    1.35
+bicycle              14306     22289     16929    26747     28351    1.27
+car                  81323    115140    115593   115593    169761    1.47
+motorcycle           16716     22440     20706    22440     31563    1.41
+bus                  10685     14677     19822    19822     22974    1.16
+truck                35890     52010     48987    52010     74495    1.43
+auto                 13486     16255     16930    16930     22314    1.32
+license_plate        32745     40649     39881    40649     52057    1.28
+
+val: 27514 images, boxes added 5685
+test: 13441 images, boxes added 0 (test unchanged)

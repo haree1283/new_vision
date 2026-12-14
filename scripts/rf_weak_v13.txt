@@ -1,0 +1,32 @@
+# v13 weak classes, Roboflow Universe (found 2026-12-03 via api.roboflow.com/universe/search; not in earlier rf_*.txt lists)
+# road_blocked
+odc1/traffic-objects-2hhuf
+robo-oigbq/blind-object-extra-ap3g1
+firstworkspace-nmuqb/dyoc-signs
+abajateamego/abaja-26-uni1
+aabha/bap-obqut
+# road_construction
+jorge-tneqh/bbox_complete_dataset_thesis
+thesis-grzdh/road-hazard-detection-6
+capstone-k24oh/road-hazard-detection
+golf-cart/golfv3
+josiahs-workspace-2ds0l/road-obstacle-detection-2alu7
+laasya-wdzur/road-obstacle-detection-6zwj5
+# fallen_tree / fallen_pole
+dogs-vs-pigs/police-patrol-ai
+pig-kft3y/yolo_detect-kkaki
+civictrackerai/civic-issues-6qw5e
+hazard-detection-bd/debris-nqrwm
+smartvision-vyr4n/smart-vision-project-alebi
+lumen-visual-assistant/environmental_hazards-vnsbh
+aa-vrqxv/cp6-kdciw
+siva-hleca/prior-model
+jaya-rakesh-davuluri-fba0c/newclasses_v2
+detection-b1qkf/electric-pole-fire-ds5hs
+# road_debris
+idd-dataset-uls88/idd_dataset-jhm58
+sohag-n9u7x/debris-mpk6p
+s2-kzcpk/merged_project-ex0jt
+# vehicle_fire / smoke
+fire-a7xyy/vehicle-fire-lz9wt
+my-ou2vk/smoke-fire-crq5b

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['Accident', 'Ambulance', 'Body', 'Car', 'Fire truck', 'bus', 'debris', 'fire', 'sign', 'smoke', 'truck']
+
+roboflow:
+  workspace: pfe-i4oui
+  project: car-accident-9lc7j
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/pfe-i4oui/car-accident-9lc7j/dataset/3

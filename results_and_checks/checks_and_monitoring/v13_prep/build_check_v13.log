@@ -1,0 +1,119 @@
+Friday 04 December 2026 04:09:57 AM IST inputs ready, building
+dataset_23cls_v13 build report (2026-12-03)
+
+train unique images: v12 286869 -> v13 306378 (none removed)
+  completion boxes added: 30126
+  road_blocked/construction boxes merged into zones (zone rule): 5942
+  smoke boxes added: 1002
+  road_debris boxes removed (garbage/litter): 5893
+  garbage/litter photos kept: 2388
+  new verified weak-class photos: 12137
+  screen-photo copies added: 7350
+  team report screenshots held out by v12, now in train: 22
+  completion per class: {'car': 10739, 'person': 14151, 'bus': 652, 'truck': 1217, 'license_plate': 817, 'motorcycle': 1668, 'bicycle': 568, 'auto': 314}; truck boxes skipped (e84 < 0.5): 1762
+
+balance: train.txt entries 615596 (v12: 453430), est. 100 epochs ~83 h
+
+class               images  v11 expo  v12 expo   target  v13 expo v13/max
+animal                9238     18082     18124    18124     18781    1.04
+flood                17115     25204     29062    29062     35469    1.22
+pothole              26566     42599     28387    51119     52890    1.24
+clogged_drain         7055     10081     26600    31920     32089    1.21
+vehicle_in_flood     17952     27299     34873    38360     38768    1.11
+fallen_tree          22810     29574     33745    37120     40108    1.19
+fallen_pole          15155     25584     29541    35449     35715    1.21
+rock                  8193     13092     23802    23802     23999    1.01
+road_debris           8456     13441     20179    26233     26535    1.31
+road_blocked         16427     26676     15054    37346     38043    1.43
+accident             23359     32886     45525    54630     55271    1.21
+hood_open             8667     10833     17015    17015     17670    1.04
+vehicle_fire         23139     32407     42964    51557     51947    1.21
+smoke                35073     44561     38459    62385     66943    1.50
+road_construction    21481     32093     20370    41721     42651    1.33
+person               78283    109887    103222   109887    149815    1.36
+bicycle              14372     22289     16929    26747     28199    1.27
+car                  84332    115140    115593   115593    170656    1.48
+motorcycle           16872     22440     20706    22440     31393    1.40
+bus                  10899     14677     19822    19822     22842    1.15
+truck                37035     52010     48987    52010     74136    1.43
+auto                 13502     16255     16930    16930     22157    1.31
+license_plate        33149     40649     39881    40649     51710    1.27
+
+val: 27514 images, boxes added 5685
+test: 13441 images, boxes added 0 (test unchanged)
+train 306378 images 306378 labels 0 broken links
+val 27514 images 27514 labels 0 broken links
+test 13441 images 13441 labels 0 broken links
+label check: OK
+saved ../3_presentation/YOLO11n_v13_vs_v12_one_slide.pptx
+Friday 04 December 2026 04:11:16 AM IST DATASET READY - waiting for the user's approval of the counts; training NOT started
+Friday 04 December 2026 11:16:34 AM IST V13_DATASET_READY removed: round-3 collection (vehicle_fire/road_debris/fallen_pole) running, dataset will be rebuilt after the eye check
+Friday 04 December 2026 03:02:49 PM IST inputs ready, building
+dataset_23cls_v13 build report (2026-12-03)
+
+train unique images: v12 286869 -> v13 307067 (none removed)
+  completion boxes added: 30126
+  road_blocked/construction boxes merged into zones (zone rule): 5942
+  smoke boxes added: 1002
+  road_debris boxes removed (garbage/litter): 5893
+  garbage/litter photos kept: 2388
+  new verified weak-class photos: 12826
+  screen-photo copies added: 7350
+  team report screenshots held out by v12, now in train: 22
+  completion per class: {'car': 10739, 'person': 14151, 'bus': 652, 'truck': 1217, 'license_plate': 817, 'motorcycle': 1668, 'bicycle': 568, 'auto': 314}; truck boxes skipped (e84 < 0.5): 1762
+
+balance: train.txt entries 615485 (v12: 453430), est. 100 epochs ~83 h
+
+class               images  v11 expo  v12 expo   target  v13 expo v13/max
+animal                9238     18082     18124    18124     18781    1.04
+flood                17116     25204     29062    29062     35470    1.22
+pothole              26566     42599     28387    51119     52884    1.24
+clogged_drain         7055     10081     26600    31920     32069    1.21
+vehicle_in_flood     17952     27299     34873    38360     38775    1.11
+fallen_tree          22813     29574     33745    37120     40102    1.19
+fallen_pole          15498     25584     29541    35449     35694    1.21
+rock                  8193     13092     23802    23802     23996    1.01
+road_debris           8581     13441     20179    26233     26533    1.31
+road_blocked         16428     26676     15054    37346     38023    1.43
+accident             23366     32886     45525    54630     55275    1.21
+hood_open             8667     10833     17015    17015     17669    1.04
+vehicle_fire         23361     32407     42964    51557     51951    1.21
+smoke                35101     44561     38459    62385     66822    1.50
+road_construction    21487     32093     20370    41721     42649    1.33
+person               78462    109887    103222   109887    149813    1.36
+bicycle              14374     22289     16929    26747     28179    1.26
+car                  84588    115140    115593   115593    170672    1.48
+motorcycle           16893     22440     20706    22440     31405    1.40
+bus                  10912     14677     19822    19822     22823    1.15
+truck                37165     52010     48987    52010     74216    1.43
+auto                 13502     16255     16930    16930     22138    1.31
+license_plate        33171     40649     39881    40649     51700    1.27
+
+val: 27514 images, boxes added 5685
+test: 13441 images, boxes added 0 (test unchanged)
+train 307067 images 307067 labels 0 broken links
+val 27514 images 27514 labels 0 broken links
+test 13441 images 13441 labels 0 broken links
+label check: OK
+saved ../3_presentation/YOLO11n_v13_vs_v12_one_slide.pptx
+Friday 04 December 2026 03:04:34 PM IST DATASET READY - waiting for the user's approval of the counts; training NOT started
+Friday 04 December 2026 04:36:43 PM IST V13_DATASET_READY removed: adding eye-checked negative (look-alike) photos, user 2026-12-04
+Friday 04 December 2026 07:09:09 PM IST negatives collected, waiting for the full eye check (EYE_DONE, no time limit)
+Friday 04 December 2026 08:27:09 PM IST eye-checked groups: not_accident not_animal not_clogged_drain not_flood not_pothole not_road_construction not_road_debris not_smoke not_truck_trolley not_vehicle_fire 
+
+v13 negatives (look-alike photos, no hazard box) added 2026-12-04 20:27:10
+  not_accident             hard (2x) 10, easy (1x) 208, dropped by eye 33
+  not_animal               hard (2x) 30, easy (1x) 57, dropped by eye 56
+  not_clogged_drain        hard (2x) 24, easy (1x) 177, dropped by eye 64
+  not_flood                hard (2x) 9, easy (1x) 100, dropped by eye 119
+  not_pothole              easy (1x) 67, dropped by eye 20
+  not_road_construction    hard (2x) 6, easy (1x) 195, dropped by eye 45
+  not_road_debris          hard (2x) 1, easy (1x) 217, dropped by eye 23
+  not_smoke                hard (2x) 19, easy (1x) 139, dropped by eye 15
+  not_truck_trolley        hard (2x) 4, easy (1x) 109, dropped by eye 32
+  not_vehicle_fire         hard (2x) 10, easy (1x) 209, dropped by eye 33
+  photos added 1591, train.txt lines added 1704
+  train.txt now 617189 lines, 308658 unique photos, missing image/label 0
+negatives label check: OK
+Friday 04 December 2026 08:27:14 PM IST DATASET READY (with negatives); training starts automatically (user 2026-12-04: 'start training automatically')
+Friday 04 December 2026 08:27:14 PM IST train_v13.sh started, pid 1923669

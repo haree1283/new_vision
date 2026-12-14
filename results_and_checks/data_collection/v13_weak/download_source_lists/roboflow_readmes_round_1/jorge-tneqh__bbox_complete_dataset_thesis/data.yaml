@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 17
+names: ['42in_Cone', 'Channelizing_Barricades', 'Cone', 'Drum', 'Fence', 'Flagger', 'Other Roadwork Objects', 'PCMS', 'PCMS_Arrow Board', 'Police Officer', 'Police Vehicle', 'Temporary Traffic Control Sign', 'Types_Barricade', 'Vertical Panel', 'Work Equipment', 'Work Vehicle', 'Workzone_Personnel']
+
+roboflow:
+  workspace: jorge-tneqh
+  project: bbox_complete_dataset_thesis
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jorge-tneqh/bbox_complete_dataset_thesis/dataset/3

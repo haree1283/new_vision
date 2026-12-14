@@ -1,0 +1,36 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 747.83it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  81%|████████  | 591/729 [00:00<00:00, 5908.58it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 6023.00it/s]
+v13 weak photos after the eye check (2026-12-04)
+kept 13031 of 19974
+
+  road_blocked       2660
+  road_construction  1680
+  fallen_tree        5600
+  smoke              1865
+  vehicle_fire       806
+  road_debris        420
+  fallen_pole        0
+
+nested duplicate target boxes removed: 3263
+other-hazard e84 boxes confirmed by Qwen: 740
+other-hazard e84 boxes removed by Qwen: fallen_pole: 11
+other-hazard e84 boxes removed by Qwen: road_blocked: 10
+other-hazard e84 boxes removed by Qwen: road_construction: 3
+other-hazard e84 boxes removed by Qwen: road_debris: 5
+other-hazard e84 boxes removed by Qwen: smoke: 14
+other-hazard e84 boxes removed by Qwen: vehicle_fire: 99
+photos dropped: cap_smoke__rf_fire-sftma: 206
+photos dropped: cap_vehicle_fire__rf_fire-sftma: 82
+photos dropped: small_road_blocked: 1706
+photos dropped: small_road_construction: 191
+photos dropped: source_fallen_pole__ov: 59
+photos dropped: source_fallen_pole__rf_debris-nqrwm: 116
+photos dropped: source_road_blocked__rf_blind-object-extra-ap3g1: 137
+photos dropped: source_road_blocked__rf_road-obstacle-detection-: 139
+photos dropped: source_road_construction__rf_road-hazard-detection: 659
+photos dropped: source_road_construction__rf_road-hazard-detection-6: 1249
+photos dropped: source_road_debris__ov: 265
+photos dropped: source_road_debris__rf_idd_dataset-jhm58: 205
+photos dropped: source_smoke__rf_fire-gypje: 1057
+photos dropped: source_smoke__rf_smokeandfire: 872

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['Bus', 'Car', 'Crosswalk', 'Drain Cover', 'Lane Line', 'Man Hole', 'Motor', 'Pedestrian', 'Pothole', 'Stone']
+
+roboflow:
+  workspace: help-my-fyp
+  project: road-hazard-2
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/help-my-fyp/road-hazard-2/dataset/1

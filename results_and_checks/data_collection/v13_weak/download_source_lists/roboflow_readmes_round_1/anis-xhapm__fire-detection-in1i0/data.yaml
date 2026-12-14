@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['car', 'fire', 'person']
+
+roboflow:
+  workspace: anis-xhapm
+  project: fire-detection-in1i0
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/anis-xhapm/fire-detection-in1i0/dataset/1

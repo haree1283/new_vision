@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 19
+names: ['animal', 'autorickshaw', 'barricade', 'bicycle', 'bus', 'car', 'caravan', 'debris', 'motorcycle', 'person', 'pothole', 'rider', 'road damage', 'traffic light', 'traffic sign', 'trailer', 'train', 'truck', 'vehicle fallback']
+
+roboflow:
+  workspace: idd-dataset-uls88
+  project: idd_dataset-jhm58
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/idd-dataset-uls88/idd_dataset-jhm58/dataset/6

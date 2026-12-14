@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['pole', 'pole_broken']
+
+roboflow:
+  workspace: ghost-gsj7h
+  project: ghost03-utility-pole
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ghost-gsj7h/ghost03-utility-pole/dataset/1
