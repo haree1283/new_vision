@@ -1,0 +1,11 @@
+# dataset (64 GB) and training output stay out of git
+datasets/
+runs/
+*.cache
+epoch*.pt
+*.onnx
+train.log
+venv/
+__pycache__/
+# LibreOffice lock files
+.~lock.*

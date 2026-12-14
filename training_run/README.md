@@ -1,4 +1,4 @@
-# v13: YOLO11n, 23 classes (dataset ready, NOT trained yet)
+# v13: YOLO11n, 23 classes (trained to epoch 96 of 100; stopped by a GPU crash on 12 Dec 2026)
 
 Fine-tune of v12 epoch 84, 100 epochs, 960 px, same settings as v12. All changes are in the data
 (`presentation/v13_vs_v12_what_changes.png`). Dataset: `datasets/23_classes_v13` (train 323,185 images,
@@ -16,7 +16,7 @@ The run files go straight into this folder (`weights/`, `results.csv`, ...). `ga
 
 | Folder | What it is |
 |---|---|
-| `scripts/` | train, gate monitor, build and label-fix scripts (build_v13.py cannot be re-run: its sources were merged into the dataset) |
+| `scripts/` | train, resume and gate scripts (the one-time build and label-fix scripts are in git history, commit 5a4cfe5) |
 | `checks_and_monitoring/v13_prep/` | build and label-check logs, smoke fix, gate references |
 | `checks_and_monitoring/label_completion_e84_teacher/` | missing-label completion with e84 + COCO teacher |
 | `data_collection/` | weak-class rounds 1–3 (`v13_weak`, logs and eye-check lists) and the phone-photo-of-screen copies |

@@ -1,2 +1,0 @@
-ckpt,test_old,class_drops,test_corrected,proof,alert_found_avg,alert_weak,beats_v12_all
-v12_e84_reference,0.7159,,0.7391,0.6017,0.883,road_blocked:0.60(0.60) road_construction:0.76(0.76) smoke:0.82(0.82) fallen_tree:0.85(0.85) vehicle_fire:0.87(0.87) road_debris:0.91(0.91),False

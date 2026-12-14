@@ -1,8 +1,0 @@
-#!/bin/bash
-# v13 round 3 Openverse (2026-12-04, user: "collect more and check labels correctly"): new queries for vehicle_fire / road_debris / fallen_pole.
-cd "/home/nikhil/VISION IQ/NH44_Traffic_Monitoring_and_Incident_Detection_Complete_Project_Flow"
-F="python3 -I -u scripts/collect/openverse_fetch.py"; O=NH44_trainings/23_classes/v13_yolo11n/data_collection/v13_weak/fetch4; L=NH44_trainings/23_classes/v13_yolo11n/data_collection/v13_weak/fetch4.log; mkdir -p $O
-$F $O/fallen_pole "power pole snapped" "telephone pole down" "utility pole broken storm" "hurricane power lines down" "typhoon damage poles" "ice storm power lines" "storm damage power lines" "fallen telegraph pole" "pole crashed car" "car hit utility pole" "tornado damage utility poles" "downed power line street" "power outage storm pole" "toppled pole" "broken power pole" "electric pole accident" "derecho damage" "pole leaning street" "lamp post knocked down" "street light knocked over" >> $L 2>&1
-$F $O/road_debris "tire tread on highway" "blown tire road" "road hazard debris" "debris highway lane" "lumber on highway" "furniture on highway" "trash on highway lane" "car crash debris road" "accident debris street" "rocks fallen on road" "landslide rocks road" "rockfall road" "gravel spill road" "load spilled truck" "hay bales on road" "crates on road" "pipe on road" "metal debris road" "bumper on road" "wreckage on road" >> $L 2>&1
-$F $O/vehicle_fire "car fire" "vehicle fire" "car ablaze" "burning truck" "bus on fire" "motorcycle fire" "fire engine car fire" "firefighters extinguish car" "car on fire street" "taxi fire" "van fire" "truck blaze highway" "car fire night" "vehicle blaze" "car arson" "burning wreck" >> $L 2>&1
-echo "$(date) fetch4 done" >> $L; touch $O/FETCH4_DONE
